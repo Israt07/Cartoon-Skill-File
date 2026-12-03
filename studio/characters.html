@@ -567,7 +567,6 @@
     }
     function touch() { refreshPreview(); updateStatus(); var sel = document.querySelector('#list .c.sel'); if (sel) { thumb(sel.querySelector('.pv'), lib[cur]); sel.querySelector('b').textContent = lib[cur].name || cur; } }
 
-    $('fName').oninput = function () { if (!cur) return; lib[cur].name = this.value; touch(); };
     $('fDesc').oninput = function () { if (!cur) return; lib[cur].desc = this.value; touch(); };
     $('fKey').onchange = function () {
       if (!cur) return;
@@ -592,12 +591,16 @@
     $('ftOwl').addEventListener('input', onFineTune);
     $('btnReset').onclick = function () { if (!cur) return; delete lib[cur].set; touch(); };
 
+    function slug(s) { return String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_+|_+$/g, '').replace(/_+/g, '_') || 'character'; }
     $('btnNew').onclick = function () {
       var n = 1; while (lib['new_' + n]) n++;
-      var k = 'new_' + n;
-      lib[k] = { name: 'New character ' + n, desc: 'young man in a green shirt' };
+      var defaultName = 'New character ' + n;
+      var k = slug(defaultName);
+      while (lib[k]) k = k + '_' + n++;
+      lib[k] = { name: defaultName, desc: 'young man in a green shirt' };
       $('search').value = ''; select(k); $('fName').focus(); $('fName').select();
     };
+    $('fName').oninput = function () { if (!cur) return; lib[cur].name = this.value; $('fKey').value = slug(this.value); touch(); };
     $('btnDup').onclick = function () {
       if (!cur) return; var b = cur + '_copy', k = b, n = 2; while (lib[k]) k = b + n++;
       lib[k] = JSON.parse(JSON.stringify(lib[cur])); lib[k].name = (lib[cur].name || cur) + ' (copy)'; select(k);

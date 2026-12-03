@@ -1,7 +1,15 @@
 {
   "testuser": {
-    "name": "Test User",
+    "name": "testuser",
     "desc": "a test character",
     "set": {}
+  },
+  "new_character_1": {
+    "name": "rahim chahcha",
+    "desc": "old man with brown skin and a white mustache in a white panjabi and a white cap",
+    "set": {
+      "outfit": "fatua",
+      "skin": "#f2b07d"
+    }
   }
 }

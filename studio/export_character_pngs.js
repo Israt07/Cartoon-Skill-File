@@ -17,6 +17,8 @@ const POSES = [
 ];
 const MOODS = ['sad', 'angry', 'surprised', 'crying']; // extra stand variants (face swap, same character)
 
+function slug(s) { return String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_+|_+$/g, '').replace(/_+/g, '_') || 'character'; }
+
 (async () => {
   const only = process.argv[2];
   const lib = JSON.parse(fs.readFileSync(path.join(ROOT, 'characters.json'), 'utf8'));
@@ -50,9 +52,10 @@ const MOODS = ['sad', 'angry', 'surprised', 'crying']; // extra stand variants (
         const sc = Math.min(560 / vw, 920 / vh);
         s.style.width = (vw * sc) + 'px'; s.style.height = (vh * sc) + 'px';
       }, svg);
-      let name = key + '-' + suffix + '.png';
+      let base = slug(ch.name || key);
+      let name = base + '-' + suffix + '.png';
       // never overwrite the hand-made starter art (son-stand.png etc.)
-      if (fs.existsSync(path.join(OUT, name)) && !tracked[name]) name = key + '-studio-' + suffix + '.png';
+      if (fs.existsSync(path.join(OUT, name)) && !tracked[name]) name = base + '-studio-' + suffix + '.png';
       await page.locator('#c svg').screenshot({ path: path.join(OUT, name), omitBackground: true });
       tracked[name] = true;
       written[key].push([name, suffix]);
@@ -69,7 +72,7 @@ const MOODS = ['sad', 'angry', 'surprised', 'crying']; // extra stand variants (
     '> সব ছবি transparent PNG, `assets/characters/`-এ। আসল সোর্স: `studio/characters.json`।\n\n' +
     '| key | নাম | বর্ণনা (desc) | ছবি |\n|---|---|---|---|\n';
   for (const k of all) {
-    const files = Object.keys(tracked).filter((f) => f.startsWith(k + '-') && !/^(son|father|mother|chacha|child)-/.test(f) || f.startsWith(k + '-studio-'));
+    const files = Object.keys(tracked).filter((f) => f.startsWith(slug(lib[k].name || k) + '-') && !/^(son|father|mother|chacha|child)-/.test(f) || f.startsWith(slug(lib[k].name || k) + '-studio-'));
     md += '| ' + k + ' | ' + (lib[k].name || '') + ' | ' + lib[k].desc + ' | ' + (files.sort().join(', ') || '(এখনো export হয়নি)') + ' |\n';
   }
   md += '\n## পোজ\n' + POSES.map(([p, t]) => '- `' + p + '` — ' + t).join('\n') +
