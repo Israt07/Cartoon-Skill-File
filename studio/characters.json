@@ -37,10 +37,10 @@
     "desc": "owl"
   },
   "new_1": {
-    "name": "maya",
-    "desc": "young girl in a green shirt",
+    "name": "tania",
+    "desc": "old woman in a green shirt",
     "set": {
-      "outfit": "kameez",
+      "outfit": "saree",
       "nosepin": true
     }
   }
