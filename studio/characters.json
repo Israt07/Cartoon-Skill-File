@@ -1,47 +1,15 @@
 {
-  "rakib": {
-    "name": "রাকিব",
-    "desc": "boy with black hair in a green shirt and blue shorts",
-    "set": {
-      "shirt": "#e60000"
-    }
+  "testuser": {
+    "name": "testuser",
+    "desc": "a test character",
+    "set": {}
   },
-  "rahim": {
-    "name": "রহিম",
-    "desc": "man with a black mustache in a white panjabi",
-    "set": {
-      "pants": "#2e8e41"
-    }
-  },
-  "karim": {
-    "name": "করিম চাচা",
+  "new_character_1": {
+    "name": "rahim chahcha",
     "desc": "old man with brown skin and a white mustache in a white panjabi and a white cap",
     "set": {
-      "pants": "#ffffff",
-      "shirt": "#858585"
-    }
-  },
-  "salam": {
-    "name": "সালাম",
-    "desc": "man with dark skin and a red gamchha in a green panjabi",
-    "set": {
-      "pants": "#326076"
-    }
-  },
-  "jorina": {
-    "name": "জরিনা",
-    "desc": "woman with light skin in a red saree with a kolshi"
-  },
-  "owl": {
-    "name": "পেঁচা",
-    "desc": "owl"
-  },
-  "new_1": {
-    "name": "tania",
-    "desc": "old woman in a green shirt",
-    "set": {
-      "outfit": "saree",
-      "nosepin": true
+      "outfit": "fatua",
+      "skin": "#f2b07d"
     }
   }
 }
