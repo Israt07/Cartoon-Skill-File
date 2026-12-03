@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Character library</title>
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --card: #fff;
+      --tx: #1d1b18;
+      --mu: #6b665e;
+      --ac: #5b5bd6;
+      --bd: #e2ded6;
+      --ok: #2e7d32;
+      --warn: #c25e00
+    }
+
+    * {
+      box-sizing: border-box
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--tx);
+      font: 15px/1.45 system-ui, 'Segoe UI', 'Nirmala UI', 'Noto Sans Bengali', sans-serif
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      padding: 12px 18px;
+      background: var(--card);
+      border-bottom: 1px solid var(--bd);
+      position: sticky;
+      top: 0;
+      z-index: 5
+    }
+
+    header h1 {
+      font-size: 19px;
+      margin: 0
+    }
+
+    #status {
+      font-size: 13px;
+      color: var(--mu)
+    }
+
+    #status.dirty {
+      color: var(--warn);
+      font-weight: 600
+    }
+
+    #status.ok {
+      color: var(--ok);
+      font-weight: 600
+    }
+
+    .spacer {
+      flex: 1
+    }
+
+    button {
+      font: inherit;
+      cursor: pointer;
+      border: 1px solid var(--ac);
+      background: var(--ac);
+      color: #fff;
+      border-radius: 9px;
+      padding: 7px 13px;
+      font-weight: 600
+    }
+
+    button.s {
+      background: var(--card);
+      color: var(--tx);
+      border-color: var(--bd);
+      font-weight: 500
+    }
+
+    button.d {
+      background: var(--card);
+      color: #b3261e;
+      border-color: #e8b9b5;
+      font-weight: 500
+    }
+
+    button:disabled {
+      opacity: .45;
+      cursor: not-allowed
+    }
+
+    button.on {
+      background: var(--ac);
+      color: #fff;
+      border-color: var(--ac)
+    }
+
+    #app {
+      display: grid;
+      grid-template-columns: minmax(260px, 360px) 1fr;
+      gap: 16px;
+      padding: 16px 18px;
+      align-items: start
+    }
+
+    @media(max-width:900px) {
+      #app {
+        grid-template-columns: 1fr
+      }
+    }
+
+    aside,
+    .panel {
+      background: var(--card);
+      border: 1px solid var(--bd);
+      border-radius: 14px;
+      padding: 12px
+    }
+
+    aside input[type=text] {
+      width: 100%
+    }
+
+    input[type=text],
+    textarea,
+    select {
+      font: inherit;
+      border: 1px solid var(--bd);
+      border-radius: 9px;
+      padding: 8px;
+      background: #fff;
+      color: var(--tx);
+      width: 100%
+    }
+
+    textarea {
+      height: 84px;
+      resize: vertical
+    }
+
+    #list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 10px
+    }
+
+    .c {
+      border: 2px solid var(--bd);
+      border-radius: 12px;
+      padding: 6px;
+      text-align: center;
+      cursor: pointer;
+      background: #fff
+    }
+
+    .c:hover {
+      border-color: #b9b9ef
+    }
+
+    .c.sel {
+      border-color: var(--ac);
+      background: #f1f1ff
+    }
+
+    .c .pv {
+      height: 150px;
+      background: #e3ecd2;
+      border-radius: 8px;
+      display: flex;
+      justify-content: center;
+      align-items: flex-end;
+      overflow: hidden
+    }
+
+    .c .pv svg {
+      height: 100%;
+      width: auto;
+      display: block
+    }
+
+    .c b {
+      display: block;
+      margin-top: 5px;
+      font-size: 15px
+    }
+
+    .c code {
+      font-size: 11px;
+      color: var(--mu)
+    }
+
+    .c .ed {
+      display: inline-block;
+      margin-top: 4px;
+      font-size: 11px;
+      color: var(--ac);
+      font-weight: 600
+    }
+
+    label {
+      display: block;
+      font-size: 12px;
+      color: var(--mu);
+      margin: 10px 0 3px
+    }
+
+    .two {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px
+    }
+
+    .hint {
+      font-size: 12px;
+      color: var(--mu);
+      margin: 6px 0 0
+    }
+
+    details {
+      margin-top: 8px;
+      font-size: 13px;
+      color: var(--mu)
+    }
+
+    details p {
+      margin: 6px 0
+    }
+
+    h2 {
+      font-size: 15px;
+      margin: 18px 0 6px
+    }
+
+    .ft {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+      gap: 8px 12px
+    }
+
+    .ft label {
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 3px
+    }
+
+    .ft label.ck {
+      flex-direction: row;
+      align-items: center;
+      gap: 6px;
+      color: var(--tx);
+      font-size: 13px
+    }
+
+    .ft input[type=color] {
+      width: 100%;
+      height: 34px;
+      border: 1px solid var(--bd);
+      border-radius: 8px;
+      padding: 2px;
+      background: #fff
+    }
+
+    .ft input[type=checkbox] {
+      width: auto
+    }
+
+    .edited {
+      outline: 2px solid #f3b36b;
+      border-radius: 6px
+    }
+
+    #stageRow {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      align-items: flex-start
+    }
+
+    #big {
+      width: 230px;
+      height: 368px;
+      background: #e3ecd2;
+      border-radius: 12px;
+      display: flex;
+      justify-content: center;
+      align-items: flex-end;
+      overflow: hidden;
+      flex: none
+    }
+
+    #big svg {
+      height: 100%;
+      width: auto;
+      display: block
+    }
+
+    #anims {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 10px
+    }
+
+    #moods {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(96px, 1fr));
+      gap: 8px;
+      flex: 1;
+      min-width: 260px
+    }
+
+    #moods .c {
+      padding: 4px;
+      font-size: 12px;
+      cursor: default
+    }
+
+    #moods .pv {
+      height: 108px
+    }
+
+    #used {
+      font-size: 13px;
+      margin-top: 8px
+    }
+
+    #log {
+      white-space: pre-wrap;
+      font-size: 12px;
+      background: #fff;
+      border: 1px solid var(--bd);
+      border-radius: 10px;
+      padding: 8px;
+      margin-top: 10px;
+      max-height: 200px;
+      overflow: auto;
+      display: none
+    }
+
+    .empty {
+      color: var(--mu);
+      padding: 30px;
+      text-align: center
+    }
+  </style>
+  <script src="characters.js"></script>
+</head>
+
+<body>
+  <header>
+    <h1>Character library</h1>
+    <span id="status">Loading…</span>
+    <span class="spacer"></span>
+    <button id="btnSave" disabled>Save</button>
+    <button id="btnPush" disabled title="Save, then commit and push characters.json to GitHub">Save + push to
+      GitHub</button>
+    <button id="btnDl" class="s">Download JSON</button>
+  </header>
+
+  <div id="app">
+    <aside>
+      <input type="text" id="search" placeholder="Search name or key…">
+      <div style="margin-top:10px"><button id="btnNew">+ New character</button></div>
+      <div id="count" class="hint"></div>
+      <div id="list"></div>
+    </aside>
+
+    <main>
+      <div class="panel" id="editor">
+        <div class="empty" id="none">Select a character on the left, or create a new one.</div>
+        <div id="form" style="display:none">
+          <div class="two">
+            <div><label for="fName">Name (shown to you, any language)</label><input type="text" id="fName"
+                placeholder="e.g. রহিম"></div>
+            <div><label for="fKey">Key (used in stories’ cast)</label><input type="text" id="fKey"
+                placeholder="e.g. rahim"></div>
+          </div>
+          <div class="hint" id="keyMsg"></div>
+          <label for="fDesc">Description</label>
+          <textarea id="fDesc" placeholder="e.g. man with a black mustache in a white panjabi"></textarea>
+          <details>
+            <summary>Words the studio understands</summary>
+            <p><b>Who:</b> boy, girl, man, woman, old/elder, child, farmer, grandmother…</p>
+            <p><b>Clothes:</b> saree, kameez, frock (or “plain frock” / “poor”), panjabi (fatua), lungi, shirt, shorts —
+              with colors: “red saree”, “pink frock”, “blue shirt”, “yellow blouse”, “white panjabi”.</p>
+            <p><b>Hair and head:</b> sleek, braids, bun, bob, ponytail, bald, waist-length; topi / cap, tokai, pallu
+              (head covered), turban, hairband (“red hairband”); “black hair”.</p>
+            <p><b>Extras:</b> mustache, beard, long beard, glasses, bindi, kolshi, gamchha, phone, necklace, earrings,
+              nose pin, bangles, hair flower, shoes, barefoot, chubby, slim; skin: light, medium, tan, brown, dark.</p>
+            <p><b>Owl:</b> just write “owl” (or “white owl”, “gray owl”, “black owl”). It gets its own colors below.</p>
+            <p>Use the fine-tune controls below for exact colors and options. They override the description.</p>
+          </details>
+
+          <h2>Fine-tune <button class="s" id="btnReset" style="padding:3px 9px;font-size:12px;margin-left:8px">Reset
+              fine-tune</button></h2>
+          <div class="ft" id="ft"></div>
+          <div class="ft" id="ftOwl" style="display:none"></div>
+
+          <h2>Preview</h2>
+          <div id="stageRow">
+            <div>
+              <div id="anims"></div>
+              <div id="big"></div>
+            </div>
+            <div id="moods"></div>
+          </div>
+          <div id="used"></div>
+
+          <div style="margin-top:16px;display:flex;gap:8px;flex-wrap:wrap">
+            <button id="btnSave2" disabled>Save</button>
+            <button class="s" id="btnDup">Duplicate</button>
+            <button class="d" id="btnDel">Delete</button>
+          </div>
+        </div>
+      </div>
+      <pre id="log"></pre>
+    </main>
+  </div>
+
+  <script>
+    var lib = {}, savedJson = '{}', cur = null, apiOk = false, stories = [];
+    var items = [];           // animated previews: {svg, st, kind}
+    var animName = 'idle';
+    var MOODS = ['happy', 'sad', 'angry', 'surprised', 'serious', 'crying'];
+    var ANIMS = ['idle', 'wave', 'walk', 'dance', 'jump', 'talk'];
+    var meta = window.studioMeta;
+    var $ = function (id) { return document.getElementById(id); };
+
+    // ---------- drawing ----------
+    function drawInto(box, ch, mood) {
+      box.innerHTML = window.drawCharacter(ch.desc || '', 'stand', ch.set || null, mood || '');
+      return { svg: box.querySelector('svg'), st: window.lastCharState };
+    }
+    function thumb(box, ch) {
+      var r = drawInto(box, ch, '');
+      window.animateCharacter(r.svg, r.st, 'idle', 1, false);
+    }
+
+    // ---------- status / saving ----------
+    function dirty() { return JSON.stringify(lib) !== savedJson; }
+    function updateStatus() {
+      var s = $('status');
+      if (!apiOk) { s.textContent = dirty() ? 'Unsaved changes. Use Download JSON (or start the server to save)' : 'Opened without the server: read only. Run node server.js to save'; s.className = dirty() ? 'dirty' : ''; }
+      else if (dirty()) { s.textContent = 'Unsaved changes'; s.className = 'dirty'; }
+      else { s.textContent = 'All changes saved'; s.className = 'ok'; }
+      $('btnSave').disabled = !apiOk || !dirty();
+      $('btnSave2').disabled = !apiOk || !dirty();
+      $('btnPush').disabled = !apiOk;
+    }
+    function log(t) { var l = $('log'); l.style.display = t ? 'block' : 'none'; l.textContent = t || ''; }
+
+    function save() {
+      return fetch('/api/characters', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ characters: lib }) })
+        .then(function (r) { return r.json(); }).then(function (j) {
+          if (!j.ok) throw new Error(j.error || 'Save failed');
+          savedJson = JSON.stringify(lib); updateStatus(); log('Saved ' + j.count + ' characters to characters.json'); return true;
+        }).catch(function (e) { log('Save failed: ' + e.message); return false; });
+    }
+    function savePush() {
+      save().then(function (ok) {
+        if (!ok) return;
+        log('Saved. Pushing to GitHub…');
+        var names = Object.keys(lib).length + ' characters';
+        return fetch('/api/push', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ message: 'Update characters (' + names + ')' }) })
+          .then(function (r) { return r.json(); }).then(function (j) {
+            var t = (j.steps || []).map(function (s) { return '$ ' + s.cmd + '\n' + (s.out || '(no output)'); }).join('\n\n');
+            log((j.ok ? (j.nothingNew ? 'Nothing new to commit. ' : 'Pushed to GitHub.\n\n') : 'Push did not finish.\n\n') + t);
+          });
+      }).catch(function (e) { log('Push failed: ' + e.message); });
+    }
+    function download() {
+      var a = document.createElement('a');
+      a.href = URL.createObjectURL(new Blob([JSON.stringify(lib, null, 2) + '\n'], { type: 'application/json' }));
+      a.download = 'characters.json'; a.click();
+    }
+
+    // ---------- list ----------
+    function sortedKeys() {
+      var q = $('search').value.trim().toLowerCase();
+      return Object.keys(lib).filter(function (k) { return !q || k.indexOf(q) > -1 || (lib[k].name || '').toLowerCase().indexOf(q) > -1; })
+        .sort(function (a, b) { return (lib[a].name || a).localeCompare(lib[b].name || b); });
+    }
+    function renderList() {
+      var box = $('list'); box.innerHTML = '';
+      var keys = sortedKeys();
+      $('count').textContent = Object.keys(lib).length + ' characters' + (keys.length !== Object.keys(lib).length ? ' (' + keys.length + ' shown)' : '');
+      keys.forEach(function (k) {
+        var c = document.createElement('div'); c.className = 'c' + (k === cur ? ' sel' : '');
+        c.innerHTML = '<div class="pv"></div><b></b><code></code><div class="ed">Edit</div>';
+        c.querySelector('b').textContent = lib[k].name || k; c.querySelector('code').textContent = k;
+        c.onclick = function () { select(k); };
+        box.appendChild(c); thumb(c.querySelector('.pv'), lib[k]);
+      });
+    }
+
+    // ---------- fine-tune controls ----------
+    var SELECTS = ['age', 'style', 'outfit', 'hat', 'build'];
+    var COLORS = ['skin', 'hair', 'shirt', 'pants', 'blouse', 'band'];
+    var COLOR_LABEL = { skin: 'Skin', hair: 'Hair color', shirt: 'Saree / frock / shirt / head cover', pants: 'Pants / lungi / border', blouse: 'Blouse', band: 'Hairband' };
+    var SKIP_CK = { sleeping: 1, sitting: 1, mat: 1, toon: 1 };
+    function buildFineTune() {
+      var h = '';
+      SELECTS.forEach(function (k) { h += '<label>' + meta.LBL[k] + '<select data-k="' + k + '">' + meta.SEL[k].map(function (v) { return '<option>' + v + '</option>'; }).join('') + '</select></label>'; });
+      COLORS.forEach(function (k) { var extra = k === 'band' ? ' id="bandRow"' : ''; h += '<label' + extra + '>' + COLOR_LABEL[k] + '<input type="color" data-k="' + k + '"></label>'; });
+      Object.keys(meta.CK).forEach(function (k) { if (!SKIP_CK[k]) h += '<label class="ck"><input type="checkbox" data-k="' + k + '">' + meta.CK[k] + '</label>'; });
+      $('ft').innerHTML = h;
+      var o = '';
+      [['body', 'Body'], ['belly', 'Belly'], ['eyes', 'Eyes']].forEach(function (c) { o += '<label>' + c[1] + '<input type="color" data-k="' + c[0] + '"></label>'; });
+      $('ftOwl').innerHTML = o;
+    }
+    function syncFineTune(st) {
+      var set = (cur && lib[cur].set) || {};
+      var owl = st.kind === 'owl';
+      $('ft').style.display = owl ? 'none' : 'grid';
+      $('ftOwl').style.display = owl ? 'grid' : 'none';
+      // Show hairband color only when hairband hat is chosen
+      var bandRow = document.getElementById('bandRow');
+      if (bandRow) bandRow.style.display = (!owl && st.hat === 'hairband') ? '' : 'none';
+      document.querySelectorAll(owl ? '#ftOwl [data-k]' : '#ft [data-k]').forEach(function (el) {
+        var k = el.dataset.k, v = st[k];
+        if (el.type === 'checkbox') el.checked = !!v; else el.value = v;
+        var box = el.type === 'checkbox' ? el.parentNode : el;
+        box.classList.toggle('edited', Object.prototype.hasOwnProperty.call(set, k));
+      });
+    }
+
+    // ---------- previews ----------
+    function refreshPreview() {
+      if (!cur) return;
+      var ch = lib[cur];
+      items = [];
+      var r = drawInto($('big'), ch, ''); items.push({ svg: r.svg, st: r.st, kind: 'big' });
+      var m = $('moods'); m.innerHTML = '';
+      MOODS.forEach(function (mood) {
+        var c = document.createElement('div'); c.className = 'c'; c.innerHTML = '<div class="pv"></div>' + mood;
+        m.appendChild(c); var rr = drawInto(c.querySelector('.pv'), ch, mood); items.push({ svg: rr.svg, st: rr.st, kind: 'mood' });
+      });
+      syncFineTune(r.st);
+      var used = [];
+      stories.forEach(function (s) { Object.keys(s.cast || {}).forEach(function (role) { if (s.cast[role] === cur) used.push(s.name + ' → ' + role); }); });
+      $('used').textContent = used.length ? 'Cast in: ' + used.join(', ') : (apiOk ? 'Not used in any story yet.' : '');
+    }
+    (function loop(now) {
+      var t = now / 1000;
+      items.forEach(function (i) {
+        if (!i.svg || !i.svg.isConnected) return;
+        window.animateCharacter(i.svg, i.st, i.kind === 'big' ? animName : 'idle', t, i.kind === 'big' && animName === 'talk');
+      });
+      requestAnimationFrame(loop);
+    })(0);
+
+    // ---------- selecting / editing ----------
+    function select(k) {
+      cur = k;
+      $('none').style.display = 'none'; $('form').style.display = 'block';
+      $('fName').value = lib[k].name || ''; $('fKey').value = k; $('fDesc').value = lib[k].desc || '';
+      $('keyMsg').textContent = '';
+      refreshPreview(); renderList(); updateStatus();
+    }
+    function touch() { refreshPreview(); updateStatus(); var sel = document.querySelector('#list .c.sel'); if (sel) { thumb(sel.querySelector('.pv'), lib[cur]); sel.querySelector('b').textContent = lib[cur].name || cur; } }
+
+    $('fName').oninput = function () { if (!cur) return; lib[cur].name = this.value; touch(); };
+    $('fDesc').oninput = function () { if (!cur) return; lib[cur].desc = this.value; touch(); };
+    $('fKey').onchange = function () {
+      if (!cur) return;
+      var nk = this.value.trim(), msg = $('keyMsg');
+      if (nk === cur) { msg.textContent = ''; return; }
+      if (!/^[a-z0-9_]+$/.test(nk)) { msg.textContent = 'Use lowercase letters, digits and _ only.'; this.value = cur; return; }
+      if (lib[nk]) { msg.textContent = 'That key is already used.'; this.value = cur; return; }
+      var inUse = stories.some(function (s) { return Object.keys(s.cast || {}).some(function (r) { return s.cast[r] === cur; }); });
+      var o = {}; Object.keys(lib).forEach(function (k) { o[k === cur ? nk : k] = lib[k]; }); lib = o; cur = nk;
+      msg.textContent = inUse ? 'Renamed. Stories that cast the old key must be updated to "' + nk + '".' : 'Renamed.';
+      renderList(); refreshPreview(); updateStatus();
+    };
+    function onFineTune(e) {
+      var k = e.target.dataset.k; if (!k || !cur) return;
+      var v = e.target.type === 'checkbox' ? e.target.checked : e.target.value;
+      lib[cur].set = lib[cur].set || {}; lib[cur].set[k] = v;
+      // Update hairband color picker visibility when hat changes
+      if (k === 'hat') { var br = document.getElementById('bandRow'); if (br) br.style.display = (v === 'hairband') ? '' : 'none'; }
+      touch();
+    }
+    $('ft').addEventListener('input', onFineTune);
+    $('ftOwl').addEventListener('input', onFineTune);
+    $('btnReset').onclick = function () { if (!cur) return; delete lib[cur].set; touch(); };
+
+    $('btnNew').onclick = function () {
+      var n = 1; while (lib['new_' + n]) n++;
+      var k = 'new_' + n;
+      lib[k] = { name: 'New character ' + n, desc: 'young man in a green shirt' };
+      $('search').value = ''; select(k); $('fName').focus(); $('fName').select();
+    };
+    $('btnDup').onclick = function () {
+      if (!cur) return; var b = cur + '_copy', k = b, n = 2; while (lib[k]) k = b + n++;
+      lib[k] = JSON.parse(JSON.stringify(lib[cur])); lib[k].name = (lib[cur].name || cur) + ' (copy)'; select(k);
+    };
+    $('btnDel').onclick = function () {
+      if (!cur) return;
+      var used = []; stories.forEach(function (s) { Object.keys(s.cast || {}).forEach(function (r) { if (s.cast[r] === cur) used.push(s.name + ' → ' + r); }); });
+      if (!confirm('Delete "' + (lib[cur].name || cur) + '"?' + (used.length ? '\n\nIt is cast in: ' + used.join(', ') : ''))) return;
+      delete lib[cur]; cur = null; $('form').style.display = 'none'; $('none').style.display = 'block'; items = []; renderList(); updateStatus();
+    };
+    $('search').oninput = renderList;
+    $('btnSave').onclick = save; $('btnSave2').onclick = save; $('btnPush').onclick = savePush; $('btnDl').onclick = download;
+    $('anims').innerHTML = ANIMS.map(function (a) { return '<button class="s' + (a === 'idle' ? ' on' : '') + '" data-a="' + a + '">' + a + '</button>'; }).join('');
+    $('anims').onclick = function (e) {
+      var a = e.target.dataset.a; if (!a) return; animName = a;
+      document.querySelectorAll('#anims button').forEach(function (b) { b.classList.toggle('on', b.dataset.a === a); });
+    };
+    window.addEventListener('beforeunload', function (e) { if (dirty() && apiOk) { e.preventDefault(); e.returnValue = ''; } });
+
+    // ---------- start ----------
+    buildFineTune();
+    Promise.all([
+      fetch('characters.json?' + Date.now()).then(function (r) { return r.json(); }).catch(function () { return {}; }),
+      fetch('/api/ping').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }),
+      fetch('/api/stories').then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; })
+    ]).then(function (res) {
+      lib = res[0] || {}; savedJson = JSON.stringify(lib); apiOk = !!(res[1] && res[1].ok); stories = Array.isArray(res[2]) ? res[2] : [];
+      renderList(); updateStatus();
+      var first = sortedKeys()[0]; if (first) select(first);
+    });
+  </script>
+</body>
+
+</html>

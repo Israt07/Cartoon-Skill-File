@@ -1,0 +1,2896 @@
+{
+  "scenes": [
+    {
+      "start": 0.0,
+      "end": 6.52,
+      "set": "split-phone",
+      "split": {
+        "leftSet": "saudi-worksite",
+        "rightSet": "yard",
+        "rightChar": "chacha-stand.png"
+      }
+    },
+    {
+      "start": 6.52,
+      "end": 26.68,
+      "set": "split-phone",
+      "split": {
+        "leftSet": "saudi-room",
+        "rightSet": "home-day",
+        "rightChar": "mother-stand.png"
+      }
+    },
+    {
+      "start": 26.68,
+      "end": 41.92,
+      "set": "split-phone",
+      "split": {
+        "leftSet": "saudi-room",
+        "rightSet": "yard",
+        "rightChar": "father-phone.png"
+      }
+    },
+    {
+      "start": 41.92,
+      "end": 47.8,
+      "set": "home-night",
+      "vignette": true,
+      "camera": "ots_right",
+      "chars": [
+        {
+          "img": "mother-sit-ground.png",
+          "x": 350,
+          "y": 1410,
+          "scale": 0.85,
+          "flip": false,
+          "anim": "tremble"
+        },
+        {
+          "img": "father-stand.png",
+          "x": 720,
+          "y": 1400,
+          "scale": 0.85,
+          "flip": true,
+          "anim": "speak"
+        }
+      ]
+    },
+    {
+      "start": 47.8,
+      "end": 57.44,
+      "set": "vignette",
+      "vignette": true,
+      "camera": "push_in",
+      "insert": {
+        "type": "object_closeup",
+        "label": "মায়ের পুরনো একটি টিনের বাক্স"
+      },
+      "chars": [
+        {
+          "img": "mother-stand.png",
+          "x": 540,
+          "y": 1480,
+          "scale": 0.74,
+          "flip": false,
+          "anim": "idle",
+          "propInHand": "tin_box"
+        }
+      ]
+    },
+    {
+      "start": 57.44,
+      "end": 70.0,
+      "set": "yard",
+      "camera": "static",
+      "chars": [
+        {
+          "img": "father-stand.png",
+          "x": 210,
+          "y": 1400,
+          "scale": 0.8,
+          "flip": false,
+          "anim": "idle"
+        },
+        {
+          "img": "mother-stand.png",
+          "x": 440,
+          "y": 1400,
+          "scale": 0.8,
+          "flip": false,
+          "anim": "idle"
+        },
+        {
+          "img": "son-stand.png",
+          "x": 680,
+          "y": 1400,
+          "scale": 0.82,
+          "flip": true,
+          "anim": "idle"
+        },
+        {
+          "img": "mitu-stand.png",
+          "x": 890,
+          "y": 1400,
+          "scale": 0.7,
+          "flip": true,
+          "anim": "idle"
+        }
+      ]
+    },
+    {
+      "start": 70.0,
+      "end": 75.76,
+      "set": "home-day",
+      "camera": "closeup",
+      "sfx": {
+        "text": "খটখট খটখট",
+        "x": 660,
+        "y": 980
+      },
+      "chars": [
+        {
+          "img": "mother-sit-ground.png",
+          "x": 540,
+          "y": 1410,
+          "scale": 0.85,
+          "flip": false,
+          "anim": "bob"
+        }
+      ]
+    },
+    {
+      "start": 75.76,
+      "end": 88.28,
+      "set": "yard",
+      "camera": "push_in",
+      "chars": [
+        {
+          "img": "child-stand.png",
+          "x": 480,
+          "y": 1400,
+          "scale": 0.82,
+          "flip": false,
+          "anim": "bob"
+        }
+      ]
+    },
+    {
+      "start": 88.28,
+      "end": 95.0,
+      "set": "yard",
+      "camera": "static",
+      "chars": [
+        {
+          "img": "son-stand.png",
+          "x": 350,
+          "y": 1400,
+          "scale": 0.85,
+          "flip": false,
+          "anim": "idle"
+        },
+        {
+          "img": "chacha-stand.png",
+          "x": 730,
+          "y": 1400,
+          "scale": 0.85,
+          "flip": true,
+          "anim": "idle"
+        }
+      ]
+    },
+    {
+      "start": 95.0,
+      "end": 101.2,
+      "set": "vignette",
+      "vignette": true,
+      "insert": {
+        "type": "land_map"
+      },
+      "chars": [
+        {
+          "img": "father-chest.png",
+          "x": 540,
+          "y": 1480,
+          "scale": 0.72,
+          "flip": false,
+          "anim": "idle"
+        }
+      ]
+    },
+    {
+      "start": 101.2,
+      "end": 111.52,
+      "set": "home-day",
+      "camera": "ots_left",
+      "chars": [
+        {
+          "img": "father-stand.png",
+          "x": 350,
+          "y": 1400,
+          "scale": 0.85,
+          "flip": false,
+          "anim": "speak"
+        },
+        {
+          "img": "mother-stand.png",
+          "x": 730,
+          "y": 1400,
+          "scale": 0.85,
+          "flip": true,
+          "anim": "idle"
+        }
+      ]
+    },
+    {
+      "start": 111.52,
+      "end": 120.79,
+      "set": "home-night",
+      "vignette": true,
+      "camera": "closeup",
+      "chars": [
+        {
+          "img": "mother-sit-ground.png",
+          "x": 540,
+          "y": 1410,
+          "scale": 0.85,
+          "flip": false,
+          "anim": "bob",
+          "propInHand": "bag"
+        }
+      ]
+    },
+    {
+      "start": 120.79,
+      "end": 133.0,
+      "set": "yard",
+      "camera": "static",
+      "chars": [
+        {
+          "img": "father-stand.png",
+          "x": 350,
+          "y": 1400,
+          "scale": 0.85,
+          "flip": false,
+          "anim": "speak"
+        },
+        {
+          "img": "son-stand.png",
+          "x": 730,
+          "y": 1400,
+          "scale": 0.85,
+          "flip": true,
+          "anim": "idle"
+        }
+      ]
+    },
+    {
+      "start": 133.0,
+      "end": 144.68,
+      "set": "saudi-worksite",
+      "camera": "push_in",
+      "chars": [
+        {
+          "img": "son-chest.png",
+          "x": 540,
+          "y": 1400,
+          "scale": 0.85,
+          "flip": false,
+          "anim": "bob"
+        }
+      ]
+    },
+    {
+      "start": 144.68,
+      "end": 153.44,
+      "set": "saudi-room",
+      "camera": "ots_right",
+      "chars": [
+        {
+          "img": "son-sit-bench.png",
+          "x": 360,
+          "y": 1380,
+          "scale": 0.82,
+          "flip": false,
+          "anim": "bob",
+          "propInHand": "bread"
+        },
+        {
+          "img": "chacha-stand.png",
+          "x": 730,
+          "y": 1400,
+          "scale": 0.82,
+          "flip": true,
+          "anim": "idle"
+        }
+      ]
+    },
+    {
+      "start": 153.44,
+      "end": 163.16,
+      "set": "split-phone",
+      "split": {
+        "leftSet": "saudi-room",
+        "rightSet": "home-night",
+        "rightChar": "mother-stand.png"
+      }
+    },
+    {
+      "start": 163.16,
+      "end": 178.0,
+      "set": "split-phone",
+      "split": {
+        "leftSet": "saudi-room",
+        "rightSet": "home-day",
+        "rightChar": "mother-stand.png"
+      }
+    },
+    {
+      "start": 178.0,
+      "end": 189.44,
+      "set": "home-day",
+      "camera": "static",
+      "chars": [
+        {
+          "img": "father-stand.png",
+          "x": 360,
+          "y": 1400,
+          "scale": 0.82,
+          "flip": false,
+          "anim": "idle"
+        },
+        {
+          "img": "mother-stand.png",
+          "x": 720,
+          "y": 1400,
+          "scale": 0.82,
+          "flip": true,
+          "anim": "idle"
+        }
+      ]
+    },
+    {
+      "start": 189.44,
+      "end": 205.52,
+      "set": "split-phone",
+      "split": {
+        "leftSet": "saudi-room",
+        "rightSet": "home-day",
+        "rightChar": "father-phone.png"
+      }
+    },
+    {
+      "start": 205.52,
+      "end": 210.92,
+      "set": "saudi-room",
+      "camera": "push_in",
+      "chars": [
+        {
+          "img": "son-chest.png",
+          "x": 540,
+          "y": 1400,
+          "scale": 0.86,
+          "flip": false,
+          "anim": "bob"
+        }
+      ]
+    },
+    {
+      "start": 210.92,
+      "end": 229.12,
+      "set": "split-phone",
+      "split": {
+        "leftSet": "saudi-room",
+        "rightSet": "yard",
+        "rightChar": "chacha-stand.png"
+      }
+    },
+    {
+      "start": 229.12,
+      "end": 246.64,
+      "set": "yard",
+      "camera": "ots_left",
+      "chars": [
+        {
+          "img": "father-chest.png",
+          "x": 540,
+          "y": 1400,
+          "scale": 0.85,
+          "flip": false,
+          "anim": "walk_in_left"
+        }
+      ]
+    },
+    {
+      "start": 246.64,
+      "end": 259.96,
+      "set": "vignette",
+      "vignette": true,
+      "insert": {
+        "type": "icon_row",
+        "items": [
+          {
+            "icon": "debt",
+            "label": "পুরনো ঋণ শোধ"
+          },
+          {
+            "icon": "tin_box",
+            "label": "ছেলের জন্য সঞ্চয়"
+          }
+        ]
+      }
+    },
+    {
+      "start": 259.96,
+      "end": 265.24,
+      "set": "yard",
+      "camera": "push_in",
+      "chars": [
+        {
+          "img": "father-chest.png",
+          "x": 540,
+          "y": 1400,
+          "scale": 0.88,
+          "flip": false,
+          "anim": "tremble"
+        }
+      ]
+    },
+    {
+      "start": 265.24,
+      "end": 293.074,
+      "set": "home-day",
+      "bed": true,
+      "camera": "static",
+      "chars": [
+        {
+          "img": "father-stand.png",
+          "x": 440,
+          "y": 1180,
+          "scale": 0.78,
+          "flip": false,
+          "anim": "lie_bed"
+        },
+        {
+          "img": "mother-sit-ground.png",
+          "x": 780,
+          "y": 1410,
+          "scale": 0.82,
+          "flip": true,
+          "anim": "tremble"
+        }
+      ]
+    },
+    {
+      "start": 293.074,
+      "end": 305.314,
+      "set": "split-phone",
+      "split": {
+        "leftSet": "saudi-room",
+        "rightSet": "home-night",
+        "rightChar": "chacha-stand.png"
+      }
+    },
+    {
+      "start": 305.314,
+      "end": 323.754,
+      "set": "home-day",
+      "bed": true,
+      "camera": "ots_left",
+      "chars": [
+        {
+          "img": "mother-sit-ground.png",
+          "x": 760,
+          "y": 1410,
+          "scale": 0.85,
+          "flip": true,
+          "anim": "bob",
+          "propInHand": "tin_box"
+        }
+      ]
+    },
+    {
+      "start": 323.754,
+      "end": 327.714,
+      "set": "vignette",
+      "vignette": true,
+      "insert": {
+        "type": "measure_bar",
+        "label": "টিনের বাক্সে সঞ্চয়",
+        "fill": 0.82
+      }
+    },
+    {
+      "start": 327.714,
+      "end": 333.994,
+      "set": "vignette",
+      "vignette": true,
+      "insert": {
+        "type": "icon_row",
+        "items": [
+          {
+            "icon": "sari",
+            "label": "নতুন শাড়ি নয়"
+          },
+          {
+            "icon": "medicine",
+            "label": "ওষুধও নয়"
+          }
+        ]
+      }
+    },
+    {
+      "start": 333.994,
+      "end": 336.714,
+      "set": "vignette",
+      "vignette": true,
+      "insert": {
+        "type": "calendar_slips"
+      }
+    },
+    {
+      "start": 336.714,
+      "end": 344.514,
+      "set": "home-night",
+      "vignette": true,
+      "camera": "closeup",
+      "chars": [
+        {
+          "img": "mother-sit-ground.png",
+          "x": 540,
+          "y": 1410,
+          "scale": 0.85,
+          "flip": false,
+          "anim": "speak"
+        }
+      ]
+    },
+    {
+      "start": 344.514,
+      "end": 349.114,
+      "set": "village-bazaar",
+      "camera": "static",
+      "chars": [
+        {
+          "img": "son-stand.png",
+          "x": 540,
+          "y": 1400,
+          "scale": 0.85,
+          "flip": false,
+          "anim": "idle"
+        }
+      ]
+    },
+    {
+      "start": 349.114,
+      "end": 361.834,
+      "set": "yard",
+      "camera": "static",
+      "chars": [
+        {
+          "img": "father-sit-bench.png",
+          "x": 330,
+          "y": 1380,
+          "scale": 0.82,
+          "flip": false,
+          "anim": "idle"
+        },
+        {
+          "img": "son-sit-bench.png",
+          "x": 560,
+          "y": 1380,
+          "scale": 0.82,
+          "flip": true,
+          "anim": "idle"
+        },
+        {
+          "img": "mother-stand.png",
+          "x": 800,
+          "y": 1400,
+          "scale": 0.82,
+          "flip": true,
+          "anim": "idle"
+        }
+      ]
+    },
+    {
+      "start": 361.834,
+      "end": 367.354,
+      "set": "yard",
+      "camera": "static",
+      "chars": [
+        {
+          "img": "son-stand.png",
+          "x": 250,
+          "y": 1400,
+          "scale": 0.85,
+          "flip": false,
+          "anim": "walk_in_left"
+        },
+        {
+          "img": "chacha-stand.png",
+          "x": 620,
+          "y": 1400,
+          "scale": 0.82,
+          "flip": true,
+          "anim": "idle"
+        },
+        {
+          "img": "mitu-stand.png",
+          "x": 840,
+          "y": 1400,
+          "scale": 0.72,
+          "flip": true,
+          "anim": "idle"
+        }
+      ]
+    },
+    {
+      "start": 367.354,
+      "end": 386.554,
+      "set": "home-day",
+      "bed": true,
+      "camera": "push_in",
+      "chars": [
+        {
+          "img": "father-stand.png",
+          "x": 440,
+          "y": 1180,
+          "scale": 0.78,
+          "flip": false,
+          "anim": "lie_bed"
+        },
+        {
+          "img": "son-sit-ground.png",
+          "x": 760,
+          "y": 1410,
+          "scale": 0.82,
+          "flip": true,
+          "anim": "tremble"
+        }
+      ]
+    },
+    {
+      "start": 386.554,
+      "end": 395.274,
+      "set": "home-day",
+      "bed": true,
+      "camera": "ots_right",
+      "chars": [
+        {
+          "img": "father-stand.png",
+          "x": 440,
+          "y": 1180,
+          "scale": 0.78,
+          "flip": false,
+          "anim": "lie_bed"
+        },
+        {
+          "img": "mother-stand.png",
+          "x": 780,
+          "y": 1400,
+          "scale": 0.82,
+          "flip": true,
+          "anim": "idle"
+        }
+      ]
+    },
+    {
+      "start": 395.274,
+      "end": 401.754,
+      "set": "vignette",
+      "vignette": true,
+      "insert": {
+        "type": "bank_slip"
+      }
+    },
+    {
+      "start": 401.754,
+      "end": 408.034,
+      "set": "vignette",
+      "vignette": true,
+      "camera": "push_in",
+      "insert": {
+        "type": "envelope_rakib"
+      }
+    },
+    {
+      "start": 408.034,
+      "end": 413.43,
+      "set": "home-night",
+      "vignette": true,
+      "camera": "closeup",
+      "chars": [
+        {
+          "img": "son-chest.png",
+          "x": 540,
+          "y": 1400,
+          "scale": 0.88,
+          "flip": false,
+          "anim": "tremble",
+          "propInHand": "letter"
+        }
+      ]
+    },
+    {
+      "start": 413.43,
+      "end": 417.93,
+      "set": "vignette",
+      "vignette": true,
+      "camera": "push_in",
+      "insert": {
+        "type": "letter_karaoke",
+        "title": "বাবার চিঠি",
+        "words": [
+          {
+            "cue_id": 84,
+            "word": "বাবা,",
+            "start": 413.43,
+            "end": 413.658,
+            "source": "acoustic_prop",
+            "id": 882
+          },
+          {
+            "cue_id": 84,
+            "word": "রাকিব,",
+            "start": 413.658,
+            "end": 414.001,
+            "source": "acoustic_prop",
+            "id": 883
+          },
+          {
+            "cue_id": 84,
+            "word": "তুই",
+            "start": 414.001,
+            "end": 414.619,
+            "source": "acoustic_prop",
+            "id": 884
+          },
+          {
+            "cue_id": 84,
+            "word": "যখন",
+            "start": 414.619,
+            "end": 414.961,
+            "source": "acoustic_prop",
+            "id": 885
+          },
+          {
+            "cue_id": 84,
+            "word": "এই",
+            "start": 414.961,
+            "end": 415.189,
+            "source": "acoustic_prop",
+            "id": 886
+          },
+          {
+            "cue_id": 84,
+            "word": "চিঠি",
+            "start": 415.189,
+            "end": 415.418,
+            "source": "acoustic_prop",
+            "id": 887
+          },
+          {
+            "cue_id": 84,
+            "word": "পড়বি,",
+            "start": 415.418,
+            "end": 415.874,
+            "source": "acoustic_prop",
+            "id": 888
+          },
+          {
+            "cue_id": 84,
+            "word": "তখন",
+            "start": 415.874,
+            "end": 416.576,
+            "source": "acoustic_prop",
+            "id": 889
+          },
+          {
+            "cue_id": 84,
+            "word": "হয়তো",
+            "start": 416.576,
+            "end": 417.033,
+            "source": "acoustic_prop",
+            "id": 890
+          },
+          {
+            "cue_id": 84,
+            "word": "আমি",
+            "start": 417.033,
+            "end": 417.261,
+            "source": "acoustic_prop",
+            "id": 891
+          },
+          {
+            "cue_id": 84,
+            "word": "তোর",
+            "start": 417.261,
+            "end": 417.489,
+            "source": "acoustic_prop",
+            "id": 892
+          },
+          {
+            "cue_id": 84,
+            "word": "পাশে",
+            "start": 417.489,
+            "end": 417.718,
+            "source": "acoustic_prop",
+            "id": 893
+          },
+          {
+            "cue_id": 84,
+            "word": "থাকব,",
+            "start": 417.718,
+            "end": 418.06,
+            "source": "acoustic_prop",
+            "id": 894
+          },
+          {
+            "cue_id": 85,
+            "word": "আবার",
+            "start": 418.4,
+            "end": 418.692,
+            "source": "acoustic_island",
+            "id": 895
+          },
+          {
+            "cue_id": 85,
+            "word": "হয়তো",
+            "start": 418.692,
+            "end": 419.081,
+            "source": "acoustic_island",
+            "id": 896
+          },
+          {
+            "cue_id": 85,
+            "word": "থাকব",
+            "start": 419.081,
+            "end": 419.373,
+            "source": "acoustic_island",
+            "id": 897
+          },
+          {
+            "cue_id": 85,
+            "word": "না।",
+            "start": 419.373,
+            "end": 419.47,
+            "source": "acoustic_island",
+            "id": 898
+          },
+          {
+            "cue_id": 85,
+            "word": "তুই",
+            "start": 420.02,
+            "end": 420.229,
+            "source": "acoustic_island",
+            "id": 899
+          }
+        ]
+      },
+      "chars": [
+        {
+          "img": "son-chest.png",
+          "x": 260,
+          "y": 1480,
+          "scale": 0.65,
+          "flip": false,
+          "anim": "tremble",
+          "propInHand": "letter"
+        }
+      ]
+    },
+    {
+      "start": 417.93,
+      "end": 420.229,
+      "set": "yard",
+      "vignette": true,
+      "camera": "push_in",
+      "chars": [
+        {
+          "img": "father-chest.png",
+          "x": 540,
+          "y": 1400,
+          "scale": 0.85,
+          "flip": false,
+          "anim": "bob"
+        }
+      ],
+      "insert": {
+        "type": "land_map"
+      }
+    },
+    {
+      "start": 420.229,
+      "end": 424.729,
+      "set": "vignette",
+      "vignette": true,
+      "camera": "push_in",
+      "insert": {
+        "type": "letter_karaoke",
+        "title": "বাবার চিঠি",
+        "words": [
+          {
+            "cue_id": 85,
+            "word": "বিদেশ",
+            "start": 420.229,
+            "end": 420.542,
+            "source": "acoustic_island",
+            "id": 900
+          },
+          {
+            "cue_id": 85,
+            "word": "যাওয়ার",
+            "start": 420.542,
+            "end": 421.064,
+            "source": "acoustic_island",
+            "id": 901
+          },
+          {
+            "cue_id": 85,
+            "word": "সময়",
+            "start": 421.064,
+            "end": 421.482,
+            "source": "acoustic_island",
+            "id": 902
+          },
+          {
+            "cue_id": 85,
+            "word": "যে",
+            "start": 421.482,
+            "end": 421.587,
+            "source": "acoustic_island",
+            "id": 903
+          },
+          {
+            "cue_id": 85,
+            "word": "জমিটুকু",
+            "start": 421.587,
+            "end": 422.004,
+            "source": "acoustic_island",
+            "id": 904
+          },
+          {
+            "cue_id": 85,
+            "word": "বিক্রি",
+            "start": 422.004,
+            "end": 422.318,
+            "source": "acoustic_island",
+            "id": 905
+          },
+          {
+            "cue_id": 85,
+            "word": "করেছিলাম,",
+            "start": 422.318,
+            "end": 422.84,
+            "source": "acoustic_island",
+            "id": 906
+          },
+          {
+            "cue_id": 86,
+            "word": "সেটা",
+            "start": 423.2,
+            "end": 423.422,
+            "source": "acoustic_prop",
+            "id": 907
+          },
+          {
+            "cue_id": 86,
+            "word": "ছিল",
+            "start": 423.422,
+            "end": 423.645,
+            "source": "acoustic_prop",
+            "id": 908
+          },
+          {
+            "cue_id": 86,
+            "word": "আমার",
+            "start": 423.645,
+            "end": 423.978,
+            "source": "acoustic_prop",
+            "id": 909
+          },
+          {
+            "cue_id": 86,
+            "word": "বাবার",
+            "start": 423.978,
+            "end": 424.312,
+            "source": "acoustic_prop",
+            "id": 910
+          },
+          {
+            "cue_id": 86,
+            "word": "দেওয়া",
+            "start": 424.312,
+            "end": 424.756,
+            "source": "acoustic_prop",
+            "id": 911
+          },
+          {
+            "cue_id": 86,
+            "word": "শেষ",
+            "start": 424.756,
+            "end": 424.979,
+            "source": "acoustic_prop",
+            "id": 912
+          },
+          {
+            "cue_id": 86,
+            "word": "স্মৃতি।",
+            "start": 424.979,
+            "end": 425.312,
+            "source": "acoustic_prop",
+            "id": 913
+          },
+          {
+            "cue_id": 86,
+            "word": "কিন্তু",
+            "start": 425.312,
+            "end": 426.146,
+            "source": "acoustic_prop",
+            "id": 914
+          },
+          {
+            "cue_id": 86,
+            "word": "আমি",
+            "start": 426.146,
+            "end": 426.368,
+            "source": "acoustic_prop",
+            "id": 915
+          },
+          {
+            "cue_id": 86,
+            "word": "একটুও",
+            "start": 426.368,
+            "end": 426.983,
+            "source": "acoustic_prop",
+            "id": 916
+          },
+          {
+            "cue_id": 86,
+            "word": "কষ্ট",
+            "start": 426.983,
+            "end": 427.316,
+            "source": "acoustic_prop",
+            "id": 917
+          }
+        ]
+      },
+      "chars": [
+        {
+          "img": "son-chest.png",
+          "x": 260,
+          "y": 1480,
+          "scale": 0.65,
+          "flip": false,
+          "anim": "tremble",
+          "propInHand": "letter"
+        }
+      ]
+    },
+    {
+      "start": 424.729,
+      "end": 427.316,
+      "set": "home-night",
+      "vignette": true,
+      "camera": "closeup",
+      "chars": [
+        {
+          "img": "mother-sit-ground.png",
+          "x": 540,
+          "y": 1410,
+          "scale": 0.85,
+          "flip": false,
+          "anim": "bob",
+          "propInHand": "tin_box"
+        }
+      ]
+    },
+    {
+      "start": 427.316,
+      "end": 431.816,
+      "set": "vignette",
+      "vignette": true,
+      "camera": "push_in",
+      "insert": {
+        "type": "letter_karaoke",
+        "title": "বাবার চিঠি",
+        "words": [
+          {
+            "cue_id": 86,
+            "word": "পাইনি,",
+            "start": 427.316,
+            "end": 427.65,
+            "source": "acoustic_prop",
+            "id": 918
+          },
+          {
+            "cue_id": 87,
+            "word": "কারণ",
+            "start": 428.17,
+            "end": 428.523,
+            "source": "acoustic_prop",
+            "id": 919
+          },
+          {
+            "cue_id": 87,
+            "word": "ভেবেছিলাম",
+            "start": 428.523,
+            "end": 429.112,
+            "source": "acoustic_prop",
+            "id": 920
+          },
+          {
+            "cue_id": 87,
+            "word": "আমার",
+            "start": 429.112,
+            "end": 429.705,
+            "source": "acoustic_prop",
+            "id": 921
+          },
+          {
+            "cue_id": 87,
+            "word": "ছেলে",
+            "start": 429.705,
+            "end": 429.94,
+            "source": "acoustic_prop",
+            "id": 922
+          },
+          {
+            "cue_id": 87,
+            "word": "একদিন",
+            "start": 429.94,
+            "end": 430.411,
+            "source": "acoustic_prop",
+            "id": 923
+          },
+          {
+            "cue_id": 87,
+            "word": "নিজের",
+            "start": 430.411,
+            "end": 430.764,
+            "source": "acoustic_prop",
+            "id": 924
+          },
+          {
+            "cue_id": 87,
+            "word": "পায়ে",
+            "start": 430.764,
+            "end": 431.117,
+            "source": "acoustic_prop",
+            "id": 925
+          },
+          {
+            "cue_id": 87,
+            "word": "দাঁড়াবে।",
+            "start": 431.117,
+            "end": 432.338,
+            "source": "acoustic_prop",
+            "id": 926
+          },
+          {
+            "cue_id": 87,
+            "word": "তুই",
+            "start": 432.338,
+            "end": 432.574,
+            "source": "acoustic_prop",
+            "id": 927
+          },
+          {
+            "cue_id": 87,
+            "word": "যে",
+            "start": 432.574,
+            "end": 432.691,
+            "source": "acoustic_prop",
+            "id": 928
+          },
+          {
+            "cue_id": 87,
+            "word": "টাকা",
+            "start": 432.691,
+            "end": 432.927,
+            "source": "acoustic_prop",
+            "id": 929
+          },
+          {
+            "cue_id": 87,
+            "word": "পাঠাস,",
+            "start": 432.927,
+            "end": 433.28,
+            "source": "acoustic_prop",
+            "id": 930
+          },
+          {
+            "cue_id": 88,
+            "word": "তার",
+            "start": 433.15,
+            "end": 433.623,
+            "source": "acoustic_prop",
+            "id": 931
+          },
+          {
+            "cue_id": 88,
+            "word": "সবটুকু",
+            "start": 433.623,
+            "end": 434.068,
+            "source": "acoustic_prop",
+            "id": 932
+          },
+          {
+            "cue_id": 88,
+            "word": "আমরা",
+            "start": 434.068,
+            "end": 434.402,
+            "source": "acoustic_prop",
+            "id": 933
+          },
+          {
+            "cue_id": 88,
+            "word": "খরচ",
+            "start": 434.402,
+            "end": 434.736,
+            "source": "acoustic_prop",
+            "id": 934
+          },
+          {
+            "cue_id": 88,
+            "word": "করিনি;",
+            "start": 434.736,
+            "end": 435.792,
+            "source": "acoustic_prop",
+            "id": 935
+          }
+        ]
+      },
+      "chars": [
+        {
+          "img": "son-chest.png",
+          "x": 260,
+          "y": 1480,
+          "scale": 0.65,
+          "flip": false,
+          "anim": "tremble",
+          "propInHand": "letter"
+        }
+      ]
+    },
+    {
+      "start": 431.816,
+      "end": 435.792,
+      "set": "yard",
+      "vignette": true,
+      "camera": "ots_left",
+      "chars": [
+        {
+          "img": "father-stand.png",
+          "x": 540,
+          "y": 1400,
+          "scale": 0.85,
+          "flip": false,
+          "anim": "bob"
+        }
+      ]
+    },
+    {
+      "start": 435.792,
+      "end": 440.292,
+      "set": "vignette",
+      "vignette": true,
+      "camera": "push_in",
+      "insert": {
+        "type": "letter_karaoke",
+        "title": "বাবার চিঠি",
+        "words": [
+          {
+            "cue_id": 88,
+            "word": "তোর",
+            "start": 435.792,
+            "end": 436.015,
+            "source": "acoustic_prop",
+            "id": 936
+          },
+          {
+            "cue_id": 88,
+            "word": "মা",
+            "start": 436.015,
+            "end": 436.126,
+            "source": "acoustic_prop",
+            "id": 937
+          },
+          {
+            "cue_id": 88,
+            "word": "প্রতিটি",
+            "start": 436.126,
+            "end": 436.721,
+            "source": "acoustic_prop",
+            "id": 938
+          },
+          {
+            "cue_id": 88,
+            "word": "টাকা",
+            "start": 436.721,
+            "end": 436.944,
+            "source": "acoustic_prop",
+            "id": 939
+          },
+          {
+            "cue_id": 88,
+            "word": "যত্ন",
+            "start": 436.944,
+            "end": 437.278,
+            "source": "acoustic_prop",
+            "id": 940
+          },
+          {
+            "cue_id": 88,
+            "word": "করে",
+            "start": 437.278,
+            "end": 437.501,
+            "source": "acoustic_prop",
+            "id": 941
+          },
+          {
+            "cue_id": 88,
+            "word": "জমিয়ে",
+            "start": 437.501,
+            "end": 437.946,
+            "source": "acoustic_prop",
+            "id": 942
+          },
+          {
+            "cue_id": 88,
+            "word": "রেখেছে।",
+            "start": 437.946,
+            "end": 438.28,
+            "source": "acoustic_prop",
+            "id": 943
+          },
+          {
+            "cue_id": 88,
+            "word": "আমি",
+            "start": 438.28,
+            "end": 438.993,
+            "source": "acoustic_prop",
+            "id": 944
+          },
+          {
+            "cue_id": 88,
+            "word": "নিজের",
+            "start": 438.993,
+            "end": 439.327,
+            "source": "acoustic_prop",
+            "id": 945
+          },
+          {
+            "cue_id": 88,
+            "word": "কাজ",
+            "start": 439.327,
+            "end": 439.55,
+            "source": "acoustic_prop",
+            "id": 946
+          },
+          {
+            "cue_id": 89,
+            "word": "করে",
+            "start": 439.63,
+            "end": 439.899,
+            "source": "acoustic_prop",
+            "id": 947
+          },
+          {
+            "cue_id": 89,
+            "word": "যতটুকু",
+            "start": 439.899,
+            "end": 440.436,
+            "source": "acoustic_prop",
+            "id": 948
+          },
+          {
+            "cue_id": 89,
+            "word": "পেরেছি,",
+            "start": 440.436,
+            "end": 440.839,
+            "source": "acoustic_prop",
+            "id": 949
+          },
+          {
+            "cue_id": 89,
+            "word": "সংসার",
+            "start": 440.839,
+            "end": 441.452,
+            "source": "acoustic_prop",
+            "id": 950
+          },
+          {
+            "cue_id": 89,
+            "word": "চালিয়েছি।",
+            "start": 441.452,
+            "end": 442.124,
+            "source": "acoustic_prop",
+            "id": 951
+          },
+          {
+            "cue_id": 89,
+            "word": "ভুলেও",
+            "start": 442.124,
+            "end": 443.176,
+            "source": "acoustic_prop",
+            "id": 952
+          },
+          {
+            "cue_id": 89,
+            "word": "ভাবিস",
+            "start": 443.176,
+            "end": 443.579,
+            "source": "acoustic_prop",
+            "id": 953
+          }
+        ]
+      },
+      "chars": [
+        {
+          "img": "son-chest.png",
+          "x": 260,
+          "y": 1480,
+          "scale": 0.65,
+          "flip": false,
+          "anim": "tremble",
+          "propInHand": "letter"
+        }
+      ]
+    },
+    {
+      "start": 440.292,
+      "end": 443.579,
+      "set": "home-night",
+      "vignette": true,
+      "camera": "closeup",
+      "chars": [
+        {
+          "img": "son-chest.png",
+          "x": 540,
+          "y": 1400,
+          "scale": 0.88,
+          "flip": false,
+          "anim": "tremble",
+          "propInHand": "letter"
+        }
+      ]
+    },
+    {
+      "start": 443.579,
+      "end": 448.079,
+      "set": "vignette",
+      "vignette": true,
+      "camera": "push_in",
+      "insert": {
+        "type": "letter_karaoke",
+        "title": "বাবার চিঠি",
+        "words": [
+          {
+            "cue_id": 89,
+            "word": "না,",
+            "start": 443.579,
+            "end": 443.714,
+            "source": "acoustic_prop",
+            "id": 954
+          },
+          {
+            "cue_id": 89,
+            "word": "তোর",
+            "start": 443.714,
+            "end": 444.312,
+            "source": "acoustic_prop",
+            "id": 955
+          },
+          {
+            "cue_id": 89,
+            "word": "পাঠানো",
+            "start": 444.312,
+            "end": 444.715,
+            "source": "acoustic_prop",
+            "id": 956
+          },
+          {
+            "cue_id": 89,
+            "word": "টাকা",
+            "start": 444.715,
+            "end": 444.984,
+            "source": "acoustic_prop",
+            "id": 957
+          },
+          {
+            "cue_id": 89,
+            "word": "আমাদের",
+            "start": 444.984,
+            "end": 445.521,
+            "source": "acoustic_prop",
+            "id": 958
+          },
+          {
+            "cue_id": 89,
+            "word": "কাজে",
+            "start": 445.521,
+            "end": 445.79,
+            "source": "acoustic_prop",
+            "id": 959
+          },
+          {
+            "cue_id": 90,
+            "word": "আসেনি।",
+            "start": 445.75,
+            "end": 446.105,
+            "source": "acoustic_prop",
+            "id": 960
+          },
+          {
+            "cue_id": 90,
+            "word": "এই",
+            "start": 446.105,
+            "end": 446.892,
+            "source": "acoustic_prop",
+            "id": 961
+          },
+          {
+            "cue_id": 90,
+            "word": "টাকায়",
+            "start": 446.892,
+            "end": 447.366,
+            "source": "acoustic_prop",
+            "id": 962
+          },
+          {
+            "cue_id": 90,
+            "word": "পুরোনো",
+            "start": 447.366,
+            "end": 447.891,
+            "source": "acoustic_prop",
+            "id": 963
+          },
+          {
+            "cue_id": 90,
+            "word": "ঋণ",
+            "start": 447.891,
+            "end": 448.128,
+            "source": "acoustic_prop",
+            "id": 964
+          },
+          {
+            "cue_id": 90,
+            "word": "শোধ",
+            "start": 448.128,
+            "end": 448.365,
+            "source": "acoustic_prop",
+            "id": 965
+          },
+          {
+            "cue_id": 90,
+            "word": "হয়েছে,",
+            "start": 448.365,
+            "end": 448.838,
+            "source": "acoustic_prop",
+            "id": 966
+          },
+          {
+            "cue_id": 90,
+            "word": "আর",
+            "start": 448.838,
+            "end": 449.515,
+            "source": "acoustic_prop",
+            "id": 967
+          },
+          {
+            "cue_id": 90,
+            "word": "বাকিটা",
+            "start": 449.515,
+            "end": 449.871,
+            "source": "acoustic_prop",
+            "id": 968
+          },
+          {
+            "cue_id": 90,
+            "word": "তোর",
+            "start": 449.871,
+            "end": 450.337,
+            "source": "acoustic_prop",
+            "id": 969
+          },
+          {
+            "cue_id": 90,
+            "word": "জন্য",
+            "start": 450.337,
+            "end": 450.693,
+            "source": "acoustic_prop",
+            "id": 970
+          },
+          {
+            "cue_id": 90,
+            "word": "রাখা",
+            "start": 450.693,
+            "end": 450.929,
+            "source": "acoustic_prop",
+            "id": 971
+          }
+        ]
+      },
+      "chars": [
+        {
+          "img": "son-chest.png",
+          "x": 260,
+          "y": 1480,
+          "scale": 0.65,
+          "flip": false,
+          "anim": "tremble",
+          "propInHand": "letter"
+        }
+      ]
+    },
+    {
+      "start": 448.079,
+      "end": 450.929,
+      "set": "yard",
+      "vignette": true,
+      "camera": "push_in",
+      "chars": [
+        {
+          "img": "father-chest.png",
+          "x": 540,
+          "y": 1400,
+          "scale": 0.85,
+          "flip": false,
+          "anim": "bob"
+        }
+      ],
+      "insert": {
+        "type": "land_map"
+      }
+    },
+    {
+      "start": 450.929,
+      "end": 455.429,
+      "set": "vignette",
+      "vignette": true,
+      "camera": "push_in",
+      "insert": {
+        "type": "letter_karaoke",
+        "title": "বাবার চিঠি",
+        "words": [
+          {
+            "cue_id": 90,
+            "word": "হয়েছে।",
+            "start": 450.929,
+            "end": 451.993,
+            "source": "acoustic_prop",
+            "id": 972
+          },
+          {
+            "cue_id": 90,
+            "word": "বাবা,",
+            "start": 451.993,
+            "end": 452.23,
+            "source": "acoustic_prop",
+            "id": 973
+          },
+          {
+            "cue_id": 91,
+            "word": "একটা",
+            "start": 452.68,
+            "end": 453.001,
+            "source": "acoustic_prop",
+            "id": 974
+          },
+          {
+            "cue_id": 91,
+            "word": "কথা",
+            "start": 453.001,
+            "end": 453.215,
+            "source": "acoustic_prop",
+            "id": 975
+          },
+          {
+            "cue_id": 91,
+            "word": "মনে",
+            "start": 453.215,
+            "end": 453.43,
+            "source": "acoustic_prop",
+            "id": 976
+          },
+          {
+            "cue_id": 91,
+            "word": "রাখিস।",
+            "start": 453.43,
+            "end": 453.751,
+            "source": "acoustic_prop",
+            "id": 977
+          },
+          {
+            "cue_id": 91,
+            "word": "আমরা",
+            "start": 453.751,
+            "end": 454.472,
+            "source": "acoustic_prop",
+            "id": 978
+          },
+          {
+            "cue_id": 91,
+            "word": "তোকে",
+            "start": 454.472,
+            "end": 454.686,
+            "source": "acoustic_prop",
+            "id": 979
+          },
+          {
+            "cue_id": 91,
+            "word": "বিদেশ",
+            "start": 454.686,
+            "end": 455.007,
+            "source": "acoustic_prop",
+            "id": 980
+          },
+          {
+            "cue_id": 91,
+            "word": "পাঠিয়েছিলাম",
+            "start": 455.007,
+            "end": 455.757,
+            "source": "acoustic_prop",
+            "id": 981
+          },
+          {
+            "cue_id": 91,
+            "word": "আমাদের",
+            "start": 455.757,
+            "end": 456.365,
+            "source": "acoustic_prop",
+            "id": 982
+          },
+          {
+            "cue_id": 91,
+            "word": "ভালো",
+            "start": 456.365,
+            "end": 456.579,
+            "source": "acoustic_prop",
+            "id": 983
+          },
+          {
+            "cue_id": 91,
+            "word": "রাখার",
+            "start": 456.579,
+            "end": 456.9,
+            "source": "acoustic_prop",
+            "id": 984
+          },
+          {
+            "cue_id": 91,
+            "word": "জন্য",
+            "start": 456.9,
+            "end": 457.222,
+            "source": "acoustic_prop",
+            "id": 985
+          },
+          {
+            "cue_id": 91,
+            "word": "নয়;",
+            "start": 457.222,
+            "end": 457.65,
+            "source": "acoustic_prop",
+            "id": 986
+          },
+          {
+            "cue_id": 92,
+            "word": "আমরা",
+            "start": 458.26,
+            "end": 458.608,
+            "source": "acoustic_prop",
+            "id": 987
+          },
+          {
+            "cue_id": 92,
+            "word": "চেয়েছিলাম",
+            "start": 458.608,
+            "end": 459.514,
+            "source": "acoustic_prop",
+            "id": 988
+          },
+          {
+            "cue_id": 92,
+            "word": "তোর",
+            "start": 459.514,
+            "end": 459.746,
+            "source": "acoustic_prop",
+            "id": 989
+          }
+        ]
+      },
+      "chars": [
+        {
+          "img": "son-chest.png",
+          "x": 260,
+          "y": 1480,
+          "scale": 0.65,
+          "flip": false,
+          "anim": "tremble",
+          "propInHand": "letter"
+        }
+      ]
+    },
+    {
+      "start": 455.429,
+      "end": 459.746,
+      "set": "home-night",
+      "vignette": true,
+      "camera": "closeup",
+      "chars": [
+        {
+          "img": "mother-sit-ground.png",
+          "x": 540,
+          "y": 1410,
+          "scale": 0.85,
+          "flip": false,
+          "anim": "bob",
+          "propInHand": "tin_box"
+        }
+      ]
+    },
+    {
+      "start": 459.746,
+      "end": 464.246,
+      "set": "vignette",
+      "vignette": true,
+      "camera": "push_in",
+      "insert": {
+        "type": "letter_karaoke",
+        "title": "বাবার চিঠি",
+        "words": [
+          {
+            "cue_id": 92,
+            "word": "জীবনটা",
+            "start": 459.746,
+            "end": 460.21,
+            "source": "acoustic_prop",
+            "id": 990
+          },
+          {
+            "cue_id": 92,
+            "word": "ভালো",
+            "start": 460.21,
+            "end": 460.442,
+            "source": "acoustic_prop",
+            "id": 991
+          },
+          {
+            "cue_id": 92,
+            "word": "হোক।",
+            "start": 460.442,
+            "end": 461.234,
+            "source": "acoustic_prop",
+            "id": 992
+          },
+          {
+            "cue_id": 92,
+            "word": "কিন্তু",
+            "start": 461.234,
+            "end": 461.582,
+            "source": "acoustic_prop",
+            "id": 993
+          },
+          {
+            "cue_id": 92,
+            "word": "তুই",
+            "start": 461.582,
+            "end": 461.814,
+            "source": "acoustic_prop",
+            "id": 994
+          },
+          {
+            "cue_id": 92,
+            "word": "যদি",
+            "start": 461.814,
+            "end": 462.046,
+            "source": "acoustic_prop",
+            "id": 995
+          },
+          {
+            "cue_id": 92,
+            "word": "সারাজীবন",
+            "start": 462.046,
+            "end": 462.626,
+            "source": "acoustic_prop",
+            "id": 996
+          },
+          {
+            "cue_id": 92,
+            "word": "বিদেশে",
+            "start": 462.626,
+            "end": 462.974,
+            "source": "acoustic_prop",
+            "id": 997
+          },
+          {
+            "cue_id": 92,
+            "word": "থেকে",
+            "start": 462.974,
+            "end": 463.206,
+            "source": "acoustic_prop",
+            "id": 998
+          },
+          {
+            "cue_id": 92,
+            "word": "আমাদের",
+            "start": 463.206,
+            "end": 463.67,
+            "source": "acoustic_prop",
+            "id": 999
+          },
+          {
+            "cue_id": 93,
+            "word": "জন্য",
+            "start": 463.71,
+            "end": 464.108,
+            "source": "acoustic_prop",
+            "id": 1000
+          },
+          {
+            "cue_id": 93,
+            "word": "কষ্ট",
+            "start": 464.108,
+            "end": 464.506,
+            "source": "acoustic_prop",
+            "id": 1001
+          },
+          {
+            "cue_id": 93,
+            "word": "করিস,",
+            "start": 464.506,
+            "end": 464.904,
+            "source": "acoustic_prop",
+            "id": 1002
+          },
+          {
+            "cue_id": 93,
+            "word": "তাহলে",
+            "start": 464.904,
+            "end": 465.622,
+            "source": "acoustic_prop",
+            "id": 1003
+          },
+          {
+            "cue_id": 93,
+            "word": "সেই",
+            "start": 465.622,
+            "end": 465.887,
+            "source": "acoustic_prop",
+            "id": 1004
+          },
+          {
+            "cue_id": 93,
+            "word": "ভালো",
+            "start": 465.887,
+            "end": 466.153,
+            "source": "acoustic_prop",
+            "id": 1005
+          },
+          {
+            "cue_id": 93,
+            "word": "থাকার",
+            "start": 466.153,
+            "end": 466.551,
+            "source": "acoustic_prop",
+            "id": 1006
+          },
+          {
+            "cue_id": 93,
+            "word": "কোনো",
+            "start": 466.551,
+            "end": 466.956,
+            "source": "acoustic_prop",
+            "id": 1007
+          }
+        ]
+      },
+      "chars": [
+        {
+          "img": "son-chest.png",
+          "x": 260,
+          "y": 1480,
+          "scale": 0.65,
+          "flip": false,
+          "anim": "tremble",
+          "propInHand": "letter"
+        }
+      ]
+    },
+    {
+      "start": 464.246,
+      "end": 466.956,
+      "set": "yard",
+      "vignette": true,
+      "camera": "ots_left",
+      "chars": [
+        {
+          "img": "father-stand.png",
+          "x": 540,
+          "y": 1400,
+          "scale": 0.85,
+          "flip": false,
+          "anim": "bob"
+        }
+      ]
+    },
+    {
+      "start": 466.956,
+      "end": 471.456,
+      "set": "vignette",
+      "vignette": true,
+      "camera": "push_in",
+      "insert": {
+        "type": "letter_karaoke",
+        "title": "বাবার চিঠি",
+        "words": [
+          {
+            "cue_id": 93,
+            "word": "মানে",
+            "start": 466.956,
+            "end": 467.221,
+            "source": "acoustic_prop",
+            "id": 1008
+          },
+          {
+            "cue_id": 93,
+            "word": "নেই।",
+            "start": 467.221,
+            "end": 468.147,
+            "source": "acoustic_prop",
+            "id": 1009
+          },
+          {
+            "cue_id": 93,
+            "word": "যদি",
+            "start": 468.147,
+            "end": 468.412,
+            "source": "acoustic_prop",
+            "id": 1010
+          },
+          {
+            "cue_id": 93,
+            "word": "পারিস,",
+            "start": 468.412,
+            "end": 468.81,
+            "source": "acoustic_prop",
+            "id": 1011
+          },
+          {
+            "cue_id": 94,
+            "word": "একদিন",
+            "start": 469.14,
+            "end": 469.6,
+            "source": "acoustic_island",
+            "id": 1012
+          },
+          {
+            "cue_id": 94,
+            "word": "বাড়ি",
+            "start": 469.6,
+            "end": 469.945,
+            "source": "acoustic_island",
+            "id": 1013
+          },
+          {
+            "cue_id": 94,
+            "word": "ফিরে",
+            "start": 469.945,
+            "end": 470.175,
+            "source": "acoustic_island",
+            "id": 1014
+          },
+          {
+            "cue_id": 94,
+            "word": "আসিস।",
+            "start": 470.175,
+            "end": 470.52,
+            "source": "acoustic_island",
+            "id": 1015
+          },
+          {
+            "cue_id": 94,
+            "word": "তোর",
+            "start": 470.93,
+            "end": 471.206,
+            "source": "acoustic_island",
+            "id": 1016
+          },
+          {
+            "cue_id": 94,
+            "word": "মায়ের",
+            "start": 471.206,
+            "end": 471.759,
+            "source": "acoustic_island",
+            "id": 1017
+          },
+          {
+            "cue_id": 94,
+            "word": "পাশে",
+            "start": 471.759,
+            "end": 472.036,
+            "source": "acoustic_island",
+            "id": 1018
+          },
+          {
+            "cue_id": 94,
+            "word": "বসে",
+            "start": 472.036,
+            "end": 472.312,
+            "source": "acoustic_island",
+            "id": 1019
+          },
+          {
+            "cue_id": 94,
+            "word": "একটু",
+            "start": 472.312,
+            "end": 472.727,
+            "source": "acoustic_island",
+            "id": 1020
+          },
+          {
+            "cue_id": 94,
+            "word": "ভাত",
+            "start": 472.727,
+            "end": 473.004,
+            "source": "acoustic_island",
+            "id": 1021
+          },
+          {
+            "cue_id": 94,
+            "word": "খাস,",
+            "start": 473.004,
+            "end": 473.28,
+            "source": "acoustic_island",
+            "id": 1022
+          },
+          {
+            "cue_id": 94,
+            "word": "আমার",
+            "start": 473.71,
+            "end": 474.094,
+            "source": "acoustic_island",
+            "id": 1023
+          },
+          {
+            "cue_id": 94,
+            "word": "সঙ্গে",
+            "start": 474.094,
+            "end": 474.478,
+            "source": "acoustic_island",
+            "id": 1024
+          },
+          {
+            "cue_id": 94,
+            "word": "উঠানে",
+            "start": 474.478,
+            "end": 474.862,
+            "source": "acoustic_island",
+            "id": 1025
+          }
+        ]
+      },
+      "chars": [
+        {
+          "img": "son-chest.png",
+          "x": 260,
+          "y": 1480,
+          "scale": 0.65,
+          "flip": false,
+          "anim": "tremble",
+          "propInHand": "letter"
+        }
+      ]
+    },
+    {
+      "start": 471.456,
+      "end": 474.862,
+      "set": "home-night",
+      "vignette": true,
+      "camera": "closeup",
+      "chars": [
+        {
+          "img": "son-chest.png",
+          "x": 540,
+          "y": 1400,
+          "scale": 0.88,
+          "flip": false,
+          "anim": "tremble",
+          "propInHand": "letter"
+        }
+      ]
+    },
+    {
+      "start": 474.862,
+      "end": 479.362,
+      "set": "vignette",
+      "vignette": true,
+      "camera": "push_in",
+      "insert": {
+        "type": "letter_karaoke",
+        "title": "বাবার চিঠি",
+        "words": [
+          {
+            "cue_id": 94,
+            "word": "একটু",
+            "start": 474.862,
+            "end": 475.246,
+            "source": "acoustic_island",
+            "id": 1026
+          },
+          {
+            "cue_id": 94,
+            "word": "বসিস।",
+            "start": 475.246,
+            "end": 475.63,
+            "source": "acoustic_island",
+            "id": 1027
+          },
+          {
+            "cue_id": 95,
+            "word": "আমাদের",
+            "start": 475.94,
+            "end": 476.448,
+            "source": "acoustic_prop",
+            "id": 1028
+          },
+          {
+            "cue_id": 95,
+            "word": "আর",
+            "start": 476.448,
+            "end": 476.702,
+            "source": "acoustic_prop",
+            "id": 1029
+          },
+          {
+            "cue_id": 95,
+            "word": "কিছু",
+            "start": 476.702,
+            "end": 476.956,
+            "source": "acoustic_prop",
+            "id": 1030
+          },
+          {
+            "cue_id": 95,
+            "word": "লাগবে",
+            "start": 476.956,
+            "end": 477.977,
+            "source": "acoustic_prop",
+            "id": 1031
+          },
+          {
+            "cue_id": 95,
+            "word": "না।",
+            "start": 477.977,
+            "end": 478.104,
+            "source": "acoustic_prop",
+            "id": 1032
+          },
+          {
+            "cue_id": 95,
+            "word": "ইতি,",
+            "start": 478.104,
+            "end": 478.748,
+            "source": "acoustic_prop",
+            "id": 1033
+          },
+          {
+            "cue_id": 95,
+            "word": "তোর",
+            "start": 478.748,
+            "end": 479.002,
+            "source": "acoustic_prop",
+            "id": 1034
+          },
+          {
+            "cue_id": 95,
+            "word": "বাবা।",
+            "start": 479.002,
+            "end": 479.886,
+            "source": "acoustic_prop",
+            "id": 1035
+          }
+        ]
+      },
+      "chars": [
+        {
+          "img": "son-chest.png",
+          "x": 260,
+          "y": 1480,
+          "scale": 0.65,
+          "flip": false,
+          "anim": "tremble",
+          "propInHand": "letter"
+        }
+      ]
+    },
+    {
+      "start": 479.362,
+      "end": 479.886,
+      "set": "yard",
+      "vignette": true,
+      "camera": "push_in",
+      "chars": [
+        {
+          "img": "father-chest.png",
+          "x": 540,
+          "y": 1400,
+          "scale": 0.85,
+          "flip": false,
+          "anim": "bob"
+        }
+      ],
+      "insert": {
+        "type": "land_map"
+      }
+    },
+    {
+      "start": 479.886,
+      "end": 499.594,
+      "set": "home-day",
+      "camera": "push_in",
+      "chars": [
+        {
+          "img": "mother-stand.png",
+          "x": 360,
+          "y": 1400,
+          "scale": 0.85,
+          "flip": false,
+          "anim": "speak"
+        },
+        {
+          "img": "son-sit-ground.png",
+          "x": 700,
+          "y": 1410,
+          "scale": 0.85,
+          "flip": true,
+          "anim": "tremble"
+        }
+      ]
+    },
+    {
+      "start": 499.594,
+      "end": 509.274,
+      "set": "vignette",
+      "vignette": true,
+      "insert": {
+        "type": "object_closeup",
+        "label": "রাকিব দেশে ফিরলে গরুর মাংস রান্না করব"
+      }
+    },
+    {
+      "start": 509.274,
+      "end": 522.274,
+      "set": "home-day",
+      "camera": "closeup",
+      "chars": [
+        {
+          "img": "son-chest.png",
+          "x": 360,
+          "y": 1400,
+          "scale": 0.85,
+          "flip": false,
+          "anim": "tremble",
+          "propInHand": "note"
+        },
+        {
+          "img": "mother-stand.png",
+          "x": 720,
+          "y": 1400,
+          "scale": 0.82,
+          "flip": true,
+          "anim": "bob"
+        }
+      ]
+    },
+    {
+      "start": 522.274,
+      "end": 527.394,
+      "set": "village-bazaar",
+      "camera": "static",
+      "chars": [
+        {
+          "img": "son-stand.png",
+          "x": 540,
+          "y": 1400,
+          "scale": 0.85,
+          "flip": false,
+          "anim": "bob"
+        }
+      ]
+    },
+    {
+      "start": 527.394,
+      "end": 532.354,
+      "set": "grave-day",
+      "camera": "push_in",
+      "chars": [
+        {
+          "img": "son-sit-ground.png",
+          "x": 540,
+          "y": 1410,
+          "scale": 0.85,
+          "flip": false,
+          "anim": "bob"
+        }
+      ]
+    },
+    {
+      "start": 532.354,
+      "end": 552.994,
+      "set": "yard",
+      "camera": "ots_left",
+      "chars": [
+        {
+          "img": "mother-sit-bench.png",
+          "x": 350,
+          "y": 1380,
+          "scale": 0.85,
+          "flip": false,
+          "anim": "idle"
+        },
+        {
+          "img": "son-stand.png",
+          "x": 730,
+          "y": 1400,
+          "scale": 0.85,
+          "flip": true,
+          "anim": "idle",
+          "propInHand": "medicine"
+        }
+      ]
+    },
+    {
+      "start": 552.994,
+      "end": 569.074,
+      "set": "grave-dusk",
+      "vignette": true,
+      "camera": "push_in",
+      "chars": [
+        {
+          "img": "son-sit-ground.png",
+          "x": 540,
+          "y": 1410,
+          "scale": 0.85,
+          "flip": false,
+          "anim": "bob"
+        }
+      ]
+    },
+    {
+      "start": 569.074,
+      "end": 573.714,
+      "set": "yard",
+      "camera": "closeup",
+      "chars": [
+        {
+          "img": "mother-sit-bench.png",
+          "x": 350,
+          "y": 1380,
+          "scale": 0.85,
+          "flip": false,
+          "anim": "idle"
+        },
+        {
+          "img": "son-stand.png",
+          "x": 720,
+          "y": 1400,
+          "scale": 0.85,
+          "flip": true,
+          "anim": "speak",
+          "propInHand": "plate"
+        }
+      ]
+    },
+    {
+      "start": 573.714,
+      "end": 584.2,
+      "set": "grave-dusk",
+      "vignette": true,
+      "camera": "static",
+      "fadeOut": true,
+      "chars": [
+        {
+          "img": "son-stand.png",
+          "x": 540,
+          "y": 1400,
+          "scale": 0.85,
+          "flip": false,
+          "anim": "walk_away"
+        }
+      ]
+    },
+    {
+      "start": 584.2,
+      "end": 585.43,
+      "set": "vignette",
+      "vignette": true,
+      "insert": {
+        "type": "end_card",
+        "text": "সমাপ্ত"
+      }
+    }
+  ],
+  "bubbles": [
+    {
+      "speaker": "আত্মীয়",
+      "side": "right",
+      "text": "রাকিব, তোর বাবা তো এখনো পরের জমিতে কাজ করে!",
+      "start": 0.2,
+      "end": 3.0,
+      "first_word": "রাকিব,",
+      "first_word_audio_start": 0.2
+    },
+    {
+      "speaker": "আত্মীয়",
+      "side": "right",
+      "text": "এত টাকা পাঠাস, সব যায় কোথায়?",
+      "start": 3.57,
+      "end": 5.9,
+      "first_word": "এত",
+      "first_word_audio_start": 3.57
+    },
+    {
+      "speaker": "রাকিব",
+      "side": "left",
+      "text": "মা, আমি প্রতি মাসে টাকা পাঠাই, তোমাদের অবস্থা বদলায় না কেন?",
+      "start": 11.323,
+      "end": 15.09,
+      "first_word": "মা,",
+      "first_word_audio_start": 11.323
+    },
+    {
+      "speaker": "মা",
+      "side": "right",
+      "text": "\"বাবা, আমরা ভালো আছি।\"",
+      "start": 16.66,
+      "end": 18.28,
+      "first_word": "\"বাবা,",
+      "first_word_audio_start": 16.66
+    },
+    {
+      "speaker": "রাকিব",
+      "side": "left",
+      "text": "তাহলে টাকা দিয়ে কী করো তোমরা?",
+      "start": 18.82,
+      "end": 20.28,
+      "first_word": "তাহলে",
+      "first_word_audio_start": 18.82
+    },
+    {
+      "speaker": "মা",
+      "side": "right",
+      "text": "\"তুই রাগ করিস না, বাবা।\"",
+      "start": 24.044,
+      "end": 25.725,
+      "first_word": "\"তুই",
+      "first_word_audio_start": 24.044
+    },
+    {
+      "speaker": "রাকিব",
+      "side": "left",
+      "text": "বাবা, আমার টাকা কোথায় খরচ করেছ?",
+      "start": 27.72,
+      "end": 29.88,
+      "first_word": "বাবা,",
+      "first_word_audio_start": 27.72
+    },
+    {
+      "speaker": "বাবা",
+      "side": "right",
+      "text": "\"হিসাব চাইলে... তোকে দিতে পারব না।\"",
+      "start": 34.352,
+      "end": 37.164,
+      "first_word": "\"হিসাব",
+      "first_word_audio_start": 34.352
+    },
+    {
+      "speaker": "রাকিব",
+      "side": "left",
+      "text": "তাহলে আর টাকা পাঠাব না।",
+      "start": 37.164,
+      "end": 38.94,
+      "first_word": "তাহলে",
+      "first_word_audio_start": 37.164
+    },
+    {
+      "speaker": "বাবা",
+      "side": "right",
+      "text": "\"কাঁদিস না, রহিমা। ছেলেটা অনেক কষ্ট করে।\"",
+      "start": 44.508,
+      "end": 46.96,
+      "first_word": "\"কাঁদিস",
+      "first_word_audio_start": 44.508
+    },
+    {
+      "speaker": "বাবা",
+      "side": "left",
+      "text": "\"ছেলেটা বিদেশ যাক। আমাদের জীবন তো শেষের দিকে।",
+      "start": 104.42,
+      "end": 107.38,
+      "first_word": "\"ছেলেটা",
+      "first_word_audio_start": 104.42
+    },
+    {
+      "speaker": "বাবা",
+      "side": "left",
+      "text": "ওর জীবনটা অন্তত ভালো হোক।\"",
+      "start": 107.98,
+      "end": 109.46,
+      "first_word": "ওর",
+      "first_word_audio_start": 107.98
+    },
+    {
+      "speaker": "বাবা",
+      "side": "left",
+      "text": "\"বাবা, টাকা কামানোর আগে মানুষ হইস।",
+      "start": 121.848,
+      "end": 124.27,
+      "first_word": "\"বাবা,",
+      "first_word_audio_start": 121.848
+    },
+    {
+      "speaker": "বাবা",
+      "side": "left",
+      "text": "আর নিজের শরীরের দিকে খেয়াল রাখিস।\"",
+      "start": 124.27,
+      "end": 127.56,
+      "first_word": "আর",
+      "first_word_audio_start": 124.27
+    },
+    {
+      "speaker": "রাকিব",
+      "side": "right",
+      "text": "\"চিন্তা করো না, বাবা। এবার তোমাদের আর কোনো কষ্ট থাকবে না।\"",
+      "start": 128.85,
+      "end": 132.12,
+      "first_word": "\"চিন্তা",
+      "first_word_audio_start": 128.85
+    },
+    {
+      "speaker": "মা",
+      "side": "right",
+      "text": "\"বাবা, ঠিকমতো খেয়েছিস?\"",
+      "start": 153.65,
+      "end": 155.37,
+      "first_word": "\"বাবা,",
+      "first_word_audio_start": 153.65
+    },
+    {
+      "speaker": "রাকিব",
+      "side": "left",
+      "text": "হ্যাঁ মা, অনেক ভালো আছি।",
+      "start": 155.97,
+      "end": 158.243,
+      "first_word": "হ্যাঁ",
+      "first_word_audio_start": 155.97
+    },
+    {
+      "speaker": "মা",
+      "side": "right",
+      "text": "\"বাবা, নিজের জন্য কিছু রাখিস। সব টাকা পাঠানোর দরকার নেই।\"",
+      "start": 166.9,
+      "end": 171.05,
+      "first_word": "\"বাবা,",
+      "first_word_audio_start": 166.9
+    },
+    {
+      "speaker": "রাকিব",
+      "side": "left",
+      "text": "না মা, তোমাদের জন্যই তো বিদেশে এসেছি।",
+      "start": 171.65,
+      "end": 174.1,
+      "first_word": "না",
+      "first_word_audio_start": 171.65
+    },
+    {
+      "speaker": "রাকিব",
+      "side": "left",
+      "text": "বাবা, এত টাকা পাঠাই, এখনো চাল ঠিক করোনি?",
+      "start": 193.39,
+      "end": 196.78,
+      "first_word": "বাবা,",
+      "first_word_audio_start": 193.39
+    },
+    {
+      "speaker": "বাবা",
+      "side": "right",
+      "text": "\"আরে বাবা, এই বয়সে আর কতদিন থাকব? আমাদের কিছু লাগবে না।",
+      "start": 198.87,
+      "end": 202.93,
+      "first_word": "\"আরে",
+      "first_word_audio_start": 198.87
+    },
+    {
+      "speaker": "বাবা",
+      "side": "right",
+      "text": "তুই নিজের দিকে খেয়াল রাখ।\"",
+      "start": 203.51,
+      "end": 204.5,
+      "first_word": "তুই",
+      "first_word_audio_start": 203.51
+    },
+    {
+      "speaker": "আত্মীয়",
+      "side": "right",
+      "text": "\"রাকিব, তোর বাবা তো এখনো পরের জমিতে কাজ করে।\"",
+      "start": 214.44,
+      "end": 217.29,
+      "first_word": "\"রাকিব,",
+      "first_word_audio_start": 214.44
+    },
+    {
+      "speaker": "রাকিব",
+      "side": "left",
+      "text": "\"আর টাকা পাঠাব না!\"",
+      "start": 225.762,
+      "end": 227.728,
+      "first_word": "\"আর",
+      "first_word_audio_start": 225.762
+    },
+    {
+      "speaker": "মা",
+      "side": "right",
+      "text": "\"ছেলেকে ফোন করি।\"",
+      "start": 270.07,
+      "end": 271.14,
+      "first_word": "\"ছেলেকে",
+      "first_word_audio_start": 270.07
+    },
+    {
+      "speaker": "বাবা",
+      "side": "left",
+      "text": "না, রহিমা।",
+      "start": 271.66,
+      "end": 272.101,
+      "first_word": "না,",
+      "first_word_audio_start": 271.66
+    },
+    {
+      "speaker": "বাবা",
+      "side": "left",
+      "text": "\"ওকে ফোন দিস না। ওখানে অনেক কষ্ট করে।\"",
+      "start": 273.394,
+      "end": 276.79,
+      "first_word": "\"ওকে",
+      "first_word_audio_start": 273.394
+    },
+    {
+      "speaker": "বাবা",
+      "side": "left",
+      "text": "আমার জন্য ওর মন খারাপ হোক, আমি চাই না।",
+      "start": 277.59,
+      "end": 280.942,
+      "first_word": "আমার",
+      "first_word_audio_start": 277.59
+    },
+    {
+      "speaker": "মা",
+      "side": "right",
+      "text": "কিন্তু ছেলেটা তো তোমারই।",
+      "start": 281.91,
+      "end": 283.44,
+      "first_word": "কিন্তু",
+      "first_word_audio_start": 281.91
+    },
+    {
+      "speaker": "বাবা",
+      "side": "left",
+      "text": "\"সন্তানকে বড় করার সময় বাবা-মা হিসাব করে না।\"",
+      "start": 285.108,
+      "end": 288.93,
+      "first_word": "\"সন্তানকে",
+      "first_word_audio_start": 285.108
+    },
+    {
+      "speaker": "বাবা",
+      "side": "left",
+      "text": "তাহলে এখন কষ্টের হিসাব ওকে কেন দেব?",
+      "start": 289.64,
+      "end": 292.44,
+      "first_word": "তাহলে",
+      "first_word_audio_start": 289.64
+    },
+    {
+      "speaker": "প্রতিবেশী",
+      "side": "right",
+      "text": "রাকিব, তোর বাবা খুব অসুস্থ, যত তাড়াতাড়ি পারিস বাড়ি আয়।",
+      "start": 296.876,
+      "end": 301.18,
+      "first_word": "রাকিব,",
+      "first_word_audio_start": 296.876
+    },
+    {
+      "speaker": "মা (মনে মনে)",
+      "side": "left",
+      "text": "আমার ছেলেটা একদিন দেশে ফিরবে। তখন ওকে আর বিদেশে যেতে হবে না।",
+      "start": 336.88,
+      "end": 341.15,
+      "first_word": "আমার",
+      "first_word_audio_start": 336.88
+    },
+    {
+      "speaker": "রাকিব",
+      "side": "right",
+      "text": "বাবা, আমাকে মাফ করে দাও। আমি তোমাকে অনেক ভুল বুঝেছি।",
+      "start": 370.96,
+      "end": 375.38,
+      "first_word": "বাবা,",
+      "first_word_audio_start": 370.96
+    },
+    {
+      "speaker": "বাবা",
+      "side": "left",
+      "text": "পাগল ছেলে। তুই বাড়ি এসেছিস, এটাই আমার সবচেয়ে বড় পাওয়া।",
+      "start": 379.21,
+      "end": 383.86,
+      "first_word": "পাগল",
+      "first_word_audio_start": 379.21
+    },
+    {
+      "speaker": "বাবা",
+      "side": "left",
+      "text": "রহিমা, ওকে বাক্সটা দেখাস।",
+      "start": 386.65,
+      "end": 388.6,
+      "first_word": "রহিমা,",
+      "first_word_audio_start": 386.65
+    },
+    {
+      "speaker": "রাকিব",
+      "side": "right",
+      "text": "মা, তুমি নিজের জন্য কিছু রাখোনি কেন?",
+      "start": 486.42,
+      "end": 489.31,
+      "first_word": "মা,",
+      "first_word_audio_start": 486.42
+    },
+    {
+      "speaker": "মা",
+      "side": "left",
+      "text": "বাবা, মা-বাবা কি কখনও সন্তানের কাছে নিজের কষ্টের হিসাব চায়?",
+      "start": 494.54,
+      "end": 499.12,
+      "first_word": "বাবা,",
+      "first_word_audio_start": 494.54
+    },
+    {
+      "speaker": "মা",
+      "side": "left",
+      "text": "বাবা, তুই আবার বিদেশে যাবি না তো?",
+      "start": 537.51,
+      "end": 539.81,
+      "first_word": "বাবা,",
+      "first_word_audio_start": 537.51
+    },
+    {
+      "speaker": "রাকিব",
+      "side": "right",
+      "text": "না মা, অনেকদিন তো তোমাদের ছেড়ে ছিলাম। এবার তোমাদের পাশেই থাকব।",
+      "start": 541.69,
+      "end": 546.41,
+      "first_word": "না",
+      "first_word_audio_start": 541.69
+    },
+    {
+      "speaker": "মা",
+      "side": "left",
+      "text": "তোর বাবা থাকলে আজ খুব খুশি হত রে।",
+      "start": 549.49,
+      "end": 552.43,
+      "first_word": "তোর",
+      "first_word_audio_start": 549.49
+    },
+    {
+      "speaker": "রাকিব",
+      "side": "right",
+      "text": "\"মা, খেয়েছ?\" \"বাবা, শরীর কেমন আছে?\"",
+      "start": 571.6,
+      "end": 575.26,
+      "first_word": "\"মা,",
+      "first_word_audio_start": 571.6
+    }
+  ],
+  "chapters": []
+}

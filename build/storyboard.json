@@ -1,0 +1,3717 @@
+[
+  {
+    "part": 1,
+    "orig_idx": 1,
+    "start": 0.14,
+    "end": 6.24,
+    "text": "মায়ের টিনের বাক্সে লুকানো শেষ পাঁচ লাখ টাকা। কিছু মানুষ নিজের কষ্টের কথা কাউকে",
+    "id": 1,
+    "set": "vignette",
+    "insert": {
+      "type": "hook_tin_box",
+      "title": "মায়ের টিনের বাক্স",
+      "amount": "৫,০০,০০০ টাকা"
+    },
+    "kinetic": [
+      "মায়ের টিনের বাক্সে",
+      "লুকানো",
+      "শেষ পাঁচ লাখ টাকা"
+    ],
+    "chars": [
+      {
+        "img": "mother-stand.png",
+        "x": 540,
+        "y": 1460,
+        "scale": 0.78,
+        "flip": false,
+        "anim": "idle",
+        "role": "listener"
+      }
+    ],
+    "camera": "push_in",
+    "vignette": true
+  },
+  {
+    "part": 1,
+    "orig_idx": 2,
+    "start": 6.24,
+    "end": 12.14,
+    "text": "বলে না। কারণ তারা জানে তাদের কষ্টের কথা শুনলে হয়তো পরিবারের মানুষগুলো আরও কষ্ট",
+    "id": 2,
+    "set": "vignette",
+    "insert": {
+      "type": "icon_row",
+      "items": [
+        {
+          "icon": "tear",
+          "label": "নীরব কষ্ট"
+        },
+        {
+          "icon": "family",
+          "label": "পরিবারের মায়া"
+        }
+      ]
+    },
+    "kinetic": [
+      "কষ্টের কথা",
+      "কাউকে বলে না"
+    ],
+    "chars": [
+      {
+        "img": "father-chest.png",
+        "x": 340,
+        "y": 1420,
+        "scale": 0.82,
+        "flip": false,
+        "anim": "bob",
+        "role": "listener"
+      },
+      {
+        "img": "mother-stand.png",
+        "x": 740,
+        "y": 1420,
+        "scale": 0.82,
+        "flip": true,
+        "anim": "idle",
+        "role": "listener"
+      }
+    ],
+    "vignette": true
+  },
+  {
+    "part": 1,
+    "orig_idx": 3,
+    "start": 12.14,
+    "end": 12.42,
+    "text": "পাবে।",
+    "id": 3,
+    "set": "vignette",
+    "insert": {
+      "type": "icon_row",
+      "items": [
+        {
+          "icon": "heart_crack",
+          "label": "পাবে"
+        }
+      ]
+    },
+    "kinetic": [
+      "আরও কষ্ট পাবে"
+    ],
+    "chars": [
+      {
+        "img": "father-chest.png",
+        "x": 540,
+        "y": 1420,
+        "scale": 0.88,
+        "flip": false,
+        "anim": "tremble",
+        "role": "listener"
+      }
+    ],
+    "camera": "push_in",
+    "vignette": true
+  },
+  {
+    "part": 1,
+    "orig_idx": 4,
+    "start": 13.3,
+    "end": 19.88,
+    "text": "একজন বাবা সারা জীবন পরিবারের জন্য পরিশ্রম করেন। অথচ শেষ বয়সে নিজের ছেলের কাছেই হয়ে",
+    "id": 4,
+    "set": "yard",
+    "chapter": "বাবার জীবন",
+    "chars": [
+      {
+        "img": "father-stand.png",
+        "x": 350,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "walk_in_left",
+        "role": "listener"
+      },
+      {
+        "img": "son-stand.png",
+        "x": 730,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": true,
+        "anim": "idle",
+        "role": "listener"
+      }
+    ],
+    "kinetic": [
+      "সারা জীবন পরিশ্রম"
+    ],
+    "camera": "static"
+  },
+  {
+    "part": 1,
+    "orig_idx": 5,
+    "start": 19.88,
+    "end": 21.76,
+    "text": "যান ভুল বোঝাবুঝির শিকার।",
+    "id": 5,
+    "set": "yard",
+    "chars": [
+      {
+        "img": "father-chest.png",
+        "x": 350,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "bob",
+        "role": "listener"
+      },
+      {
+        "img": "son-gesture.png",
+        "x": 730,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": true,
+        "anim": "speak",
+        "role": "listener"
+      }
+    ],
+    "kinetic": [
+      "ভুল বোঝাবুঝির শিকার"
+    ],
+    "camera": "push_in"
+  },
+  {
+    "part": 1,
+    "orig_idx": 6,
+    "start": 22.6,
+    "end": 29.06,
+    "text": "একজন মা নিজের ইচ্ছেগুলোকে মাটি চাপা দিয়ে রাখেন শুধু একদিন ছেলেটা বাড়ি ফিরবে বলে।",
+    "id": 6,
+    "set": "home-day",
+    "chars": [
+      {
+        "img": "mother-sit-ground.png",
+        "x": 540,
+        "y": 1410,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "bob",
+        "role": "listener"
+      }
+    ],
+    "kinetic": [
+      "ছেলেটা বাড়ি ফিরবে"
+    ],
+    "vignette": true
+  },
+  {
+    "part": 1,
+    "orig_idx": 7,
+    "start": 29.06,
+    "end": 35.3,
+    "text": "আর একজন প্রবাসী ছেলে যে হাজার হাজার মাইল দূরে বসে ভাবে সে তার পরিবারের জন্য সবকিছু",
+    "id": 7,
+    "set": "office",
+    "chars": [
+      {
+        "img": "son-stand.png",
+        "x": 540,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "bob",
+        "role": "listener"
+      }
+    ],
+    "insert": {
+      "type": "split_distance",
+      "left": "প্রবাস",
+      "right": "গ্রাম"
+    },
+    "kinetic": [
+      "হাজার হাজার মাইল দূরে"
+    ]
+  },
+  {
+    "part": 1,
+    "orig_idx": 8,
+    "start": 35.3,
+    "end": 41.4,
+    "text": "করছে। কিন্তু সে জানেই না তার জন্য বাড়িতে তার বাবা মা কতটা ত্যাগ স্বীকার করছেন।",
+    "id": 8,
+    "set": "home-day",
+    "chars": [
+      {
+        "img": "father-sit-bench.png",
+        "x": 360,
+        "y": 1380,
+        "scale": 0.82,
+        "flip": false,
+        "anim": "idle",
+        "role": "listener"
+      },
+      {
+        "img": "mother-sit-bench.png",
+        "x": 720,
+        "y": 1380,
+        "scale": 0.82,
+        "flip": true,
+        "anim": "bob",
+        "role": "listener"
+      }
+    ],
+    "kinetic": [
+      "বাবা-মা কতটা ত্যাগ"
+    ]
+  },
+  {
+    "part": 1,
+    "orig_idx": 9,
+    "start": 42.18,
+    "end": 48.84,
+    "text": "আজকের গল্প রাকিবকে নিয়ে। একজন প্রবাসী ছেলে যে একদিন নিজের বাবাকে ভুল বুঝেছিল। আর",
+    "id": 9,
+    "set": "yard",
+    "chapter": "গল্প: রাকিব",
+    "chars": [
+      {
+        "img": "son-stand.png",
+        "x": 540,
+        "y": 1400,
+        "scale": 0.88,
+        "flip": false,
+        "anim": "walk_in_left",
+        "role": "listener"
+      }
+    ],
+    "kinetic": [
+      "আজকের গল্প রাকিবকে নিয়ে"
+    ]
+  },
+  {
+    "part": 1,
+    "orig_idx": 10,
+    "start": 48.84,
+    "end": 52.86,
+    "text": "সেই ভুলের উত্তর সে পেয়েছিল মায়ের পুরনো একটি টিনের বাক্সে।",
+    "id": 10,
+    "set": "home-night",
+    "insert": {
+      "type": "object_closeup",
+      "obj": "tin_box",
+      "label": "মায়ের পুরনো টিনের বাক্স"
+    },
+    "chars": [
+      {
+        "img": "son-chest.png",
+        "x": 540,
+        "y": 1420,
+        "scale": 0.82,
+        "flip": false,
+        "anim": "bob",
+        "role": "listener"
+      }
+    ],
+    "vignette": true
+  },
+  {
+    "part": 1,
+    "orig_idx": 11,
+    "start": 53.94,
+    "end": 60.34,
+    "text": "বাংলাদেশের ছোট্ট একটি গ্রামে থাকত রাকিব। বাড়িতে বাবা, মা আর ছোট বোন মিতু। তাদের",
+    "id": 11,
+    "set": "yard",
+    "chapter": "বাংলাদেশের ছোট্ট গ্রাম",
+    "chars": [
+      {
+        "img": "father-stand.png",
+        "x": 260,
+        "y": 1400,
+        "scale": 0.82,
+        "flip": false,
+        "anim": "idle",
+        "role": "listener"
+      },
+      {
+        "img": "mother-stand.png",
+        "x": 520,
+        "y": 1400,
+        "scale": 0.82,
+        "flip": false,
+        "anim": "idle",
+        "role": "listener"
+      },
+      {
+        "img": "son-stand.png",
+        "x": 760,
+        "y": 1400,
+        "scale": 0.82,
+        "flip": true,
+        "anim": "bob",
+        "role": "listener"
+      },
+      {
+        "img": "child-stand.png",
+        "x": 920,
+        "y": 1400,
+        "scale": 0.72,
+        "flip": true,
+        "anim": "bob",
+        "role": "listener"
+      }
+    ]
+  },
+  {
+    "part": 1,
+    "orig_idx": 12,
+    "start": 60.34,
+    "end": 66.48,
+    "text": "সংসারে অভাব ছিল নিত্যদিনের সঙ্গী। বাবা আব্দুল করিম সামান্য জমিতে চাষাবাদ করতেন।",
+    "id": 12,
+    "set": "yard",
+    "chars": [
+      {
+        "img": "father-stand.png",
+        "x": 540,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "bob",
+        "role": "listener"
+      }
+    ],
+    "prop": {
+      "type": "farm_tools",
+      "label": "চাষাবাদ"
+    },
+    "kinetic": [
+      "সামান্য জমিতে চাষাবাদ"
+    ]
+  },
+  {
+    "part": 1,
+    "orig_idx": 13,
+    "start": 66.48,
+    "end": 72.16,
+    "text": "কখনো অন্যের জমিতেও কাজ করতেন। মা রহিমা বেগম সংসার সামলানোর পাশাপাশি অন্যের",
+    "id": 13,
+    "set": "home-day",
+    "chars": [
+      {
+        "img": "mother-sit-ground.png",
+        "x": 540,
+        "y": 1410,
+        "scale": 0.88,
+        "flip": false,
+        "anim": "bob",
+        "role": "listener"
+      }
+    ],
+    "sfx": {
+      "text": "খটখট খটখট",
+      "x": 680,
+      "y": 980
+    },
+    "kinetic": [
+      "সেলাইয়ের কাজ"
+    ]
+  },
+  {
+    "part": 1,
+    "orig_idx": 14,
+    "start": 72.16,
+    "end": 78.12,
+    "text": "বাড়িতে সেলাইয়ের কাজ করতেন। রাকিবের ছোটবেলা থেকেই একটা স্বপ্ন ছিল একদিন সে",
+    "id": 14,
+    "set": "yard",
+    "chars": [
+      {
+        "img": "son-stand.png",
+        "x": 380,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "bob",
+        "role": "listener"
+      }
+    ],
+    "thought": {
+      "x": 680,
+      "y": 760,
+      "text": "বিদেশ যাব, অনেক টাকা!",
+      "icon": "plane"
+    }
+  },
+  {
+    "part": 1,
+    "orig_idx": 15,
+    "start": 78.12,
+    "end": 84.82,
+    "text": "বিদেশ যাবে, অনেক টাকা আয় করবে, বাবার জন্য একটা পাকা বাড়ি বানাবে, মায়ের জন্য ভালো",
+    "id": 15,
+    "set": "yard",
+    "chars": [
+      {
+        "img": "son-stand.png",
+        "x": 380,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "bob",
+        "role": "listener"
+      }
+    ],
+    "thought": {
+      "x": 680,
+      "y": 760,
+      "text": "পাকা বাড়ি ও শাড়ি",
+      "icon": "house"
+    }
+  },
+  {
+    "part": 1,
+    "orig_idx": 16,
+    "start": 84.82,
+    "end": 90.72,
+    "text": "একটা শাড়ি কিনবে। একদিন সেই সুযোগও এল। একজন দালালের মাধ্যমে সৌদি আরবে যাওয়ার",
+    "id": 16,
+    "set": "yard",
+    "chapter": "সৌদি আরব যাওয়ার সুযোগ",
+    "chars": [
+      {
+        "img": "son-stand.png",
+        "x": 350,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "bob",
+        "role": "listener"
+      },
+      {
+        "img": "chacha-stand.png",
+        "x": 730,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": true,
+        "anim": "speak",
+        "role": "listener"
+      }
+    ],
+    "bubble": {
+      "speaker": "দালাল",
+      "text": "সৌদি আরবে যাওয়ার ব্যবস্থা হলো!",
+      "side": "right"
+    }
+  },
+  {
+    "part": 1,
+    "orig_idx": 17,
+    "start": 90.72,
+    "end": 97.5,
+    "text": "ব্যবস্থা হলো। কিন্তু বিদেশ যেতে অনেক টাকা প্রয়োজন। বাবার কাছে এত টাকা ছিল না। একদিন",
+    "id": 17,
+    "set": "home-day",
+    "chars": [
+      {
+        "img": "father-chest.png",
+        "x": 540,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "bob",
+        "role": "listener"
+      }
+    ],
+    "insert": {
+      "type": "measure_bar",
+      "label": "বিদেশ যাওয়ার খরচ",
+      "fill": 0.9
+    }
+  },
+  {
+    "part": 1,
+    "orig_idx": 18,
+    "start": 97.5,
+    "end": 102.5,
+    "text": "বাবা নিজের জমির একটা অংশ বিক্রি করে দিলেন। মা কিছু বলতে গেলে বাবা শুধু",
+    "id": 18,
+    "set": "yard",
+    "chars": [
+      {
+        "img": "father-stand.png",
+        "x": 350,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "bob",
+        "role": "listener"
+      },
+      {
+        "img": "chacha-stand.png",
+        "x": 730,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": true,
+        "anim": "idle",
+        "role": "listener"
+      }
+    ],
+    "prop": {
+      "type": "land_deed",
+      "label": "জমি বিক্রি"
+    },
+    "kinetic": [
+      "নিজের জমি বিক্রি"
+    ]
+  },
+  {
+    "part": 1,
+    "orig_idx": 19,
+    "start": 102.5,
+    "end": 108.92,
+    "text": "বলেছিলেন, ছেলেটা বিদেশ যাক। আমাদের জীবন তো শেষের দিকে। ওর জীবনটা অন্তত ভালো হোক।",
+    "id": 19,
+    "set": "home-day",
+    "chars": [
+      {
+        "img": "father-stand.png",
+        "x": 350,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "speak",
+        "role": "listener"
+      },
+      {
+        "img": "mother-stand.png",
+        "x": 730,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": true,
+        "anim": "idle",
+        "role": "listener"
+      }
+    ],
+    "bubble": {
+      "speaker": "বাবা",
+      "text": "ছেলেটা বিদেশ যাক, ওর জীবনটা অন্তত ভালো হোক।",
+      "side": "left"
+    }
+  },
+  {
+    "part": 1,
+    "orig_idx": 20,
+    "start": 108.92,
+    "end": 114.52,
+    "text": "রাকিব জানত না তার বিদেশ যাওয়ার টাকার জন্য বাবা নিজের শেষ সম্বলটুকুও বিক্রি করে",
+    "id": 20,
+    "set": "home-night",
+    "chars": [
+      {
+        "img": "father-chest.png",
+        "x": 540,
+        "y": 1400,
+        "scale": 0.88,
+        "flip": false,
+        "anim": "bob",
+        "role": "listener"
+      }
+    ],
+    "camera": "push_in",
+    "vignette": true,
+    "kinetic": [
+      "শেষ সম্বলটুকুও বিক্রি"
+    ]
+  },
+  {
+    "part": 1,
+    "orig_idx": 21,
+    "start": 114.52,
+    "end": 120.62,
+    "text": "দিয়েছেন। বিদেশ যাওয়ার আগের রাতে মা ছেলের ব্যাগে কয়েকটা শুকনো খাবার আর একটা পুরনো",
+    "id": 21,
+    "set": "home-night",
+    "chars": [
+      {
+        "img": "mother-sit-ground.png",
+        "x": 540,
+        "y": 1410,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "bob",
+        "role": "listener"
+      }
+    ],
+    "prop": {
+      "type": "bag_prayer_mat",
+      "label": "শুকনো খাবার ও জায়নামাজ"
+    },
+    "vignette": true
+  },
+  {
+    "part": 1,
+    "orig_idx": 22,
+    "start": 120.62,
+    "end": 126.0,
+    "text": "জায়নামাজ রেখে দিয়েছিলেন। আর বাবা বলেছিলেন, বাবা বিদেশে গিয়ে অনেক টাকা",
+    "id": 22,
+    "set": "yard",
+    "chars": [
+      {
+        "img": "father-stand.png",
+        "x": 340,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "speak",
+        "role": "listener"
+      },
+      {
+        "img": "son-stand.png",
+        "x": 740,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": true,
+        "anim": "idle",
+        "role": "listener"
+      }
+    ],
+    "bubble": {
+      "speaker": "বাবা",
+      "text": "বিদেশে গিয়ে টাকা কামানোর আগে মানুষ হইস...",
+      "side": "left"
+    }
+  },
+  {
+    "part": 1,
+    "orig_idx": 23,
+    "start": 126.0,
+    "end": 132.32,
+    "text": "কামানোর আগে মানুষ হইস আর নিজের শরীরের দিকে খেয়াল রাখিস। রাকিব হেসে বলেছিল, চিন্তা",
+    "id": 23,
+    "set": "yard",
+    "chars": [
+      {
+        "img": "father-stand.png",
+        "x": 340,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "idle",
+        "role": "listener"
+      },
+      {
+        "img": "son-gesture.png",
+        "x": 740,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": true,
+        "anim": "speak",
+        "role": "listener"
+      }
+    ],
+    "bubble": {
+      "speaker": "রাকিব",
+      "text": "চিন্তা করো না বাবা!",
+      "side": "right"
+    }
+  },
+  {
+    "part": 1,
+    "orig_idx": 24,
+    "start": 132.32,
+    "end": 135.36,
+    "text": "করো না বাবা। এবার তোমাদের আর কোনো কষ্ট থাকবে না।",
+    "id": 24,
+    "set": "yard",
+    "chars": [
+      {
+        "img": "father-stand.png",
+        "x": 340,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "idle",
+        "role": "listener"
+      },
+      {
+        "img": "son-stand.png",
+        "x": 740,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": true,
+        "anim": "walk_away",
+        "role": "listener"
+      }
+    ],
+    "bubble": {
+      "speaker": "রাকিব",
+      "text": "এবার তোমাদের আর কোনো কষ্ট থাকবে না।",
+      "side": "right"
+    }
+  },
+  {
+    "part": 1,
+    "orig_idx": 25,
+    "start": 136.14,
+    "end": 139.58,
+    "text": "প্রবাসের জীবন দুইটা তিরিশ থেকে চারটা তিরিশ।",
+    "id": 25,
+    "set": "vignette",
+    "chapter": "প্রবাসের জীবন",
+    "insert": {
+      "type": "chapter_card_big",
+      "title": "প্রবাসের জীবন",
+      "sub": "সৌদি আরব"
+    },
+    "vignette": true
+  },
+  {
+    "part": 1,
+    "orig_idx": 26,
+    "start": 140.3,
+    "end": 146.74,
+    "text": "সৌদি আরবে গিয়ে রাকিব বুঝতে পারল বিদেশের জীবন ছবির মতো সুন্দর নয়। সকাল থেকে রাত",
+    "id": 26,
+    "set": "office",
+    "chapter": "সৌদি আরব",
+    "chars": [
+      {
+        "img": "son-chest.png",
+        "x": 540,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "bob",
+        "role": "listener"
+      }
+    ],
+    "kinetic": [
+      "সকাল থেকে রাত পর্যন্ত কাজ"
+    ]
+  },
+  {
+    "part": 1,
+    "orig_idx": 27,
+    "start": 146.74,
+    "end": 153.22,
+    "text": "পর্যন্ত কাজ। প্রচণ্ড গরমে শরীর ভিজে যেত ঘামে। ছোট্ট একটি ঘরে আরও কয়েকজনের সঙ্গে",
+    "id": 27,
+    "set": "office",
+    "chars": [
+      {
+        "img": "son-chest.png",
+        "x": 380,
+        "y": 1400,
+        "scale": 0.82,
+        "flip": false,
+        "anim": "tremble",
+        "role": "listener"
+      },
+      {
+        "img": "chacha-stand.png",
+        "x": 720,
+        "y": 1400,
+        "scale": 0.82,
+        "flip": true,
+        "anim": "idle",
+        "role": "listener"
+      }
+    ],
+    "insert": {
+      "type": "icon_row",
+      "items": [
+        {
+          "icon": "sun",
+          "label": "প্রচণ্ড গরম"
+        },
+        {
+          "icon": "room",
+          "label": "ছোট্ট ঘর"
+        }
+      ]
+    }
+  },
+  {
+    "part": 1,
+    "orig_idx": 28,
+    "start": 153.22,
+    "end": 159.7,
+    "text": "থাকতে হতো। মাঝে মাঝে খাবার কেনার টাকাও হিসাব করে খরচ করতে হতো। রাতে কাজ শেষে যখন",
+    "id": 28,
+    "set": "office",
+    "chars": [
+      {
+        "img": "son-sit-bench.png",
+        "x": 540,
+        "y": 1380,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "bob",
+        "role": "listener"
+      }
+    ],
+    "insert": {
+      "type": "measure_bar",
+      "label": "খাবারের হিসাব",
+      "fill": 0.25
+    }
+  },
+  {
+    "part": 1,
+    "orig_idx": 29,
+    "start": 159.7,
+    "end": 166.48,
+    "text": "সে মায়ের সঙ্গে কথা বলত তখন মা সবসময় একই প্রশ্ন করতেন, বাবা ঠিকমতো খেয়েছিস?",
+    "id": 29,
+    "set": "home-night",
+    "chars": [
+      {
+        "img": "son-phone.png",
+        "x": 340,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "idle",
+        "role": "listener"
+      },
+      {
+        "img": "mother-stand.png",
+        "x": 740,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": true,
+        "anim": "speak",
+        "role": "listener"
+      }
+    ],
+    "bubble": {
+      "speaker": "মা",
+      "text": "বাবা ঠিকমতো খেয়েছিস?",
+      "side": "right"
+    },
+    "vignette": true
+  },
+  {
+    "part": 1,
+    "orig_idx": 30,
+    "start": 166.48,
+    "end": 173.04,
+    "text": "রাকিব বলত, হ্যাঁ মা অনেক ভালো আছি। কিন্তু সে মাকে বলতে পারত না সেদিন দুপুরে সে শুধু",
+    "id": 30,
+    "set": "home-night",
+    "chars": [
+      {
+        "img": "son-phone.png",
+        "x": 340,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "speak",
+        "role": "listener"
+      },
+      {
+        "img": "mother-stand.png",
+        "x": 740,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": true,
+        "anim": "idle",
+        "role": "listener"
+      }
+    ],
+    "bubble": {
+      "speaker": "রাকিব",
+      "text": "হ্যাঁ মা, অনেক ভালো আছি।",
+      "side": "left"
+    },
+    "vignette": true
+  },
+  {
+    "part": 1,
+    "orig_idx": 31,
+    "start": 173.04,
+    "end": 178.72,
+    "text": "এক টুকরো রুটি খেয়ে কাজ করেছে। প্রথম বেতন পাওয়ার পর সে বাড়িতে টাকা পাঠাল। মা ফোনে",
+    "id": 31,
+    "set": "office",
+    "chars": [
+      {
+        "img": "son-sit-bench.png",
+        "x": 540,
+        "y": 1380,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "bob",
+        "role": "listener"
+      }
+    ],
+    "prop": {
+      "type": "bread",
+      "label": "এক টুকরো রুটি"
+    },
+    "kinetic": [
+      "শুধু এক টুকরো রুটি"
+    ]
+  },
+  {
+    "part": 1,
+    "orig_idx": 32,
+    "start": 178.72,
+    "end": 184.48,
+    "text": "খুব খুশি হয়ে বললেন, বাবা তুই নিজের জন্য কিছু রাখিস। সব টাকা বাড়িতে পাঠানোর দরকার",
+    "id": 32,
+    "set": "home-day",
+    "chars": [
+      {
+        "img": "mother-stand.png",
+        "x": 350,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "speak",
+        "role": "listener"
+      },
+      {
+        "img": "son-phone.png",
+        "x": 730,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": true,
+        "anim": "idle",
+        "role": "listener"
+      }
+    ],
+    "bubble": {
+      "speaker": "মা",
+      "text": "তুই নিজের জন্য কিছু রাখিস, সব পাঠানোর দরকার নেই।",
+      "side": "left"
+    }
+  },
+  {
+    "part": 1,
+    "orig_idx": 33,
+    "start": 184.48,
+    "end": 190.7,
+    "text": "নেই। রাকিব বলল, না মা তোমাদের জন্যই তো বিদেশে এসেছি। এরপর প্রতি মাসেই টাকা পাঠাতে",
+    "id": 33,
+    "set": "home-day",
+    "chars": [
+      {
+        "img": "mother-stand.png",
+        "x": 350,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "idle",
+        "role": "listener"
+      },
+      {
+        "img": "son-phone.png",
+        "x": 730,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": true,
+        "anim": "speak",
+        "role": "listener"
+      }
+    ],
+    "bubble": {
+      "speaker": "রাকিব",
+      "text": "না মা, তোমাদের জন্যই তো বিদেশে এসেছি।",
+      "side": "right"
+    }
+  },
+  {
+    "part": 1,
+    "orig_idx": 34,
+    "start": 190.7,
+    "end": 196.2,
+    "text": "লাগল। কিন্তু কয়েক বছর কেটে গেলেও বাড়ির কোনো পরিবর্তন হলো না। বাড়ির টিনের চাল",
+    "id": 34,
+    "set": "yard",
+    "chapter": "কয়েক বছর পর",
+    "chars": [
+      {
+        "img": "father-stand.png",
+        "x": 360,
+        "y": 1400,
+        "scale": 0.82,
+        "flip": false,
+        "anim": "idle",
+        "role": "listener"
+      },
+      {
+        "img": "mother-stand.png",
+        "x": 700,
+        "y": 1400,
+        "scale": 0.82,
+        "flip": true,
+        "anim": "idle",
+        "role": "listener"
+      }
+    ],
+    "kinetic": [
+      "টিনের চাল আগের মতোই ফুটো"
+    ]
+  },
+  {
+    "part": 1,
+    "orig_idx": 35,
+    "start": 196.2,
+    "end": 202.12,
+    "text": "আগের মতোই ফুটো। বাবার গায়ে সেই পুরনো লুঙ্গি, মায়ের পরনে সেই পুরনো শাড়ি। একদিন",
+    "id": 35,
+    "set": "home-day",
+    "chars": [
+      {
+        "img": "father-stand.png",
+        "x": 360,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "bob",
+        "role": "listener"
+      },
+      {
+        "img": "mother-stand.png",
+        "x": 700,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": true,
+        "anim": "bob",
+        "role": "listener"
+      }
+    ],
+    "kinetic": [
+      "পুরনো লুঙ্গি, পুরনো শাড়ি"
+    ]
+  },
+  {
+    "part": 1,
+    "orig_idx": 36,
+    "start": 202.12,
+    "end": 208.76,
+    "text": "ভিডিও কলে রাকিব দেখল বৃষ্টির পানি ঘরের ভেতরে পড়ছে। সে অবাক হয়ে বলল, বাবা আমি এত",
+    "id": 36,
+    "set": "home-day",
+    "insert": {
+      "type": "phone_screen",
+      "caller": "ভিডিও কল — বাবা",
+      "sub": "ঘরের ভেতরে বৃষ্টির পানি"
+    },
+    "chars": [
+      {
+        "img": "son-phone.png",
+        "x": 340,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "speak",
+        "role": "listener"
+      },
+      {
+        "img": "father-phone.png",
+        "x": 740,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": true,
+        "anim": "idle",
+        "role": "listener"
+      }
+    ],
+    "bubble": {
+      "speaker": "রাকিব",
+      "text": "বাবা আমি এত টাকা পাঠাই, এখনো চাল ঠিক করোনি কেন?",
+      "side": "left"
+    }
+  },
+  {
+    "part": 1,
+    "orig_idx": 37,
+    "start": 208.76,
+    "end": 215.12,
+    "text": "টাকা পাঠাই এখনো ঘরের চাল ঠিক করোনি কেন? বাবা হেসে বললেন, আরে বাবা এই বয়সে আর",
+    "id": 37,
+    "set": "home-day",
+    "chars": [
+      {
+        "img": "son-phone.png",
+        "x": 340,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "idle",
+        "role": "listener"
+      },
+      {
+        "img": "father-phone.png",
+        "x": 740,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": true,
+        "anim": "speak",
+        "role": "listener"
+      }
+    ],
+    "bubble": {
+      "speaker": "বাবা",
+      "text": "এই বয়সে আর কতদিন থাকব? আমাদের কিছু লাগবে না।",
+      "side": "right"
+    }
+  },
+  {
+    "part": 1,
+    "orig_idx": 38,
+    "start": 215.12,
+    "end": 220.64,
+    "text": "কতদিন থাকব? আমাদের কিছু লাগবে না। তুই নিজের দিকে খেয়াল রাখ। কথাটা শুনে রাকিবের",
+    "id": 38,
+    "set": "home-day",
+    "chars": [
+      {
+        "img": "son-phone.png",
+        "x": 340,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "idle",
+        "role": "listener"
+      },
+      {
+        "img": "father-phone.png",
+        "x": 740,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": true,
+        "anim": "speak",
+        "role": "listener"
+      }
+    ],
+    "bubble": {
+      "speaker": "বাবা",
+      "text": "তুই নিজের দিকে খেয়াল রাখ।",
+      "side": "right"
+    }
+  },
+  {
+    "part": 1,
+    "orig_idx": 39,
+    "start": 220.64,
+    "end": 226.48,
+    "text": "মনটা খারাপ হয়ে গেল। তার মনে প্রশ্ন জাগল তাহলে এতদিনের পাঠানো টাকাগুলো গেল কোথায়?",
+    "id": 39,
+    "set": "office",
+    "chars": [
+      {
+        "img": "son-chest.png",
+        "x": 540,
+        "y": 1400,
+        "scale": 0.88,
+        "flip": false,
+        "anim": "bob",
+        "role": "listener"
+      }
+    ],
+    "thought": {
+      "x": 650,
+      "y": 760,
+      "text": "টাকাগুলো গেল কোথায়?",
+      "icon": "question"
+    },
+    "camera": "push_in"
+  },
+  {
+    "part": 1,
+    "orig_idx": 40,
+    "start": 227.74,
+    "end": 234.56,
+    "text": "ভুল বোঝাবুঝি চারটা তিরিশ থেকে ছয়টা তিরিশ। একদিন গ্রামের এক আত্মীয় রাকিবকে ফোন করল।",
+    "id": 40,
+    "set": "vignette",
+    "chapter": "ভুল বোঝাবুঝি",
+    "insert": {
+      "type": "phone_screen",
+      "caller": "গ্রামের আত্মীয়",
+      "sub": "ইনকামিং কল"
+    },
+    "chars": [
+      {
+        "img": "son-phone.png",
+        "x": 540,
+        "y": 1420,
+        "scale": 0.82,
+        "flip": false,
+        "anim": "bob",
+        "role": "listener"
+      }
+    ],
+    "vignette": true
+  },
+  {
+    "part": 1,
+    "orig_idx": 41,
+    "start": 234.56,
+    "end": 240.6,
+    "text": "সে বলল, রাকিব তোর বাবা তো এখনো মানুষের জমিতে কাজ করে। তুই এত টাকা পাঠাস তবুও",
+    "id": 41,
+    "set": "yard",
+    "chars": [
+      {
+        "img": "chacha-stand.png",
+        "x": 340,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "speak",
+        "role": "listener"
+      },
+      {
+        "img": "son-phone.png",
+        "x": 740,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": true,
+        "anim": "idle",
+        "role": "listener"
+      }
+    ],
+    "bubble": {
+      "speaker": "আত্মীয়",
+      "text": "তোর বাবা তো এখনো মানুষের জমিতে কাজ করে!",
+      "side": "left"
+    }
+  },
+  {
+    "part": 1,
+    "orig_idx": 42,
+    "start": 240.6,
+    "end": 246.34,
+    "text": "ওনাদের অবস্থা এমন কেন? কথাটা রাকিবের মাথায় ঘুরতে লাগল। সে ভাবল বাবা হয়তো তার",
+    "id": 42,
+    "set": "office",
+    "chars": [
+      {
+        "img": "son-chest.png",
+        "x": 540,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "tremble",
+        "role": "listener"
+      }
+    ],
+    "kinetic": [
+      "কথাটা মাথায় ঘুরতে লাগল"
+    ],
+    "camera": "push_in"
+  },
+  {
+    "part": 1,
+    "orig_idx": 43,
+    "start": 246.34,
+    "end": 252.28,
+    "text": "পাঠানো টাকা ঠিকমতো ব্যবহার করছেন না। কয়েকদিন পর মাকে ফোন করে জিজ্ঞেস করল, মা",
+    "id": 43,
+    "set": "office",
+    "chars": [
+      {
+        "img": "son-phone.png",
+        "x": 540,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "speak",
+        "role": "listener"
+      }
+    ],
+    "bubble": {
+      "speaker": "রাকিব",
+      "text": "মা, আমি প্রতি মাসে টাকা পাঠাই...",
+      "side": "left"
+    }
+  },
+  {
+    "part": 1,
+    "orig_idx": 44,
+    "start": 252.28,
+    "end": 257.42,
+    "text": "আমি প্রতি মাসে টাকা পাঠাই। তোমাদের অবস্থার কোনো পরিবর্তন দেখি না কেন? মা একটু চুপ",
+    "id": 44,
+    "set": "home-day",
+    "chars": [
+      {
+        "img": "son-phone.png",
+        "x": 340,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "speak",
+        "role": "listener"
+      },
+      {
+        "img": "mother-stand.png",
+        "x": 740,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": true,
+        "anim": "idle",
+        "role": "listener"
+      }
+    ],
+    "bubble": {
+      "speaker": "রাকিব",
+      "text": "তোমাদের অবস্থার কোনো পরিবর্তন দেখি না কেন?",
+      "side": "left"
+    }
+  },
+  {
+    "part": 1,
+    "orig_idx": 45,
+    "start": 257.42,
+    "end": 264.08,
+    "text": "করে থেকে বললেন, বাবা আমরা ভালো আছি। তোর বাবা যেমন ছিলেন তেমনই আছেন। রাকিব রেগে",
+    "id": 45,
+    "set": "home-day",
+    "chars": [
+      {
+        "img": "son-phone.png",
+        "x": 340,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "idle",
+        "role": "listener"
+      },
+      {
+        "img": "mother-stand.png",
+        "x": 740,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": true,
+        "anim": "speak",
+        "role": "listener"
+      }
+    ],
+    "bubble": {
+      "speaker": "মা",
+      "text": "আমরা ভালো আছি। তোর বাবা যেমন ছিলেন তেমনই আছেন।",
+      "side": "right"
+    }
+  },
+  {
+    "part": 1,
+    "orig_idx": 46,
+    "start": 264.08,
+    "end": 268.98,
+    "text": "গিয়ে বলল, তাহলে টাকা দিয়ে কী করো তোমরা? আমি কি সারাদিন এখানে কষ্ট করি শুধু টাকা",
+    "id": 46,
+    "set": "office",
+    "chars": [
+      {
+        "img": "son-gesture.png",
+        "x": 340,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "speak",
+        "role": "listener"
+      },
+      {
+        "img": "mother-stand.png",
+        "x": 740,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": true,
+        "anim": "idle",
+        "role": "listener"
+      }
+    ],
+    "bubble": {
+      "speaker": "রাকিব",
+      "text": "আমি কি সারাদিন কষ্ট করি শুধু টাকা পাঠানোর জন্য?",
+      "side": "left"
+    }
+  },
+  {
+    "part": 1,
+    "orig_idx": 47,
+    "start": 268.98,
+    "end": 275.22,
+    "text": "পাঠানোর জন্য? মা কোনো উত্তর দিলেন না। শুধু বললেন, তুই রাগ করিস না বাবা। এরপর রাকিব",
+    "id": 47,
+    "set": "home-day",
+    "chars": [
+      {
+        "img": "son-gesture.png",
+        "x": 340,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "idle",
+        "role": "listener"
+      },
+      {
+        "img": "mother-stand.png",
+        "x": 740,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": true,
+        "anim": "speak",
+        "role": "listener"
+      }
+    ],
+    "bubble": {
+      "speaker": "মা",
+      "text": "তুই রাগ করিস না বাবা।",
+      "side": "right"
+    }
+  },
+  {
+    "part": 1,
+    "orig_idx": 48,
+    "start": 275.22,
+    "end": 280.74,
+    "text": "বাবাকে ফোন করল। বাবা আমার পাঠানো টাকা কোথায় খরচ করেছ? বাবা কিছুক্ষণ চুপ থেকে",
+    "id": 48,
+    "set": "yard",
+    "chars": [
+      {
+        "img": "son-phone.png",
+        "x": 340,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "speak",
+        "role": "listener"
+      },
+      {
+        "img": "father-phone.png",
+        "x": 740,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": true,
+        "anim": "idle",
+        "role": "listener"
+      }
+    ],
+    "bubble": {
+      "speaker": "রাকিব",
+      "text": "বাবা আমার পাঠানো টাকা কোথায় খরচ করেছ?",
+      "side": "left"
+    }
+  },
+  {
+    "part": 1,
+    "orig_idx": 49,
+    "start": 280.74,
+    "end": 287.36,
+    "text": "বললেন, বাবা হিসাব চাইলে তোকে দিতে পারব না। এই উত্তর শুনে রাকিব আরও রেগে গেল। তাহলে",
+    "id": 49,
+    "set": "yard",
+    "chars": [
+      {
+        "img": "son-phone.png",
+        "x": 340,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "idle",
+        "role": "listener"
+      },
+      {
+        "img": "father-phone.png",
+        "x": 740,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": true,
+        "anim": "speak",
+        "role": "listener"
+      }
+    ],
+    "bubble": {
+      "speaker": "বাবা",
+      "text": "বাবা হিসাব চাইলে তোকে দিতে পারব না।",
+      "side": "right"
+    }
+  },
+  {
+    "part": 1,
+    "orig_idx": 50,
+    "start": 287.36,
+    "end": 293.7,
+    "text": "আর টাকা পাঠাব না। তোমরা নিজেদের মতো থাকো। ফোনটা কেটে গেল। সেদিন রাতে মা অনেকক্ষণ",
+    "id": 50,
+    "set": "office",
+    "chars": [
+      {
+        "img": "son-gesture.png",
+        "x": 540,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "speak",
+        "role": "listener"
+      }
+    ],
+    "bubble": {
+      "speaker": "রাকিব",
+      "text": "তাহলে আর টাকা পাঠাব না! তোমরা নিজেদের মতো থাকো।",
+      "side": "left"
+    },
+    "sfx": {
+      "text": "খট!",
+      "x": 680,
+      "y": 900
+    }
+  },
+  {
+    "part": 1,
+    "orig_idx": 51,
+    "start": 293.7,
+    "end": 299.78,
+    "text": "কাঁদলেন। কিন্তু বাবা শুধু বললেন, কাঁদিস না রহিমা। ছেলেটা অনেক কষ্ট করে। হয়তো রাগের",
+    "id": 51,
+    "set": "home-night",
+    "chars": [
+      {
+        "img": "mother-sit-ground.png",
+        "x": 340,
+        "y": 1410,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "tremble",
+        "role": "listener"
+      },
+      {
+        "img": "father-stand.png",
+        "x": 720,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": true,
+        "anim": "speak",
+        "role": "listener"
+      }
+    ],
+    "bubble": {
+      "speaker": "বাবা",
+      "text": "কাঁদিস না রহিমা। ছেলেটা অনেক কষ্ট করে।",
+      "side": "right"
+    },
+    "vignette": true
+  },
+  {
+    "part": 1,
+    "orig_idx": 52,
+    "start": 299.78,
+    "end": 300.5,
+    "text": "মাথায় বলেছে।",
+    "id": 52,
+    "set": "home-night",
+    "chars": [
+      {
+        "img": "mother-sit-ground.png",
+        "x": 340,
+        "y": 1410,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "idle",
+        "role": "listener"
+      },
+      {
+        "img": "father-stand.png",
+        "x": 720,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": true,
+        "anim": "speak",
+        "role": "listener"
+      }
+    ],
+    "bubble": {
+      "speaker": "বাবা",
+      "text": "হয়তো রাগের মাথায় বলেছে।",
+      "side": "right"
+    },
+    "vignette": true
+  },
+  {
+    "part": 1,
+    "orig_idx": 53,
+    "start": 301.72,
+    "end": 305.14,
+    "text": "বাবার নীরব ত্যাগ ছয়টা তিরিশ থেকে আটটা তিরিশ।",
+    "id": 53,
+    "set": "vignette",
+    "chapter": "বাবার নীরব ত্যাগ",
+    "insert": {
+      "type": "chapter_card_big",
+      "title": "বাবার নীরব ত্যাগ",
+      "sub": "প্রতিদিন ভোরবেলা"
+    },
+    "vignette": true
+  },
+  {
+    "part": 1,
+    "orig_idx": 54,
+    "start": 305.84,
+    "end": 311.98,
+    "text": "রাকিব জানত না তার বাবা প্রতিদিন ভোরে ঘুম থেকে ওঠেন। বয়স হয়েছে, হাঁটতে কষ্ট হয়।",
+    "id": 54,
+    "set": "yard",
+    "chapter": "ভোরবেলা",
+    "chars": [
+      {
+        "img": "father-chest.png",
+        "x": 540,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "walk_in_left",
+        "role": "listener"
+      }
+    ],
+    "kinetic": [
+      "বয়স হয়েছে, হাঁটতে কষ্ট হয়"
+    ]
+  },
+  {
+    "part": 1,
+    "orig_idx": 55,
+    "start": 311.98,
+    "end": 317.22,
+    "text": "তবুও তিনি অন্যের জমিতে কাজ করেন। কারণ নিজের জমি বিক্রি করে ছেলেকে বিদেশ পাঠানোর",
+    "id": 55,
+    "set": "yard",
+    "chars": [
+      {
+        "img": "father-stand.png",
+        "x": 540,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "bob",
+        "role": "listener"
+      }
+    ],
+    "prop": {
+      "type": "farm_tools",
+      "label": "অন্যের জমিতে কাজ"
+    }
+  },
+  {
+    "part": 1,
+    "orig_idx": 56,
+    "start": 317.22,
+    "end": 323.12,
+    "text": "পর সংসারে আর তেমন কোনো আয়ের ব্যবস্থা ছিল না। রাকিবের পাঠানো টাকার সবটাই বাবা মা",
+    "id": 56,
+    "set": "home-day",
+    "chars": [
+      {
+        "img": "father-sit-bench.png",
+        "x": 350,
+        "y": 1380,
+        "scale": 0.82,
+        "flip": false,
+        "anim": "idle",
+        "role": "listener"
+      },
+      {
+        "img": "mother-sit-bench.png",
+        "x": 730,
+        "y": 1380,
+        "scale": 0.82,
+        "flip": true,
+        "anim": "idle",
+        "role": "listener"
+      }
+    ],
+    "kinetic": [
+      "নিজেদের জন্য খরচ করতেন না"
+    ]
+  },
+  {
+    "part": 1,
+    "orig_idx": 57,
+    "start": 323.14,
+    "end": 328.7,
+    "text": "নিজেদের জন্য খরচ করতেন না। বাবা অনেক আগেই একটি সিদ্ধান্ত নিয়েছিলেন। ছেলের পাঠানো",
+    "id": 57,
+    "set": "home-day",
+    "insert": {
+      "type": "object_closeup",
+      "obj": "tin_box",
+      "label": "বাবা-মায়ের সিদ্ধান্ত"
+    },
+    "chars": [
+      {
+        "img": "father-stand.png",
+        "x": 350,
+        "y": 1400,
+        "scale": 0.82,
+        "flip": false,
+        "anim": "bob",
+        "role": "listener"
+      }
+    ],
+    "vignette": true
+  },
+  {
+    "part": 1,
+    "orig_idx": 58,
+    "start": 328.7,
+    "end": 334.78,
+    "text": "টাকা দিয়ে পরিবারের পুরনো ঋণ শোধ হবে আর কিছু টাকা জমিয়ে রাখা হবে যাতে একদিন ছেলে",
+    "id": 58,
+    "set": "vignette",
+    "insert": {
+      "type": "icon_row",
+      "items": [
+        {
+          "icon": "debt",
+          "label": "পুরনো ঋণ শোধ"
+        },
+        {
+          "icon": "tin_box",
+          "label": "ছেলের জন্য সঞ্চয়"
+        }
+      ]
+    },
+    "vignette": true
+  },
+  {
+    "part": 1,
+    "orig_idx": 59,
+    "start": 334.78,
+    "end": 340.2,
+    "text": "দেশে ফিরে কিছু একটা করতে পারে। বাবা নিজের উপার্জনের টাকা দিয়ে সংসার চালানোর চেষ্টা",
+    "id": 59,
+    "set": "yard",
+    "chars": [
+      {
+        "img": "father-stand.png",
+        "x": 540,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "bob",
+        "role": "listener"
+      }
+    ],
+    "thought": {
+      "x": 660,
+      "y": 760,
+      "text": "দেশে ফিরে দোকান দেবে",
+      "icon": "shop"
+    }
+  },
+  {
+    "part": 1,
+    "orig_idx": 60,
+    "start": 340.2,
+    "end": 345.58,
+    "text": "করতেন। একদিন জমিতে কাজ করতে গিয়ে বাবা অসুস্থ হয়ে পড়লেন। গ্রামের লোকজন তাকে",
+    "id": 60,
+    "set": "yard",
+    "chars": [
+      {
+        "img": "father-chest.png",
+        "x": 540,
+        "y": 1400,
+        "scale": 0.88,
+        "flip": false,
+        "anim": "tremble",
+        "role": "listener"
+      }
+    ],
+    "camera": "push_in",
+    "kinetic": [
+      "জমিতে কাজ করতে গিয়ে অসুস্থ"
+    ]
+  },
+  {
+    "part": 1,
+    "orig_idx": 61,
+    "start": 345.58,
+    "end": 351.54,
+    "text": "বাড়িতে নিয়ে এল। মা ছেলেকে ফোন করতে চাইলেন কিন্তু বাবা বাধা দিলেন, না রহিমা",
+    "id": 61,
+    "set": "home-day",
+    "chars": [
+      {
+        "img": "father-stand.png",
+        "x": 440,
+        "y": 1180,
+        "scale": 0.78,
+        "flip": false,
+        "anim": "lie_bed",
+        "role": "listener"
+      },
+      {
+        "img": "mother-sit-ground.png",
+        "x": 780,
+        "y": 1410,
+        "scale": 0.82,
+        "flip": true,
+        "anim": "tremble",
+        "role": "listener"
+      },
+      {
+        "img": "chacha-stand.png",
+        "x": 200,
+        "y": 1400,
+        "scale": 0.8,
+        "flip": false,
+        "anim": "idle",
+        "role": "listener"
+      }
+    ],
+    "bed": true,
+    "bubble": {
+      "speaker": "বাবা",
+      "text": "না রহিমা, ওকে ফোন দিস না।",
+      "side": "left"
+    }
+  },
+  {
+    "part": 1,
+    "orig_idx": 62,
+    "start": 351.54,
+    "end": 357.78,
+    "text": "ওকে ফোন দিস না। ওখানে অনেক কষ্ট করে। আমার জন্য ওর মন খারাপ হোক এটা আমি চাই না। মা",
+    "id": 62,
+    "set": "home-day",
+    "chars": [
+      {
+        "img": "father-stand.png",
+        "x": 440,
+        "y": 1180,
+        "scale": 0.78,
+        "flip": false,
+        "anim": "lie_bed",
+        "role": "listener"
+      },
+      {
+        "img": "mother-sit-ground.png",
+        "x": 780,
+        "y": 1410,
+        "scale": 0.82,
+        "flip": true,
+        "anim": "idle",
+        "role": "listener"
+      }
+    ],
+    "bed": true,
+    "bubble": {
+      "speaker": "বাবা",
+      "text": "আমার জন্য ওর মন খারাপ হোক এটা চাই না।",
+      "side": "left"
+    }
+  },
+  {
+    "part": 1,
+    "orig_idx": 63,
+    "start": 357.78,
+    "end": 364.42,
+    "text": "বললেন, কিন্তু ছেলেটা তো তোমারই। বাবা চোখ মুছে বললেন, সন্তানকে বড় করার সময় বাবা মা",
+    "id": 63,
+    "set": "home-day",
+    "chars": [
+      {
+        "img": "father-stand.png",
+        "x": 440,
+        "y": 1180,
+        "scale": 0.78,
+        "flip": false,
+        "anim": "lie_bed",
+        "role": "listener"
+      },
+      {
+        "img": "mother-sit-ground.png",
+        "x": 780,
+        "y": 1410,
+        "scale": 0.82,
+        "flip": true,
+        "anim": "speak",
+        "role": "listener"
+      }
+    ],
+    "bed": true,
+    "bubble": {
+      "speaker": "মা",
+      "text": "কিন্তু ছেলেটা তো তোমারই!",
+      "side": "right"
+    }
+  },
+  {
+    "part": 1,
+    "orig_idx": 64,
+    "start": 364.42,
+    "end": 368.1,
+    "text": "হিসাব করে না। তাহলে এখন কষ্টের হিসাব ওকে কেন দেব?",
+    "id": 64,
+    "set": "home-night",
+    "chars": [
+      {
+        "img": "father-stand.png",
+        "x": 440,
+        "y": 1180,
+        "scale": 0.78,
+        "flip": false,
+        "anim": "lie_bed",
+        "role": "listener"
+      },
+      {
+        "img": "mother-sit-ground.png",
+        "x": 780,
+        "y": 1410,
+        "scale": 0.82,
+        "flip": true,
+        "anim": "idle",
+        "role": "listener"
+      }
+    ],
+    "bed": true,
+    "bubble": {
+      "speaker": "বাবা",
+      "text": "সন্তানকে বড় করার সময় বাবা-মা হিসাব করে না...",
+      "side": "left"
+    },
+    "vignette": true
+  },
+  {
+    "part": 2,
+    "orig_idx": 1,
+    "start": 368.534,
+    "end": 369.554,
+    "text": "মায়ের টিনের বাক্স",
+    "id": 65,
+    "set": "vignette",
+    "chapter": "মায়ের টিনের বাক্স",
+    "insert": {
+      "type": "object_closeup",
+      "obj": "tin_box",
+      "label": "মায়ের টিনের বাক্স"
+    },
+    "vignette": true
+  },
+  {
+    "part": 2,
+    "orig_idx": 2,
+    "start": 370.214,
+    "end": 372.454,
+    "text": "আটটা তিরিশ থেকে দশটা শূন্য শূন্য।",
+    "id": 66,
+    "set": "vignette",
+    "insert": {
+      "type": "chapter_card_big",
+      "title": "মায়ের টিনের বাক্স",
+      "sub": "বিছানার নিচে লুকানো"
+    },
+    "vignette": true
+  },
+  {
+    "part": 2,
+    "orig_idx": 3,
+    "start": 373.234,
+    "end": 378.914,
+    "text": "এদিকে মা রহিমা বেগমের একটা পুরনো টিনের বাক্স ছিল। বাক্সটা তিনি সবসময় নিজের",
+    "id": 67,
+    "set": "home-day",
+    "chars": [
+      {
+        "img": "mother-sit-ground.png",
+        "x": 540,
+        "y": 1410,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "bob",
+        "role": "listener"
+      }
+    ],
+    "bed": true,
+    "prop": {
+      "type": "tin_box_under_bed",
+      "label": "বিছানার নিচে বাক্স"
+    }
+  },
+  {
+    "part": 2,
+    "orig_idx": 4,
+    "start": 378.914,
+    "end": 384.234,
+    "text": "বিছানার নিচে লুকিয়ে রাখতেন। কেউ কখনো বাক্সটা খুলতে পারত না। প্রতি মাসে রাকিব",
+    "id": 68,
+    "set": "home-day",
+    "chars": [
+      {
+        "img": "mother-sit-ground.png",
+        "x": 540,
+        "y": 1410,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "bob",
+        "role": "listener"
+      }
+    ],
+    "kinetic": [
+      "কেউ কখনো খুলতে পারত না"
+    ]
+  },
+  {
+    "part": 2,
+    "orig_idx": 5,
+    "start": 384.234,
+    "end": 389.834,
+    "text": "টাকা পাঠালে মা কিছু টাকা সংসারের প্রয়োজনে রাখতেন। বাকি টাকা তুলে রাখতেন সেই বাক্সে।",
+    "id": 69,
+    "set": "home-day",
+    "insert": {
+      "type": "measure_bar",
+      "label": "সংসার ও সঞ্চয়",
+      "fill": 0.75
+    },
+    "chars": [
+      {
+        "img": "mother-stand.png",
+        "x": 340,
+        "y": 1400,
+        "scale": 0.82,
+        "flip": false,
+        "anim": "bob",
+        "role": "listener"
+      }
+    ]
+  },
+  {
+    "part": 2,
+    "orig_idx": 6,
+    "start": 389.834,
+    "end": 395.654,
+    "text": "কখনো নিজের জন্য নতুন শাড়ি কেনেননি। ঈদের সময় নতুন জামা কেনেননি। এমনকি অনেকদিন",
+    "id": 70,
+    "set": "home-day",
+    "insert": {
+      "type": "icon_row",
+      "items": [
+        {
+          "icon": "sari",
+          "label": "নতুন শাড়ি নয়"
+        },
+        {
+          "icon": "eid",
+          "label": "ঈদের জামা নয়"
+        }
+      ]
+    },
+    "chars": [
+      {
+        "img": "mother-stand.png",
+        "x": 540,
+        "y": 1400,
+        "scale": 0.8,
+        "flip": false,
+        "anim": "idle",
+        "role": "listener"
+      }
+    ]
+  },
+  {
+    "part": 2,
+    "orig_idx": 7,
+    "start": 395.654,
+    "end": 401.194,
+    "text": "নিজের ওষুধও ঠিকমতো কেনেননি। প্রতিবার টাকা রাখার সময় তিনি একটা ছোট কাগজে তারিখ লিখে",
+    "id": 71,
+    "set": "home-night",
+    "insert": {
+      "type": "icon_row",
+      "items": [
+        {
+          "icon": "medicine",
+          "label": "ওষুধও কেনেননি"
+        },
+        {
+          "icon": "date_note",
+          "label": "কাগজে তারিখ"
+        }
+      ]
+    },
+    "chars": [
+      {
+        "img": "mother-sit-ground.png",
+        "x": 540,
+        "y": 1410,
+        "scale": 0.8,
+        "flip": false,
+        "anim": "bob",
+        "role": "listener"
+      }
+    ],
+    "vignette": true
+  },
+  {
+    "part": 2,
+    "orig_idx": 8,
+    "start": 401.194,
+    "end": 406.634,
+    "text": "-রাখতেন। আর মনে মনে বলতেন, -আমার ছেলেটা একদিন দেশে ফিরবে। তখন ওকে আর",
+    "id": 72,
+    "set": "home-night",
+    "chars": [
+      {
+        "img": "mother-sit-ground.png",
+        "x": 540,
+        "y": 1410,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "speak",
+        "role": "listener"
+      }
+    ],
+    "thought": {
+      "x": 680,
+      "y": 760,
+      "text": "ছেলেটা একদিন দেশে ফিরবে",
+      "icon": "son"
+    },
+    "vignette": true
+  },
+  {
+    "part": 2,
+    "orig_idx": 9,
+    "start": 406.634,
+    "end": 411.114,
+    "text": "-বিদেশে যেতে হবে না। -মা চেয়েছিলেন রাকিব দেশে ফিরে একটা ছোট",
+    "id": 73,
+    "set": "home-night",
+    "chars": [
+      {
+        "img": "mother-sit-ground.png",
+        "x": 540,
+        "y": 1410,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "bob",
+        "role": "listener"
+      }
+    ],
+    "thought": {
+      "x": 680,
+      "y": 760,
+      "text": "আর বিদেশে যেতে হবে না",
+      "icon": "home"
+    },
+    "vignette": true
+  },
+  {
+    "part": 2,
+    "orig_idx": 10,
+    "start": 411.114,
+    "end": 416.374,
+    "text": "দোকান দেবে। নিজের গ্রামে থাকবে। প্রতিদিন মায়ের সঙ্গে খাবে, বাবার সঙ্গে উঠানে বসে",
+    "id": 74,
+    "set": "yard",
+    "chars": [
+      {
+        "img": "mother-stand.png",
+        "x": 360,
+        "y": 1400,
+        "scale": 0.82,
+        "flip": false,
+        "anim": "bob",
+        "role": "listener"
+      },
+      {
+        "img": "son-stand.png",
+        "x": 720,
+        "y": 1400,
+        "scale": 0.82,
+        "flip": true,
+        "anim": "idle",
+        "role": "listener"
+      }
+    ],
+    "thought": {
+      "x": 540,
+      "y": 740,
+      "text": "গ্রামে ছোট একটা দোকান",
+      "icon": "shop"
+    }
+  },
+  {
+    "part": 2,
+    "orig_idx": 11,
+    "start": 416.374,
+    "end": 422.314,
+    "text": "গল্প করবে। কিন্তু মা কখনো ছেলেকে এই পরিকল্পনার কথা বলেননি। তিনি জানতেন রাকিব",
+    "id": 75,
+    "set": "yard",
+    "chars": [
+      {
+        "img": "father-sit-bench.png",
+        "x": 330,
+        "y": 1380,
+        "scale": 0.82,
+        "flip": false,
+        "anim": "idle",
+        "role": "listener"
+      },
+      {
+        "img": "son-sit-bench.png",
+        "x": 560,
+        "y": 1380,
+        "scale": 0.82,
+        "flip": true,
+        "anim": "bob",
+        "role": "listener"
+      },
+      {
+        "img": "mother-stand.png",
+        "x": 800,
+        "y": 1400,
+        "scale": 0.82,
+        "flip": true,
+        "anim": "idle",
+        "role": "listener"
+      }
+    ],
+    "kinetic": [
+      "উঠানে বসে গল্প"
+    ]
+  },
+  {
+    "part": 2,
+    "orig_idx": 12,
+    "start": 422.314,
+    "end": 425.574,
+    "text": "যদি জানতে পারে তাহলে হয়তো টাকা পাঠানো বন্ধ করে দেবে।",
+    "id": 76,
+    "set": "home-night",
+    "chars": [
+      {
+        "img": "mother-stand.png",
+        "x": 540,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "bob",
+        "role": "listener"
+      }
+    ],
+    "kinetic": [
+      "পরিকল্পনার কথা বলেননি"
+    ],
+    "vignette": true
+  },
+  {
+    "part": 2,
+    "orig_idx": 13,
+    "start": 426.454,
+    "end": 430.174,
+    "text": "সেই ফোন কল দশটা শূন্য শূন্য থেকে এগারোটা তিরিশ।",
+    "id": 77,
+    "set": "vignette",
+    "chapter": "সেই ফোন কল",
+    "insert": {
+      "type": "chapter_card_big",
+      "title": "সেই ফোন কল",
+      "sub": "গভীর রাত"
+    },
+    "vignette": true
+  },
+  {
+    "part": 2,
+    "orig_idx": 14,
+    "start": 430.934,
+    "end": 436.074,
+    "text": "একদিন গভীর রাতে রাকিবের ফোনে গ্রামের একজন প্রতিবেশীর কল এল। তিনি জানালেন,",
+    "id": 78,
+    "set": "office",
+    "insert": {
+      "type": "phone_screen",
+      "caller": "প্রতিবেশী — গ্রাম",
+      "sub": "রাত ২:০০টা"
+    },
+    "sfx": {
+      "text": "ক্রিং ক্রিং!",
+      "x": 540,
+      "y": 840
+    },
+    "chars": [
+      {
+        "img": "son-phone.png",
+        "x": 540,
+        "y": 1420,
+        "scale": 0.82,
+        "flip": false,
+        "anim": "tremble",
+        "role": "listener"
+      }
+    ],
+    "vignette": true
+  },
+  {
+    "part": 2,
+    "orig_idx": 15,
+    "start": 436.534,
+    "end": 441.034,
+    "text": "রাকিব তোর বাবা খুব অসুস্থ। যত তাড়াতাড়ি পারিস বাড়ি আয়।",
+    "id": 79,
+    "set": "office",
+    "chars": [
+      {
+        "img": "son-phone.png",
+        "x": 340,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "idle",
+        "role": "listener"
+      },
+      {
+        "img": "chacha-stand.png",
+        "x": 740,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": true,
+        "anim": "speak",
+        "role": "listener"
+      }
+    ],
+    "bubble": {
+      "speaker": "প্রতিবেশী",
+      "text": "রাকিব তোর বাবা খুব অসুস্থ! তাড়াতাড়ি বাড়ি আয়।",
+      "side": "right"
+    },
+    "vignette": true
+  },
+  {
+    "part": 2,
+    "orig_idx": 16,
+    "start": 441.034,
+    "end": 446.894,
+    "text": "রাকিবের বুকটা কেঁপে উঠল। সে অনেকদিন পর বাবার সঙ্গে কথা বলার কথা মনে করল। কিন্তু",
+    "id": 80,
+    "set": "office",
+    "chars": [
+      {
+        "img": "son-chest.png",
+        "x": 540,
+        "y": 1400,
+        "scale": 0.88,
+        "flip": false,
+        "anim": "tremble",
+        "role": "listener"
+      }
+    ],
+    "camera": "push_in",
+    "kinetic": [
+      "রাকিবের বুকটা কেঁপে উঠল"
+    ],
+    "vignette": true
+  },
+  {
+    "part": 2,
+    "orig_idx": 17,
+    "start": 446.894,
+    "end": 452.654,
+    "text": "তখন অনেক দেরি হয়ে গেছে। পরদিনই সে বাড়ি ফেরার ব্যবস্থা করল। গ্রামে পৌঁছে বাড়ির",
+    "id": 81,
+    "set": "office",
+    "chars": [
+      {
+        "img": "son-stand.png",
+        "x": 540,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "walk_in_right",
+        "role": "listener"
+      }
+    ],
+    "kinetic": [
+      "পরদিনই বাড়ি ফেরার ব্যবস্থা"
+    ]
+  },
+  {
+    "part": 2,
+    "orig_idx": 18,
+    "start": 452.654,
+    "end": 458.574,
+    "text": "সামনে মানুষের ভিড় দেখতে পেল। বাবা তখন বিছানায় শুয়ে। রাকিব বাবার হাত ধরে কাঁদতে",
+    "id": 82,
+    "set": "yard",
+    "chapter": "গ্রামে ফেরা",
+    "chars": [
+      {
+        "img": "son-stand.png",
+        "x": 250,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "walk_in_left",
+        "role": "listener"
+      },
+      {
+        "img": "chacha-stand.png",
+        "x": 620,
+        "y": 1400,
+        "scale": 0.82,
+        "flip": true,
+        "anim": "idle",
+        "role": "listener"
+      },
+      {
+        "img": "child-stand.png",
+        "x": 840,
+        "y": 1400,
+        "scale": 0.72,
+        "flip": true,
+        "anim": "idle",
+        "role": "listener"
+      }
+    ],
+    "kinetic": [
+      "বাড়ির সামনে মানুষের ভিড়"
+    ]
+  },
+  {
+    "part": 2,
+    "orig_idx": 19,
+    "start": 458.574,
+    "end": 459.774,
+    "text": "-লাগল। -বাবা",
+    "id": 83,
+    "set": "home-day",
+    "chars": [
+      {
+        "img": "father-stand.png",
+        "x": 440,
+        "y": 1180,
+        "scale": 0.78,
+        "flip": false,
+        "anim": "lie_bed",
+        "role": "listener"
+      },
+      {
+        "img": "son-sit-ground.png",
+        "x": 760,
+        "y": 1410,
+        "scale": 0.82,
+        "flip": true,
+        "anim": "tremble",
+        "role": "listener"
+      }
+    ],
+    "bed": true,
+    "camera": "push_in"
+  },
+  {
+    "part": 2,
+    "orig_idx": 20,
+    "start": 460.414,
+    "end": 464.034,
+    "text": "আমাকে মাফ করে দাও। আমি তোমাকে অনেক ভুল বুঝেছি।",
+    "id": 84,
+    "set": "home-day",
+    "chars": [
+      {
+        "img": "father-stand.png",
+        "x": 440,
+        "y": 1180,
+        "scale": 0.78,
+        "flip": false,
+        "anim": "lie_bed",
+        "role": "listener"
+      },
+      {
+        "img": "son-sit-ground.png",
+        "x": 760,
+        "y": 1410,
+        "scale": 0.82,
+        "flip": true,
+        "anim": "speak",
+        "role": "listener"
+      }
+    ],
+    "bed": true,
+    "bubble": {
+      "speaker": "রাকিব",
+      "text": "বাবা, আমাকে মাফ করে দাও! আমি তোমাকে অনেক ভুল বুঝেছি।",
+      "side": "right"
+    }
+  },
+  {
+    "part": 2,
+    "orig_idx": 21,
+    "start": 464.094,
+    "end": 467.754,
+    "text": "বাবা দুর্বল হাতে ছেলের মাথায় হাত রাখলেন। বললেন,",
+    "id": 85,
+    "set": "home-day",
+    "chars": [
+      {
+        "img": "father-stand.png",
+        "x": 440,
+        "y": 1180,
+        "scale": 0.78,
+        "flip": false,
+        "anim": "lie_bed",
+        "role": "listener"
+      },
+      {
+        "img": "son-sit-ground.png",
+        "x": 760,
+        "y": 1410,
+        "scale": 0.82,
+        "flip": true,
+        "anim": "idle",
+        "role": "listener"
+      }
+    ],
+    "bed": true,
+    "kinetic": [
+      "ছেলের মাথায় হাত রাখলেন"
+    ]
+  },
+  {
+    "part": 2,
+    "orig_idx": 22,
+    "start": 468.394,
+    "end": 472.374,
+    "text": "-পাগল ছেলে। -তুই বাড়ি এসেছিস এটাই আমার সবচেয়ে বড়",
+    "id": 86,
+    "set": "home-day",
+    "chars": [
+      {
+        "img": "father-stand.png",
+        "x": 440,
+        "y": 1180,
+        "scale": 0.78,
+        "flip": false,
+        "anim": "lie_bed",
+        "role": "listener"
+      },
+      {
+        "img": "son-sit-ground.png",
+        "x": 760,
+        "y": 1410,
+        "scale": 0.82,
+        "flip": true,
+        "anim": "idle",
+        "role": "listener"
+      }
+    ],
+    "bed": true,
+    "bubble": {
+      "speaker": "বাবা",
+      "text": "পাগল ছেলে...",
+      "side": "left"
+    }
+  },
+  {
+    "part": 2,
+    "orig_idx": 23,
+    "start": 472.374,
+    "end": 475.694,
+    "text": "পাওয়া। এরপর বাবা মায়ের দিকে তাকিয়ে বললেন,",
+    "id": 87,
+    "set": "home-day",
+    "chars": [
+      {
+        "img": "father-stand.png",
+        "x": 440,
+        "y": 1180,
+        "scale": 0.78,
+        "flip": false,
+        "anim": "lie_bed",
+        "role": "listener"
+      },
+      {
+        "img": "son-sit-ground.png",
+        "x": 760,
+        "y": 1410,
+        "scale": 0.82,
+        "flip": true,
+        "anim": "idle",
+        "role": "listener"
+      }
+    ],
+    "bed": true,
+    "bubble": {
+      "speaker": "বাবা",
+      "text": "তুই বাড়ি এসেছিস এটাই আমার সবচেয়ে বড় পাওয়া।",
+      "side": "left"
+    }
+  },
+  {
+    "part": 2,
+    "orig_idx": 24,
+    "start": 475.694,
+    "end": 480.634,
+    "text": "-রহিমা ওকে বাক্সটা দেখাস। -মা কিছু না বলে বিছানার নিচ থেকে পুরনো",
+    "id": 88,
+    "set": "home-day",
+    "chars": [
+      {
+        "img": "father-stand.png",
+        "x": 440,
+        "y": 1180,
+        "scale": 0.78,
+        "flip": false,
+        "anim": "lie_bed",
+        "role": "listener"
+      },
+      {
+        "img": "mother-stand.png",
+        "x": 780,
+        "y": 1400,
+        "scale": 0.82,
+        "flip": true,
+        "anim": "idle",
+        "role": "listener"
+      }
+    ],
+    "bed": true,
+    "bubble": {
+      "speaker": "বাবা",
+      "text": "রহিমা, ওকে বাক্সটা দেখাস।",
+      "side": "left"
+    }
+  },
+  {
+    "part": 2,
+    "orig_idx": 25,
+    "start": 480.634,
+    "end": 486.854,
+    "text": "টিনের বাক্সটা বের করলেন। রাকিব অবাক হয়ে তাকিয়ে রইল। মা বাক্স খুললেন। ভেতরে ছিল",
+    "id": 89,
+    "set": "home-day",
+    "chars": [
+      {
+        "img": "mother-sit-ground.png",
+        "x": 360,
+        "y": 1410,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "bob",
+        "role": "listener"
+      },
+      {
+        "img": "son-stand.png",
+        "x": 720,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": true,
+        "anim": "idle",
+        "role": "listener"
+      }
+    ],
+    "prop": {
+      "type": "tin_box_open",
+      "label": "পুরনো টিনের বাক্স"
+    }
+  },
+  {
+    "part": 2,
+    "orig_idx": 26,
+    "start": 486.854,
+    "end": 493.514,
+    "text": "কিছু ব্যাংকের কাগজ, টাকা জমার রসিদ আর ছোট ছোট কাগজে লেখা তারিখ। সবশেষে ছিল একটা সাদা",
+    "id": 90,
+    "set": "vignette",
+    "insert": {
+      "type": "object_closeup",
+      "obj": "bank_papers",
+      "label": "ব্যাংকের কাগজ, রসিদ ও তারিখ"
+    },
+    "vignette": true
+  },
+  {
+    "part": 2,
+    "orig_idx": 27,
+    "start": 493.514,
+    "end": 500.334,
+    "text": "খাম। খামের উপর লেখা আমার রাকিবের জন্য। রাকিব কাঁপা হাতে খামটা খুলল।",
+    "id": 91,
+    "set": "vignette",
+    "insert": {
+      "type": "object_closeup",
+      "obj": "envelope",
+      "label": "আমার রাকিবের জন্য"
+    },
+    "vignette": true,
+    "camera": "push_in"
+  },
+  {
+    "part": 2,
+    "orig_idx": 28,
+    "start": 500.334,
+    "end": 503.614,
+    "text": "ভেতরে বাবার লেখা একটা চিঠি। চিঠিতে লেখা ছিল,",
+    "id": 92,
+    "set": "home-night",
+    "chars": [
+      {
+        "img": "son-chest.png",
+        "x": 540,
+        "y": 1400,
+        "scale": 0.88,
+        "flip": false,
+        "anim": "tremble",
+        "role": "listener"
+      }
+    ],
+    "prop": {
+      "type": "letter_paper",
+      "label": "বাবার চিঠি"
+    },
+    "vignette": true
+  },
+  {
+    "part": 2,
+    "orig_idx": 29,
+    "start": 504.214,
+    "end": 510.034,
+    "text": "বাবা রাকিব, তুই যখন এই চিঠি পড়বি তখন হয়তো আমি তোর পাশে থাকব, আবার হয়তো থাকব",
+    "id": 93,
+    "set": "vignette",
+    "insert": {
+      "type": "letter_card",
+      "title": "বাবার চিঠি",
+      "line": "বাবা রাকিব, তুই যখন এই চিঠি পড়বি..."
+    },
+    "chars": [
+      {
+        "img": "father-stand.png",
+        "x": 260,
+        "y": 1440,
+        "scale": 0.65,
+        "flip": false,
+        "anim": "idle",
+        "role": "listener"
+      }
+    ],
+    "vignette": true
+  },
+  {
+    "part": 2,
+    "orig_idx": 30,
+    "start": 510.034,
+    "end": 515.574,
+    "text": "না। তুই বিদেশ যাওয়ার সময় আমি যে জমিটুকু বিক্রি করেছিলাম সেটা ছিল আমার বাবার দেওয়া",
+    "id": 94,
+    "set": "vignette",
+    "insert": {
+      "type": "letter_card",
+      "title": "বাবার চিঠি",
+      "line": "জমিটুকু ছিল আমার বাবার দেওয়া শেষ স্মৃতি।"
+    },
+    "chars": [
+      {
+        "img": "father-stand.png",
+        "x": 260,
+        "y": 1440,
+        "scale": 0.65,
+        "flip": false,
+        "anim": "idle",
+        "role": "listener"
+      }
+    ],
+    "vignette": true
+  },
+  {
+    "part": 2,
+    "orig_idx": 31,
+    "start": 515.574,
+    "end": 521.654,
+    "text": "শেষ স্মৃতি। কিন্তু আমি একটুও কষ্ট পাইনি। কারণ আমি ভেবেছিলাম আমার ছেলে একদিন নিজের",
+    "id": 95,
+    "set": "vignette",
+    "insert": {
+      "type": "letter_card",
+      "title": "বাবার চিঠি",
+      "line": "ছেলে একদিন নিজের পায়ে দাঁড়াবে..."
+    },
+    "chars": [
+      {
+        "img": "father-stand.png",
+        "x": 260,
+        "y": 1440,
+        "scale": 0.65,
+        "flip": false,
+        "anim": "idle",
+        "role": "listener"
+      }
+    ],
+    "vignette": true
+  },
+  {
+    "part": 2,
+    "orig_idx": 32,
+    "start": 521.654,
+    "end": 527.674,
+    "text": "পায়ে দাঁড়াবে। তুই যে টাকা পাঠাস তার সবটুকু আমরা খরচ করিনি। তোর মা প্রতিটি টাকা",
+    "id": 96,
+    "set": "vignette",
+    "insert": {
+      "type": "letter_card",
+      "title": "বাবার চিঠি",
+      "line": "তোর মা প্রতিটি টাকা জমিয়ে রেখেছে।"
+    },
+    "chars": [
+      {
+        "img": "father-stand.png",
+        "x": 260,
+        "y": 1440,
+        "scale": 0.65,
+        "flip": false,
+        "anim": "idle",
+        "role": "listener"
+      }
+    ],
+    "vignette": true
+  },
+  {
+    "part": 2,
+    "orig_idx": 33,
+    "start": 527.674,
+    "end": 534.134,
+    "text": "খুব যত্ন করে জমিয়ে রেখেছে। আর আমি নিজের কাজ করে যতটুকু পেরেছি সংসার চালিয়েছি। তুই",
+    "id": 97,
+    "set": "vignette",
+    "insert": {
+      "type": "letter_card",
+      "title": "বাবার চিঠি",
+      "line": "সংসার চালিয়েছি নিজের কাজ করে।"
+    },
+    "chars": [
+      {
+        "img": "father-stand.png",
+        "x": 260,
+        "y": 1440,
+        "scale": 0.65,
+        "flip": false,
+        "anim": "idle",
+        "role": "listener"
+      }
+    ],
+    "vignette": true
+  },
+  {
+    "part": 2,
+    "orig_idx": 34,
+    "start": 534.134,
+    "end": 539.734,
+    "text": "যেন কোনদিন ভাবিস না তোর পাঠানো টাকা আমাদের কোন কাজে আসেনি। এই টাকা দিয়ে তোর",
+    "id": 98,
+    "set": "vignette",
+    "insert": {
+      "type": "letter_card",
+      "title": "বাবার চিঠি",
+      "line": "তোর পাঠানো টাকা কাজে আসেনি ভাবিস না।"
+    },
+    "chars": [
+      {
+        "img": "father-stand.png",
+        "x": 260,
+        "y": 1440,
+        "scale": 0.65,
+        "flip": false,
+        "anim": "idle",
+        "role": "listener"
+      }
+    ],
+    "vignette": true
+  },
+  {
+    "part": 2,
+    "orig_idx": 35,
+    "start": 539.734,
+    "end": 546.654,
+    "text": "পুরনো ঋণ শোধ হয়েছে আর বাকিটা তোর জন্য রাখা হয়েছে। বাবা একটা কথা মনে রাখিস, আমরা",
+    "id": 99,
+    "set": "vignette",
+    "insert": {
+      "type": "letter_card",
+      "title": "বাবার চিঠি",
+      "line": "পুরনো ঋণ শোধ হয়েছে, বাকিটা তোর জন্য।"
+    },
+    "chars": [
+      {
+        "img": "father-stand.png",
+        "x": 260,
+        "y": 1440,
+        "scale": 0.65,
+        "flip": false,
+        "anim": "idle",
+        "role": "listener"
+      }
+    ],
+    "vignette": true
+  },
+  {
+    "part": 2,
+    "orig_idx": 36,
+    "start": 546.654,
+    "end": 552.174,
+    "text": "তোকে বিদেশ পাঠিয়েছিলাম আমাদের ভালো রাখার জন্য নয়। আমরা চেয়েছিলাম তোর জীবনটা ভালো",
+    "id": 100,
+    "set": "vignette",
+    "insert": {
+      "type": "letter_card",
+      "title": "বাবার চিঠি",
+      "line": "চেয়েছিলাম তোর জীবনটা ভালো হোক।"
+    },
+    "chars": [
+      {
+        "img": "father-stand.png",
+        "x": 260,
+        "y": 1440,
+        "scale": 0.65,
+        "flip": false,
+        "anim": "idle",
+        "role": "listener"
+      }
+    ],
+    "vignette": true
+  },
+  {
+    "part": 2,
+    "orig_idx": 37,
+    "start": 552.174,
+    "end": 557.534,
+    "text": "হোক। কিন্তু তুই যদি সারা জীবন বিদেশে থেকে আমাদের জন্য কষ্ট করিস তাহলে সেই ভালো",
+    "id": 101,
+    "set": "vignette",
+    "insert": {
+      "type": "letter_card",
+      "title": "বাবার চিঠি",
+      "line": "সারা জীবন বিদেশে কষ্ট করলে মানে নেই।"
+    },
+    "chars": [
+      {
+        "img": "father-stand.png",
+        "x": 260,
+        "y": 1440,
+        "scale": 0.65,
+        "flip": false,
+        "anim": "idle",
+        "role": "listener"
+      }
+    ],
+    "vignette": true
+  },
+  {
+    "part": 2,
+    "orig_idx": 38,
+    "start": 557.534,
+    "end": 563.614,
+    "text": "থাকার কোন মানে নেই। যদি পারিস একদিন বাড়ি ফিরে আসিস। তোর মায়ের পাশে বসে একটু ভাত",
+    "id": 102,
+    "set": "vignette",
+    "insert": {
+      "type": "letter_card",
+      "title": "বাবার চিঠি",
+      "line": "একদিন বাড়ি ফিরে মায়ের পাশে ভাত খাস।"
+    },
+    "chars": [
+      {
+        "img": "father-stand.png",
+        "x": 260,
+        "y": 1440,
+        "scale": 0.65,
+        "flip": false,
+        "anim": "idle",
+        "role": "listener"
+      }
+    ],
+    "vignette": true
+  },
+  {
+    "part": 2,
+    "orig_idx": 39,
+    "start": 563.614,
+    "end": 570.214,
+    "text": "খাস। আমার সঙ্গে উঠানে একটু বসিস। আমাদের আর কিছু লাগবে না। ইতি তোর বাবা।",
+    "id": 103,
+    "set": "vignette",
+    "insert": {
+      "type": "letter_card",
+      "title": "বাবার চিঠি",
+      "line": "আমার সঙ্গে উঠানে একটু বসিস। ইতি তোর বাবা।"
+    },
+    "chars": [
+      {
+        "img": "father-stand.png",
+        "x": 260,
+        "y": 1440,
+        "scale": 0.65,
+        "flip": false,
+        "anim": "idle",
+        "role": "listener"
+      }
+    ],
+    "vignette": true
+  },
+  {
+    "part": 2,
+    "orig_idx": 40,
+    "start": 570.214,
+    "end": 576.234,
+    "text": "চিঠিটা পড়ে রাকিব আর নিজেকে ধরে রাখতে পারল না। সে মায়ের পা জড়িয়ে ধরে কাঁদতে লাগল।",
+    "id": 104,
+    "set": "home-day",
+    "chars": [
+      {
+        "img": "mother-stand.png",
+        "x": 360,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "idle",
+        "role": "listener"
+      },
+      {
+        "img": "son-sit-ground.png",
+        "x": 700,
+        "y": 1410,
+        "scale": 0.85,
+        "flip": true,
+        "anim": "tremble",
+        "role": "listener"
+      }
+    ],
+    "camera": "push_in",
+    "kinetic": [
+      "মায়ের পা জড়িয়ে ধরে কান্না"
+    ]
+  },
+  {
+    "part": 2,
+    "orig_idx": 41,
+    "start": 576.234,
+    "end": 576.514,
+    "text": "মা",
+    "id": 105,
+    "set": "home-day",
+    "chars": [
+      {
+        "img": "mother-stand.png",
+        "x": 360,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "idle",
+        "role": "listener"
+      },
+      {
+        "img": "son-sit-ground.png",
+        "x": 700,
+        "y": 1410,
+        "scale": 0.85,
+        "flip": true,
+        "anim": "speak",
+        "role": "listener"
+      }
+    ],
+    "bubble": {
+      "speaker": "রাকিব",
+      "text": "মা!",
+      "side": "right"
+    }
+  },
+  {
+    "part": 2,
+    "orig_idx": 42,
+    "start": 577.154,
+    "end": 582.494,
+    "text": "তুমি নিজের জন্য কিছু রাখোনি কেন? তোমার এত কষ্ট হয়েছে আমাকে একবার বলনি কেন?",
+    "id": 106,
+    "set": "home-day",
+    "chars": [
+      {
+        "img": "mother-stand.png",
+        "x": 360,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "idle",
+        "role": "listener"
+      },
+      {
+        "img": "son-sit-ground.png",
+        "x": 700,
+        "y": 1410,
+        "scale": 0.85,
+        "flip": true,
+        "anim": "speak",
+        "role": "listener"
+      }
+    ],
+    "bubble": {
+      "speaker": "রাকিব",
+      "text": "তুমি নিজের জন্য কিছু রাখোনি কেন?",
+      "side": "right"
+    }
+  },
+  {
+    "part": 2,
+    "orig_idx": 43,
+    "start": 583.094,
+    "end": 589.034,
+    "text": "-মা ছেলের মাথায় হাত বুলিয়ে বললেন, -বাবা, মা বাবা কি কখনো সন্তানের কাছে নিজের",
+    "id": 107,
+    "set": "home-day",
+    "chars": [
+      {
+        "img": "mother-stand.png",
+        "x": 360,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "speak",
+        "role": "listener"
+      },
+      {
+        "img": "son-sit-ground.png",
+        "x": 700,
+        "y": 1410,
+        "scale": 0.85,
+        "flip": true,
+        "anim": "idle",
+        "role": "listener"
+      }
+    ],
+    "bubble": {
+      "speaker": "মা",
+      "text": "বাবা, মা-বাবা কি কখনো সন্তানের কাছে কষ্টের হিসাব চায়?",
+      "side": "left"
+    }
+  },
+  {
+    "part": 2,
+    "orig_idx": 44,
+    "start": 589.034,
+    "end": 593.474,
+    "text": "-কষ্টের হিসাব চায়? -এরপর মা বাক্স থেকে আরেকটি ছোট কাগজ বের",
+    "id": 108,
+    "set": "home-day",
+    "chars": [
+      {
+        "img": "mother-stand.png",
+        "x": 360,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "speak",
+        "role": "listener"
+      },
+      {
+        "img": "son-sit-ground.png",
+        "x": 700,
+        "y": 1410,
+        "scale": 0.85,
+        "flip": true,
+        "anim": "idle",
+        "role": "listener"
+      }
+    ],
+    "prop": {
+      "type": "small_note",
+      "label": "রাকিবের পছন্দের রান্না"
+    }
+  },
+  {
+    "part": 2,
+    "orig_idx": 45,
+    "start": 593.474,
+    "end": 599.954,
+    "text": "করলেন। সেখানে লেখা ছিল, রাকিব দেশে ফিরলে প্রথমে ওর পছন্দের গরুর মাংস রান্না করব।",
+    "id": 109,
+    "set": "vignette",
+    "insert": {
+      "type": "object_closeup",
+      "obj": "note_beef",
+      "label": "রাকিব ফিরলে গরুর মাংস রান্না করব"
+    },
+    "vignette": true
+  },
+  {
+    "part": 2,
+    "orig_idx": 46,
+    "start": 599.954,
+    "end": 606.134,
+    "text": "রাকিব কাগজটা বুকে চেপে ধরল। কিন্তু সেদিন তার জন্য সেই খাবার রান্না করার মানুষটি আর",
+    "id": 110,
+    "set": "home-day",
+    "chars": [
+      {
+        "img": "son-chest.png",
+        "x": 360,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "tremble",
+        "role": "listener"
+      },
+      {
+        "img": "mother-stand.png",
+        "x": 720,
+        "y": 1400,
+        "scale": 0.82,
+        "flip": true,
+        "anim": "bob",
+        "role": "listener"
+      }
+    ],
+    "camera": "push_in"
+  },
+  {
+    "part": 2,
+    "orig_idx": 47,
+    "start": 606.134,
+    "end": 612.274,
+    "text": "আগের মতো শক্তি নিয়ে হাঁটতে পারছিলেন না। কয়েক মাস পর রাকিব আর বিদেশে ফিরে গেল না।",
+    "id": 111,
+    "set": "home-day",
+    "chars": [
+      {
+        "img": "mother-stand.png",
+        "x": 540,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "bob",
+        "role": "listener"
+      }
+    ],
+    "kinetic": [
+      "আগের মতো শক্তি ছিল না"
+    ]
+  },
+  {
+    "part": 2,
+    "orig_idx": 48,
+    "start": 612.274,
+    "end": 617.154,
+    "text": "মায়ের জমানো টাকা আর নিজের সঞ্চয় দিয়ে গ্রামের বাজারে ছোট একটা দোকান দিল।",
+    "id": 112,
+    "set": "office",
+    "chapter": "কয়েক মাস পর — গ্রামের বাজার",
+    "chars": [
+      {
+        "img": "son-stand.png",
+        "x": 540,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "bob",
+        "role": "listener"
+      }
+    ],
+    "prop": {
+      "type": "shop_sign",
+      "label": "রাকিবের দোকান"
+    }
+  },
+  {
+    "part": 2,
+    "orig_idx": 49,
+    "start": 617.154,
+    "end": 622.534,
+    "text": "প্রতিদিন সকালে দোকান খোলার আগে সে বাবার কবরের পাশে কিছুক্ষণ বসে থাকত। আর মায়ের",
+    "id": 113,
+    "set": "grave-day",
+    "chapter": "প্রতিদিন সকালে",
+    "chars": [
+      {
+        "img": "son-sit-ground.png",
+        "x": 540,
+        "y": 1410,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "bob",
+        "role": "listener"
+      }
+    ],
+    "kinetic": [
+      "বাবার কবরের পাশে"
+    ]
+  },
+  {
+    "part": 2,
+    "orig_idx": 50,
+    "start": 622.534,
+    "end": 626.534,
+    "text": "জন্য বাজার থেকে ওষুধ নিয়ে আসত। একদিন মা ছেলেকে বললেন,",
+    "id": 114,
+    "set": "yard",
+    "chars": [
+      {
+        "img": "son-stand.png",
+        "x": 350,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "walk_in_left",
+        "role": "listener"
+      },
+      {
+        "img": "mother-sit-bench.png",
+        "x": 730,
+        "y": 1380,
+        "scale": 0.82,
+        "flip": true,
+        "anim": "idle",
+        "role": "listener"
+      }
+    ],
+    "prop": {
+      "type": "medicine",
+      "label": "মায়ের ওষুধ"
+    }
+  },
+  {
+    "part": 2,
+    "orig_idx": 51,
+    "start": 627.113,
+    "end": 632.194,
+    "text": "-বাবা তুই আবার বিদেশে যাবি না তো? -রাকিব মায়ের হাত ধরে বলল,",
+    "id": 115,
+    "set": "yard",
+    "chars": [
+      {
+        "img": "mother-sit-bench.png",
+        "x": 350,
+        "y": 1380,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "speak",
+        "role": "listener"
+      },
+      {
+        "img": "son-stand.png",
+        "x": 730,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": true,
+        "anim": "idle",
+        "role": "listener"
+      }
+    ],
+    "bubble": {
+      "speaker": "মা",
+      "text": "বাবা, তুই আবার বিদেশে যাবি না তো?",
+      "side": "left"
+    }
+  },
+  {
+    "part": 2,
+    "orig_idx": 52,
+    "start": 632.194,
+    "end": 632.534,
+    "text": "না মা,",
+    "id": 116,
+    "set": "yard",
+    "chars": [
+      {
+        "img": "mother-sit-bench.png",
+        "x": 350,
+        "y": 1380,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "idle",
+        "role": "listener"
+      },
+      {
+        "img": "son-gesture.png",
+        "x": 730,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": true,
+        "anim": "speak",
+        "role": "listener"
+      }
+    ],
+    "bubble": {
+      "speaker": "রাকিব",
+      "text": "না মা!",
+      "side": "right"
+    }
+  },
+  {
+    "part": 2,
+    "orig_idx": 53,
+    "start": 633.174,
+    "end": 637.074,
+    "text": "অনেকদিন তো তোমাদের ছেড়ে ছিলাম। এবার তোমাদের পাশে থাকব।",
+    "id": 117,
+    "set": "yard",
+    "chars": [
+      {
+        "img": "mother-sit-bench.png",
+        "x": 350,
+        "y": 1380,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "idle",
+        "role": "listener"
+      },
+      {
+        "img": "son-stand.png",
+        "x": 730,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": true,
+        "anim": "speak",
+        "role": "listener"
+      }
+    ],
+    "bubble": {
+      "speaker": "রাকিব",
+      "text": "এবার তোমাদের পাশেই থাকব।",
+      "side": "right"
+    }
+  },
+  {
+    "part": 2,
+    "orig_idx": 54,
+    "start": 637.074,
+    "end": 641.014,
+    "text": "মা মুচকি হাসলেন। তারপর ছেলের মাথায় হাত রেখে বললেন,",
+    "id": 118,
+    "set": "yard",
+    "chars": [
+      {
+        "img": "mother-sit-bench.png",
+        "x": 350,
+        "y": 1380,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "speak",
+        "role": "listener"
+      },
+      {
+        "img": "son-stand.png",
+        "x": 730,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": true,
+        "anim": "idle",
+        "role": "listener"
+      }
+    ],
+    "bubble": {
+      "speaker": "মা",
+      "text": "তোর বাবা থাকলে আজ খুব খুশি হতো রে।",
+      "side": "left"
+    }
+  },
+  {
+    "part": 2,
+    "orig_idx": 55,
+    "start": 641.454,
+    "end": 644.254,
+    "text": "তোর বাবা থাকলে আজ খুব খুশি হতো রে।",
+    "id": 119,
+    "set": "grave-dusk",
+    "chars": [
+      {
+        "img": "son-sit-ground.png",
+        "x": 540,
+        "y": 1410,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "bob",
+        "role": "listener"
+      }
+    ],
+    "kinetic": [
+      "হারিয়ে যাওয়া সময় কেনা যায় না"
+    ],
+    "vignette": true
+  },
+  {
+    "part": 2,
+    "orig_idx": 56,
+    "start": 645.154,
+    "end": 650.894,
+    "text": "সেদিন রাকিব বুঝেছিল মানুষ বিদেশে গিয়ে অনেক টাকা আয় করতে পারে। কিন্তু পৃথিবীর সব",
+    "id": 120,
+    "set": "grave-dusk",
+    "chars": [
+      {
+        "img": "son-stand.png",
+        "x": 540,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "bob",
+        "role": "listener"
+      }
+    ],
+    "kinetic": [
+      "একটা কথা মনে রেখো"
+    ],
+    "vignette": true
+  },
+  {
+    "part": 2,
+    "orig_idx": 57,
+    "start": 650.894,
+    "end": 655.854,
+    "text": "টাকা দিয়েও বাবা মায়ের সঙ্গে কাটানো হারিয়ে যাওয়া সময় কেনা যায় না। একটা কথা",
+    "id": 121,
+    "set": "grave-dusk",
+    "chars": [
+      {
+        "img": "son-stand.png",
+        "x": 540,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "bob",
+        "role": "listener"
+      }
+    ],
+    "kinetic": [
+      "ত্যাগের হিসাব চান না"
+    ],
+    "vignette": true
+  },
+  {
+    "part": 2,
+    "orig_idx": 58,
+    "start": 655.854,
+    "end": 656.414,
+    "text": "মনে রেখো,",
+    "id": 122,
+    "set": "yard",
+    "chars": [
+      {
+        "img": "mother-sit-bench.png",
+        "x": 350,
+        "y": 1380,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "idle",
+        "role": "listener"
+      },
+      {
+        "img": "son-stand.png",
+        "x": 720,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": true,
+        "anim": "speak",
+        "role": "listener"
+      }
+    ],
+    "bubble": {
+      "speaker": "রাকিব",
+      "text": "মা খেয়েছ? বাবা শরীর কেমন আছে?",
+      "side": "right"
+    }
+  },
+  {
+    "part": 2,
+    "orig_idx": 59,
+    "start": 657.034,
+    "end": 663.214,
+    "text": "বাবা মা কখনো সন্তানের কাছে তাদের ত্যাগের হিসাব চান না। তারা শুধু চান জীবনের শেষ",
+    "id": 123,
+    "set": "grave-dusk",
+    "chars": [
+      {
+        "img": "son-stand.png",
+        "x": 540,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "bob",
+        "role": "listener"
+      }
+    ],
+    "kinetic": [
+      "সবচেয়ে বড় সম্পদ টাকা নয়"
+    ],
+    "vignette": true
+  },
+  {
+    "part": 2,
+    "orig_idx": 60,
+    "start": 663.214,
+    "end": 669.794,
+    "text": "সময়ে সন্তানটা যেন একবার পাশে বসে বলে, মা খেয়েছ? বাবা শরীর কেমন আছে?",
+    "id": 124,
+    "set": "grave-dusk",
+    "chars": [
+      {
+        "img": "son-stand.png",
+        "x": 540,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "walk_away",
+        "role": "listener"
+      }
+    ],
+    "kinetic": [
+      "একসঙ্গে থাকার সুযোগ"
+    ],
+    "vignette": true
+  },
+  {
+    "part": 2,
+    "orig_idx": 61,
+    "start": 670.354,
+    "end": 676.914,
+    "text": "কারণ অনেক সময় পরিবারের সবচেয়ে বড় সম্পদ টাকা নয়। পরিবারের সবচেয়ে বড় সম্পদ হলো",
+    "id": 125,
+    "set": "grave-dusk",
+    "chars": [
+      {
+        "img": "son-stand.png",
+        "x": 540,
+        "y": 1400,
+        "scale": 0.85,
+        "flip": false,
+        "anim": "walk_away",
+        "role": "listener"
+      }
+    ],
+    "fadeOut": true,
+    "vignette": true
+  },
+  {
+    "part": 2,
+    "orig_idx": 62,
+    "start": 676.954,
+    "end": 682.054,
+    "text": "একসঙ্গে থাকার সুযোগ। আর সেই সুযোগটা হারিয়ে যাওয়ার আগে মূল্য দিতে শেখো।",
+    "id": 126,
+    "set": "vignette",
+    "insert": {
+      "type": "end_card",
+      "text": "সমাপ্ত"
+    },
+    "vignette": true
+  },
+  {
+    "part": 2,
+    "orig_idx": 63,
+    "start": 683.114,
+    "end": 683.654,
+    "text": "সমাপ্ত।",
+    "id": 127,
+    "set": "vignette",
+    "insert": {
+      "type": "end_card",
+      "text": "সমাপ্ত"
+    },
+    "vignette": true
+  }
+]
