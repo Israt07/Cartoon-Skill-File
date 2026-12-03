@@ -11,6 +11,7 @@
 | salam | সালাম | man with dark skin and a red gamchha in a green panjabi | salam-mat.png, salam-sit.png, salam-stand-angry.png, salam-stand-crying.png, salam-stand-sad.png, salam-stand-surprised.png, salam-stand.png |
 | jorina | জরিনা | woman with light skin in a red saree with a kolshi | jorina-mat.png, jorina-sit.png, jorina-stand-angry.png, jorina-stand-crying.png, jorina-stand-sad.png, jorina-stand-surprised.png, jorina-stand.png |
 | owl | পেঁচা | owl | owl-mat.png, owl-sit.png, owl-stand-angry.png, owl-stand-crying.png, owl-stand-sad.png, owl-stand-surprised.png, owl-stand.png |
+| new_1 | maya | young girl in a green shirt | new_1-mat.png, new_1-sit.png, new_1-stand-angry.png, new_1-stand-crying.png, new_1-stand-sad.png, new_1-stand-surprised.png, new_1-stand.png |
 
 ## পোজ
 - `stand` — দাঁড়ানো — সাধারণ সিন

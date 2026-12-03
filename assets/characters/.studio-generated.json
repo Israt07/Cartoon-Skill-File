@@ -40,5 +40,19 @@
  "owl-stand-sad.png": true,
  "owl-stand-angry.png": true,
  "owl-stand-surprised.png": true,
- "owl-stand-crying.png": true
+ "owl-stand-crying.png": true,
+ "new_1-stand.png": true,
+ "new_1-sit.png": true,
+ "new_1-mat.png": true,
+ "new_1-stand-sad.png": true,
+ "new_1-stand-angry.png": true,
+ "new_1-stand-surprised.png": true,
+ "new_1-stand-crying.png": true,
+ "testuser-stand.png": true,
+ "testuser-sit.png": true,
+ "testuser-mat.png": true,
+ "testuser-stand-sad.png": true,
+ "testuser-stand-angry.png": true,
+ "testuser-stand-surprised.png": true,
+ "testuser-stand-crying.png": true
 }
