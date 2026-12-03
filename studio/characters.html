@@ -600,7 +600,7 @@
       lib[k] = { name: defaultName, desc: 'young man in a green shirt' };
       $('search').value = ''; select(k); $('fName').focus(); $('fName').select();
     };
-    $('fName').oninput = function () { if (!cur) return; lib[cur].name = this.value; $('fKey').value = slug(this.value); touch(); };
+    $('fName').oninput = function () { if (!cur) return; lib[cur].name = this.value; var sk = slug(this.value); if (sk) $('fKey').value = sk; touch(); };
     $('btnDup').onclick = function () {
       if (!cur) return; var b = cur + '_copy', k = b, n = 2; while (lib[k]) k = b + n++;
       lib[k] = JSON.parse(JSON.stringify(lib[cur])); lib[k].name = (lib[cur].name || cur) + ' (copy)'; select(k);

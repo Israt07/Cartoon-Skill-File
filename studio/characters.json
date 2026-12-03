@@ -1,19 +1,47 @@
 {
-  "testuser": {
-    "name": "testuser",
-    "desc": "a test character",
-    "set": {}
-  },
-  "new_character_1": {
-    "name": "rahim chahcha",
-    "desc": "old man with brown skin and a white mustache in a white panjabi and a white cap",
+  "rakib": {
+    "name": "রাকিব",
+    "desc": "boy with black hair in a green shirt and blue shorts",
     "set": {
-      "outfit": "fatua",
-      "skin": "#f2b07d"
+      "shirt": "#e60000"
     }
   },
-  "new_character_1_1": {
-    "name": "Karim",
-    "desc": "A man with brown skin and a black mustache in a blue panjabi and grey lungi"
+  "rahim": {
+    "name": "রহিম",
+    "desc": "man with a black mustache in a white panjabi",
+    "set": {
+      "pants": "#2e8e41"
+    }
+  },
+  "karim": {
+    "name": "Karim Mia",
+    "desc": "old man with brown skin and a white mustache in a white panjabi and a white cap",
+    "set": {
+      "pants": "#ffffff",
+      "shirt": "#858585"
+    }
+  },
+  "salam": {
+    "name": "সালাম",
+    "desc": "man with dark skin and a red gamchha in a green panjabi",
+    "set": {
+      "pants": "#326076"
+    }
+  },
+  "jorina": {
+    "name": "জোরিনা",
+    "desc": "woman with light skin in a red saree with a kolshi"
+  },
+  "owl": {
+    "name": "উলু",
+    "desc": "owl"
+  },
+  "tania": {
+    "name": "tania",
+    "desc": "old woman in a green shirt",
+    "set": {
+      "outfit": "saree",
+      "nosepin": true
+    }
   }
 }

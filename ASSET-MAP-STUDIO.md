@@ -5,9 +5,13 @@
 
 | key | নাম | বর্ণনা (desc) | ছবি |
 |---|---|---|---|
-| testuser | testuser | a test character | testuser-studio-mat.png, testuser-studio-sit.png, testuser-studio-stand-angry.png, testuser-studio-stand-crying.png, testuser-studio-stand-sad.png, testuser-studio-stand-surprised.png, testuser-studio-stand.png |
-| new_character_1 | rahim chahcha | old man with brown skin and a white mustache in a white panjabi and a white cap | rahim_chahcha-mat.png, rahim_chahcha-sit.png, rahim_chahcha-stand-angry.png, rahim_chahcha-stand-crying.png, rahim_chahcha-stand-sad.png, rahim_chahcha-stand-surprised.png, rahim_chahcha-stand.png |
-| new_character_1_1 | Karim | A man with brown skin and a black mustache in a blue panjabi and grey lungi | karim-studio-mat.png, karim-studio-sit.png, karim-studio-stand-angry.png, karim-studio-stand-crying.png, karim-studio-stand-sad.png, karim-studio-stand-surprised.png, karim-studio-stand.png |
+| rakib | রাকিব | boy with black hair in a green shirt and blue shorts | rakib-mat.png, rakib-sit.png, rakib-stand-angry.png, rakib-stand-crying.png, rakib-stand-sad.png, rakib-stand-surprised.png, rakib-stand.png |
+| rahim | রহিম | man with a black mustache in a white panjabi | rahim-mat.png, rahim-sit.png, rahim-stand-angry.png, rahim-stand-crying.png, rahim-stand-sad.png, rahim-stand-surprised.png, rahim-stand.png |
+| karim | Karim Mia | old man with brown skin and a white mustache in a white panjabi and a white cap | karim_mia-mat.png, karim_mia-sit.png, karim_mia-stand-angry.png, karim_mia-stand-crying.png, karim_mia-stand-sad.png, karim_mia-stand-surprised.png, karim_mia-stand.png |
+| salam | সালাম | man with dark skin and a red gamchha in a green panjabi | salam-mat.png, salam-sit.png, salam-stand-angry.png, salam-stand-crying.png, salam-stand-sad.png, salam-stand-surprised.png, salam-stand.png |
+| jorina | জোরিনা | woman with light skin in a red saree with a kolshi | jorina-mat.png, jorina-sit.png, jorina-stand-angry.png, jorina-stand-crying.png, jorina-stand-sad.png, jorina-stand-surprised.png, jorina-stand.png |
+| owl | উলু | owl | owl-mat.png, owl-sit.png, owl-stand-angry.png, owl-stand-crying.png, owl-stand-sad.png, owl-stand-surprised.png, owl-stand.png |
+| tania | tania | old woman in a green shirt | tania-mat.png, tania-sit.png, tania-stand-angry.png, tania-stand-crying.png, tania-stand-sad.png, tania-stand-surprised.png, tania-stand.png |
 
 ## পোজ
 - `stand` — দাঁড়ানো — সাধারণ সিন

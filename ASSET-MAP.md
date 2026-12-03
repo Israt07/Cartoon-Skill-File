@@ -2,7 +2,7 @@
 
 সব ক্যারেক্টার ছবি transparent PNG (ব্যাকগ্রাউন্ড নেই) — যেকোনো সেটের ওপর বসানো যাবে।
 
-## Characters (assets/characters/)
+## Characters (remotion-app/public/assets/characters/)
 | ফাইল | কে / কোন পোজ | কখন |
 |---|---|---|
 | son-stand.png | ছেলে, দাঁড়ানো | সাধারণ সিন |

@@ -1,13 +1,13 @@
 // Renders every character in characters.json into transparent PNGs (one per pose) for the cartoon skill.
 //   node export_character_pngs.js            -> all characters
 //   node export_character_pngs.js rakib      -> one character
-// Output: ../assets/characters/<key>-<pose>.png  +  ../ASSET-MAP-STUDIO.md  (auto-generated map the AI reads)
+// Output: ../remotion-app/public/assets/characters/<key>-<pose>.png  +  ../ASSET-MAP-STUDIO.md  (auto-generated map the AI reads)
 const fs = require('fs');
 const path = require('path');
 const { chromium } = require('playwright');
 
 const ROOT = __dirname;
-const OUT = path.join(ROOT, '..', 'assets', 'characters');
+const OUT = path.join(ROOT, '..', 'remotion-app', 'public', 'assets', 'characters');
 const MAP = path.join(ROOT, '..', 'ASSET-MAP-STUDIO.md');
 const TRACK = path.join(OUT, '.studio-generated.json');
 const POSES = [
@@ -17,7 +17,7 @@ const POSES = [
 ];
 const MOODS = ['sad', 'angry', 'surprised', 'crying']; // extra stand variants (face swap, same character)
 
-function slug(s) { return String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_+|_+$/g, '').replace(/_+/g, '_') || 'character'; }
+function slug(s) { return String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_+|_+$/g, '').replace(/_+/g, '_'); }
 
 (async () => {
   const only = process.argv[2];
@@ -52,7 +52,7 @@ function slug(s) { return String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, '
         const sc = Math.min(560 / vw, 920 / vh);
         s.style.width = (vw * sc) + 'px'; s.style.height = (vh * sc) + 'px';
       }, svg);
-      let base = slug(ch.name || key);
+      let base = slug(ch.name || key) || key;
       let name = base + '-' + suffix + '.png';
       // never overwrite the hand-made starter art (son-stand.png etc.)
       if (fs.existsSync(path.join(OUT, name)) && !tracked[name]) name = base + '-studio-' + suffix + '.png';
@@ -72,7 +72,8 @@ function slug(s) { return String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, '
     '> সব ছবি transparent PNG, `assets/characters/`-এ। আসল সোর্স: `studio/characters.json`।\n\n' +
     '| key | নাম | বর্ণনা (desc) | ছবি |\n|---|---|---|---|\n';
   for (const k of all) {
-    const files = Object.keys(tracked).filter((f) => f.startsWith(slug(lib[k].name || k) + '-') && !/^(son|father|mother|chacha|child)-/.test(f) || f.startsWith(slug(lib[k].name || k) + '-studio-'));
+    const keyBase = slug(lib[k].name || k) || k;
+    const files = Object.keys(tracked).filter((f) => f.startsWith(keyBase + '-') && !/^(son|father|mother|chacha|child)-/.test(f) || f.startsWith(keyBase + '-studio-'));
     md += '| ' + k + ' | ' + (lib[k].name || '') + ' | ' + lib[k].desc + ' | ' + (files.sort().join(', ') || '(এখনো export হয়নি)') + ' |\n';
   }
   md += '\n## পোজ\n' + POSES.map(([p, t]) => '- `' + p + '` — ' + t).join('\n') +

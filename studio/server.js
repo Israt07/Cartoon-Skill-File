@@ -85,7 +85,7 @@ const server = http.createServer(async (req, res) => {
       const file = path.join(ROOT, 'characters.json');
       if (fs.existsSync(file)) fs.copyFileSync(file, file + '.bak');
       fs.writeFileSync(file, JSON.stringify(chars, null, 2) + '\n', 'utf8');
-      // Save = also export transparent PNGs for the cartoon skill (assets/characters/ + ASSET-MAP-STUDIO.md)
+      // Save = also export transparent PNGs for the cartoon skill (remotion-app/public/assets/characters/ + ASSET-MAP-STUDIO.md)
       const ex = spawnSync(process.execPath, [path.join(ROOT, 'export_character_pngs.js')], { cwd: ROOT, encoding: 'utf8', timeout: 180000 });
       const exported = ex.status === 0;
       if (!exported) console.log('PNG export failed:', (ex.stderr || ex.stdout || '').trim());
