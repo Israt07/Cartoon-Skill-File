@@ -35,5 +35,13 @@
   "owl": {
     "name": "পেঁচা",
     "desc": "owl"
+  },
+  "new_1": {
+    "name": "maya",
+    "desc": "young girl in a green shirt",
+    "set": {
+      "outfit": "kameez",
+      "nosepin": true
+    }
   }
 }
